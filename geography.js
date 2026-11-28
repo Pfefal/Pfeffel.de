@@ -242,6 +242,30 @@ window.GIG_GEO = {
       "lon": 151.152973,
       "source": "https://events.humanitix.com/haywire-winnerz-circle-and-bleach-to-death-sydney-all-ages",
       "accuracy": "Approximate official seller-linked venue/address point; not an entrance or navigation survey"
+    },
+    "Sydney Showground": {
+      "lat": -33.84342,
+      "lon": 151.06697,
+      "source": "https://www.openstreetmap.org/way/22943525",
+      "accuracy": "Approximate precinct point; not a festival gate"
+    },
+    "Sydney Opera House Forecourt": {
+      "lat": -33.8567,
+      "lon": 151.21502,
+      "source": "https://www.geonames.org/6615558/sydney-opera-house.html",
+      "accuracy": "Approximate Sydney Opera House precinct point; not a Forecourt entrance"
+    },
+    "Mixtape Brewing & Bar": {
+      "lat": -33.90723,
+      "lon": 151.16455,
+      "source": "https://www.openstreetmap.org/way/1103043055",
+      "accuracy": "Approximate venue building point; not an entrance"
+    },
+    "Gifts of Mercy Emporium": {
+      "lat": -33.8881401,
+      "lon": 151.1589245,
+      "source": "https://www.eventbrite.com/e/arterial-wound-exchange-of-power-face-to-foot-old-heathens-tickets-2003283920132",
+      "accuracy": "Approximate organiser-listed venue point; not an entrance or survey"
     }
   }
 };

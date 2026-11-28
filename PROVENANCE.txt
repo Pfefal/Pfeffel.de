@@ -1,5 +1,63 @@
 SYDNEY GIGS — SOURCES AND ATTRIBUTION
-Week: 23–29 November 2026. Official-source review: 28 November 2026, Sydney time.
+Week: 30 November–6 December 2026. Official-source review: 29 November 2026, Sydney time.
+
+23 source-backed bills; the site shows the strongest 15. Playlist is broader; representative recordings, not setlists. Prices are advertised and ticket selectors are not proof of checkout inventory.
+
+GOOD THINGS SYDNEY: Sydney Showground lists an 11:00 start without defining gates; ticket seller 12:00; first scheduled live set 12:10. Confirmed by the direct organiser playing-times PDF; official event-info page links it. Flavuh is the promoter-confirmed Sydney Stage 5 winner in the 12:45 slot, and Feel The Pain play Stage 5 at 13:30. Stage 666 sideshow/DJ content is not counted as the main-stage band bill. Chad Gray is billed to perform material from Mudvayne and HELLYEAH, whose original recordings represent the project.
+Festival playing times and site map: https://www.goodthingsfestival.com.au/event-info
+Official competition: https://www.goodthingsfestival.com.au/band-comp
+Transport for NSW Sydney Showground routes (Lidcombe Platform Zero and 22:00–midnight extras to Central): https://transportnsw.info/events/2026/12/good-things-festival-2026
+
+CURRENT WEEK
+1. Good Things Festival — 2026-12-05 — Sydney Showground — https://goodthingsfest.com.au/event-info
+   Official Sydney playing-times PDF, promoter lineup and battle winners, venue date and seller GA. https://www.goodthingsfestival.com.au/band-comp https://www.sydneyshowground.com.au/whats-on/good-things-festival/ https://tickets-gen.goodthingsfestival.com.au/outlet/event/1b87d5ef-df7f-4be4-a2a6-f3a2efda46d3 https://transportnsw.info/events/2026/12/good-things-festival-2026
+2. Congregation of Blasphemy — 2026-12-04 — Dead Set — https://deadsetdarlo.com.au/whats-on/grindhead-records.html
+   https://www.deadsetdarlo.com.au/whats-on/grindhead-records.html 17:00 doors, not band start; regional support Circle of Blood (VIC). Gigtea poster 19:30, SydneyMusic 20:00, therefore rely on known official doors.
+3. Black Majesty — 2026-12-05 — Factory Theatre — https://aucentury.sales.ticketsearch.com/sales/salesevent/168434
+   Metal Evilution's first-person event announcement and the named ticket operator link establish Factory Floor, four acts and date. https://stayhappening.com/e/metal-evilution-23rd-anniversary-w-black-majesty-temtris-killrazer-antipope-666-E2ISYUW1HQ3
+4. Rise Against — 2026-12-01 — Sydney Opera House Forecourt — https://www.sydneyoperahouse.com/on-the-steps/rise-against
+   Opera House venue and Live Nation confirm dates, lineup and all three set times. https://www.livenation.com.au/event/rise-against-sydney-tickets-edp1676591
+5. Arterial Wound + Old Heathens — 2026-12-04 — Gifts of Mercy Emporium — https://www.eventbrite.com/e/arterial-wound-exchange-of-power-face-to-foot-old-heathens-tickets-2003283920132
+   https://www.eventbrite.com/e/arterial-wound-exchange-of-power-face-to-foot-old-heathens-tickets-2003283920132 Four-band bill confirmed by organizer; aggregator says from A$15 but primary price check separate.
+6. Punks For Peace — 2026-12-06 — Crowbar — https://crowbarsyd.oztix.com.au/outlet/event/e8ab3639-ce25-42d6-8ccc-432df34780b1?Event=254549
+   https://crowbarsyd.oztix.com.au/outlet/event/e8ab3639-ce25-42d6-8ccc-432df34780b1?Event=254549 18+, ends 22:30; seller names 26 acts while copy says 25; use list not count if needed.
+7. Playne Jayne — 2026-12-03 — The Chippo Hotel — https://www.moshtix.com.au/v2/event/playne-jayne-live-at-goodspace-gallery-with-orange-empress-our-thing/202075
+   Promoter ticket listing confirms the three acts; Goodspace Gallery at The Chippo Hotel. https://www.moshtix.com.au/v2/event/playne-jayne-live-at-goodspace-gallery-with-orange-empress-our-thing/202075
+8. Uncle Acid & The Deadbeats — 2026-12-03 — Crowbar — https://tickets.oztix.com.au/outlet/event/81a3092a-2756-4351-bc5c-229c300b0cb9
+   Oztix promoter listing names Khan, venue and time, with allocation marked sold out.
+9. Fear of Horses — 2026-12-05 — The Chippo Hotel — https://events.humanitix.com/fear-of-horses-eora/tickets
+   https://events.humanitix.com/fear-of-horses-eora Early ticket price not exposed in page text.
+10. Hekate — 2026-12-05 — Dead Set — https://deadsetdarlo.com.au/whats-on/hekate.html
+   https://www.deadsetdarlo.com.au/whats-on/hekate.html 17:00 doors; price not stated.
+11. After Dark — 2026-12-04 — The Lansdowne — https://www.moshtix.com.au/v2/event/after-dark-w-maxwell-jxhn-exit-future-static-haven/202278
+   https://www.moshtix.com.au/v2/event/after-dark-w-maxwell-jxhn-exit-future-static-haven/202278 18+; live bands 20:00–23:00, DJs after.
+12. Public Figures — 2026-12-04 — The Chippo Hotel — https://tickets.oztix.com.au/outlet/event/3922c6f6-fdae-4bf3-96d9-91c801fbf555
+   https://tickets.oztix.com.au/outlet/event/3922c6f6-fdae-4bf3-96d9-91c801fbf555 18+; early bird exhausted; supports derived from organiser event-body mirror https://stayhappening.com/e/public-figures-push-my-buttons-tour-%E2%80%94-gadigal-sydney-E2IT057HTEO corroborated by SydneyMusic/Gigtea; Oztix body generic.
+13. Kami Kehoe — 2026-12-02 — Oxford Art Factory — https://www.moshtix.com.au/v2/event/kami-kehoe-with-yagki/200220
+   Official Moshtix lists Kami Kehoe and Sydney support YAGKI in the Oxford Art Factory Main Room.
+14. Superhands — 2026-12-03 — Mixtape Brewing & Bar — https://www.mixtapebrewing.com.au/whatson/htuok6h2hc03hrpvzwsguemmrh8w34
+   https://www.mixtapebrewing.com.au/whatson/htuok6h2hc03hrpvzwsguemmrh8w34 Music from 19:30; 18+. Artist-submitted Gigtea confirms plural spelling and full name Oliver Ashby; venue title says Superhand + ollie ashby while body says SUPERHANDS.
+15. House of Her — 2026-12-05 — Vic on the Park — https://tickets.oztix.com.au/outlet/event/1f49e36a-f731-4110-b587-eb8b5edc25d8
+   https://tickets.oztix.com.au/outlet/event/1f49e36a-f731-4110-b587-eb8b5edc25d8 18+.
+16. Dirty Harry — 2026-12-04 — Vic on the Park — https://tickets.oztix.com.au/outlet/event/4d47e1ac-0f51-409b-a9b5-3997e8eb9c79
+   https://tickets.oztix.com.au/outlet/event/4d47e1ac-0f51-409b-a9b5-3997e8eb9c79 Use promoter’s 21:00, not artist Gigtea 22:00.
+17. Lorelei — 2026-12-04 — Wings and Tins Dee Why — https://events.humanitix.com/lorelei-w-cherubs-son-superblock-and-livid
+   https://events.humanitix.com/lorelei-w-cherubs-son-superblock-and-livid All ages with parent/adult guardian for minors. Ticket title identifies Cherubs Son; description has stray typo.
+18. Verdani — 2026-12-05 — Botany View Hotel — https://botanyviewhotel.oztix.com.au/outlet/event/3800b431-99c4-42c1-b1cc-b75f4ded2fac?Event=252921
+   https://botanyviewhotel.oztix.com.au/outlet/event/3800b431-99c4-42c1-b1cc-b75f4ded2fac?Event=252921 18+; use primary 20:00, not aggregator 19:00.
+19. Ligature — 2026-12-04 — Botany View Hotel — https://tickets.oztix.com.au/outlet/event/737cf8c1-691e-4c50-bd32-b253c5539284
+   https://tickets.oztix.com.au/outlet/event/737cf8c1-691e-4c50-bd32-b253c5539284 18+; EP launch.
+20. The Home Team — 2026-12-01 — Oxford Art Factory — https://www.moshtix.com.au/v2/event/the-home-team-usa-with-closure/200223
+   Promoter/Moshtix listing confirms Sydney Closure and allocation status.
+21. Pro-Rata — 2026-12-05 — Jura Books — https://sydney.askapunk.au/event/pro-rata-tape-launch-with-bract-disco-cumquats-urethra-stockade-jura
+   DIY event/flyer; spellings may be stylized, see flyer.
+22. DECEITS — 2026-12-04 — The Vanguard — https://www.moshtix.com.au/v2/event/deceits-us/196821
+   Moshtix official billing. No supports seen.
+23. Wolf Alice — 2026-12-04 — Sydney Opera House Forecourt — https://www.sydneyoperahouse.com/on-the-steps/wolf-alice
+   Opera House official; Ticketmaster standard tier https://www.ticketmaster.com.au/wolf-alice-australian-tour-2026-sydney-04-12-2026/event/1300643EE746E004
+
+Earlier review notes below are historical; do not use old stock or timing claims.
+
 
 28 NOVEMBER DAILY UPDATE
 Drift: Burdekin/Oztix lists the original 27 November show as postponed. No replacement date confirmed; it is not in the active selection or weekly playlist. https://burdekinlive.oztix.com.au/Default.aspx?Event=222500
