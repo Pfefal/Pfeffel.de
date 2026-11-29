@@ -1,4 +1,4 @@
-/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 29 November 2026; no checkout tested. */
+/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 30 November 2026; no checkout tested. */
 window.GIGS = [
   {
     "lineup": [
@@ -347,11 +347,11 @@ window.GIGS = [
     "suburb": "Marrickville",
     "time": "19:00 listed",
     "style": "Power metal / heavy metal / thrash metal",
-    "url": "https://aucentury.sales.ticketsearch.com/sales/salesevent/168434",
+    "url": "https://www.factorytheatre.com.au/event/metal-evilution-23rd-anniversary/",
     "price": "Price unconfirmed",
     "availability": "Factory Floor. Official ticket operator linked; live allocation and price not verified.",
     "fit": "An Australian metal anniversary bill spanning melodic power metal, traditional heavy riffs and thrash.",
-    "source": "Metal Evilution's first-person event announcement and the named ticket operator link establish Factory Floor, four acts and date. https://stayhappening.com/e/metal-evilution-23rd-anniversary-w-black-majesty-temtris-killrazer-antipope-666-E2ISYUW1HQ3",
+    "source": "Factory Theatre official venue listing confirms 19:00, Factory Floor and all four acts. Venue links to the official ticket seller; live price and inventory unverified.",
     "id": "g03-1",
     "rank": 3,
     "groupId": "group-03",
@@ -406,7 +406,7 @@ window.GIGS = [
     "price": "A$199.90 + A$8.95/order",
     "availability": "Unreserved standing. Current checkout inventory not verified.",
     "fit": "Melodic hardcore with big choruses, Boston punk and a heavier opening set.",
-    "source": "Opera House venue and Live Nation confirm dates, lineup and all three set times. https://www.livenation.com.au/event/rise-against-sydney-tickets-edp1676591",
+    "source": "Opera House venue and Live Nation confirm dates, lineup and all three set times. https://www.livenation.com.au/event/rise-against-sydney-tickets-edp1676591; Ticketmaster also advertises A$199.90 standard with a fee from A$5/order: https://www.ticketmaster.com.au/rise-against-sydney-01-12-2026/event/130064A58E822523",
     "id": "g04-1",
     "rank": 4,
     "groupId": "group-04",
@@ -1185,10 +1185,10 @@ window.GIGS = [
     "time": "20:00",
     "style": "Post-punk / ambient punk",
     "url": "https://tickets.oztix.com.au/outlet/event/737cf8c1-691e-4c50-bd32-b253c5539284",
-    "price": "Price unconfirmed",
-    "availability": "Listing open; exact inventory not checked",
+    "price": "A$20 GA advertised",
+    "availability": "GA tier shown by Oztix; checkout fees and inventory not verified; 18+",
     "fit": "A smaller alternative-guitar option alongside the heavier bills.",
-    "source": "https://tickets.oztix.com.au/outlet/event/737cf8c1-691e-4c50-bd32-b253c5539284 18+; EP launch.",
+    "source": "Official Oztix EP launch listing confirms the bill, 20:00 and A$20 GA.",
     "id": "g19-1",
     "rank": 19,
     "groupId": "group-19",
@@ -1306,7 +1306,9 @@ window.GIGS = [
   },
   {
     "lineup": [
-      "DECEITS"
+      "DECEITS",
+      "The Veil",
+      "Cheap Coffins"
     ],
     "date": "2026-12-04",
     "venue": "The Vanguard",
@@ -1317,7 +1319,7 @@ window.GIGS = [
     "price": "A$49 GA + A$2.95/order",
     "availability": "GA selector; advertised 17:00 online cutoff; 18+",
     "fit": "Heavier-edged Los Angeles darkwave and post-punk for a different side of the week",
-    "source": "Moshtix official billing. No supports seen.",
+    "source": "Moshtix official ticket listing for 19:00; performing support The Veil confirms both supports and links the same ticket: https://linktr.ee/theveilband",
     "id": "g22-1",
     "rank": 22,
     "groupId": "group-22",
@@ -1332,6 +1334,20 @@ window.GIGS = [
         "url": "https://open.spotify.com/artist/7DwVOsVpXsANbs3cHOs6zh",
         "trackUrl": "https://open.spotify.com/track/5uaDveMzUmS4Pso3eJTbT4",
         "trackName": "Please, Wake Up"
+      },
+      {
+        "name": "The Veil",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/4kvVFrWBlGfRiorxvb0Emj",
+        "trackUrl": "https://open.spotify.com/track/73i36dvlf0wGClGTxPhLxP",
+        "trackName": "Grey Metal"
+      },
+      {
+        "name": "Cheap Coffins",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/0QKc31fT7T0azixKY7xsUj",
+        "trackUrl": "https://open.spotify.com/track/6qjt6qbkMEs7uXxRxlSn5c",
+        "trackName": "God Mirror"
       }
     ]
   },
@@ -1379,6 +1395,115 @@ window.GIGS = [
         "url": "https://open.spotify.com/artist/02ngaZWfkvv0Fzmh7FhJqj",
         "trackUrl": "https://open.spotify.com/track/1Q1g37uNyX1RDJy7wT62RC",
         "trackName": "Ceiling Fan"
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "The Engine",
+      "Boiling Hot Politician"
+    ],
+    "date": "2026-12-04",
+    "venue": "Sneaky Possum",
+    "suburb": "Chippendale",
+    "time": "19:00",
+    "style": "Post-punk / post-hardcore / noise rock",
+    "url": "https://tickets.wearecoral.org/e/the-engine-live-in-the-attic",
+    "price": "Price unconfirmed",
+    "availability": "First show; price and ticket availability unverified.",
+    "fit": "A small-room local bill for abrasive guitar and jagged post-punk.",
+    "source": "Official Coral listing and artist-submitted bill https://gigtea.com.au/e/d9061ee1-65fd-4987-93a8-b4a0efdb23d1",
+    "id": "g24-1",
+    "rank": 24,
+    "groupId": "group-24",
+    "dates": [
+      "2026-12-04"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "The Engine",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/5i3cjWes0xYvWVPH6R2Fah",
+        "trackUrl": "https://open.spotify.com/track/4f4ntEIVYrpmlouRs8BoS3",
+        "trackName": "Rorschach"
+      },
+      {
+        "name": "Boiling Hot Politician",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/4FLLZfICtuilG8u8uSgTEf",
+        "trackUrl": "https://open.spotify.com/track/0qzdeXmK4s638nClLQfsoM",
+        "trackName": "MAFS"
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "The Engine"
+    ],
+    "date": "2026-12-05",
+    "venue": "Sneaky Possum",
+    "suburb": "Chippendale",
+    "time": "19:00",
+    "style": "Post-punk / post-hardcore / noise rock",
+    "url": "https://tickets.wearecoral.org/e/the-engine-live-in-the-attic-2nd-show",
+    "price": "Price unconfirmed",
+    "availability": "Separate second show; price and ticket availability unverified.",
+    "fit": "A second night of this local noise-rock and post-punk set.",
+    "source": "Official Coral second-show listing; no Saturday support verified.",
+    "id": "g24-2",
+    "rank": 25,
+    "groupId": "group-24",
+    "dates": [
+      "2026-12-05"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "The Engine",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/5i3cjWes0xYvWVPH6R2Fah",
+        "trackUrl": "https://open.spotify.com/track/4f4ntEIVYrpmlouRs8BoS3",
+        "trackName": "Rorschach"
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "The Reytons",
+      "Casey Lowery"
+    ],
+    "date": "2026-12-04",
+    "venue": "Metro Theatre",
+    "suburb": "Sydney",
+    "time": "20:00",
+    "style": "Indie rock / alternative rock",
+    "url": "https://www.metrotheatre.com.au/event/the-reytons-2/",
+    "price": "A$84.90 advertised by promoter",
+    "availability": "18+; checkout fees and inventory not verified.",
+    "fit": "A lighter alternative-rock option with a guitar-driven UK indie headline set.",
+    "source": "Metro Theatre confirms Sydney time and support. Official seller https://premier.ticketek.com.au/shows/show.aspx?sh=REYTNS26; advertised Australian tour price https://www.destroyalllines.com/tours/the-reytons",
+    "id": "g25-1",
+    "rank": 26,
+    "groupId": "group-25",
+    "dates": [
+      "2026-12-04"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "The Reytons",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/3RHoFGKe6KE3LLml7ujPKJ",
+        "trackUrl": "https://open.spotify.com/track/3dh3mOP8jfv4zbJl3HbuQK",
+        "trackName": "On the Back Burner"
+      },
+      {
+        "name": "Casey Lowery",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/35Bteh0kYNrDTyBOG1BDvD",
+        "trackUrl": "https://open.spotify.com/track/05tmDr5fUBU8SCjvwiMJyE",
+        "trackName": "Low Mood Season"
       }
     ]
   }
