@@ -1,4 +1,4 @@
-/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 30 November 2026; no checkout tested. */
+/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 1 December 2026; no checkout tested. */
 window.GIGS = [
   {
     "lineup": [
@@ -44,7 +44,7 @@ window.GIGS = [
     "url": "https://goodthingsfest.com.au/event-info",
     "price": "Adult / youth GA A$274.95 advertised",
     "availability": "16+. Adult and youth tiers displayed; further fee and checkout availability unverified.",
-    "fit": "Modern heavy picks: vianova 12:20 S4, House of Protection 12:50 S3, Feel the Pain 13:30 S5, Polaris 17:30 S2, Spiritbox 18:30 S1 and Alexisonfire’s Crisis set 19:30 S4. Train via Lidcombe Platform Zero; Olympic Park to Central extras every 15 minutes from 22:00 to midnight.",
+    "fit": "Modern heavy picks: vianova 12:20 S4, House of Protection 12:50 S3, Feel the Pain 13:30 S5, Polaris 17:30 S2, Spiritbox 18:30 S1 and Alexisonfire’s Crisis set 19:30 S4. Train via Lidcombe Platform Zero; Olympic Park to Central extras every 15 minutes from 22:00 to midnight. Dec 5–6: L2/L3 trams replaced by buses; T1/T5 western rail replacement via Granville. Check Transport for NSW for the 526 diversion.",
     "source": "Official Sydney playing-times PDF, promoter lineup and battle winners, venue date and seller GA. https://www.goodthingsfestival.com.au/band-comp https://www.sydneyshowground.com.au/whats-on/good-things-festival/ https://tickets-gen.goodthingsfestival.com.au/outlet/event/1b87d5ef-df7f-4be4-a2a6-f3a2efda46d3 https://transportnsw.info/events/2026/12/good-things-festival-2026",
     "id": "g01-1",
     "rank": 1,
@@ -393,6 +393,58 @@ window.GIGS = [
   },
   {
     "lineup": [
+      "Dark Order",
+      "BrainTattoo",
+      "Twin Palace",
+      "Bad Absalom"
+    ],
+    "date": "2026-12-05",
+    "venue": "The Duke of Enmore",
+    "suburb": "Enmore",
+    "time": "20:00 first set",
+    "style": "Thrash metal / heavy alternative rock",
+    "url": "https://www.oddculture.group/event/duke-gig-guide",
+    "price": "Free entry advertised",
+    "availability": "BrainTattoo advertises 18:30 doors and free entry; capacity unverified.",
+    "fit": "Old-school Sydney thrash on a local four-band pub bill.",
+    "source": "Duke official: Dark Order 20:00, Twin Palace 22:00, Bad Absalom 23:00. BrainTattoo’s own event copy confirms their act, doors and free entry: https://happeningnext.com/event/live-at-the-duke-with-bad-absalom-twin-palace-braintattoo-and-dark-order-eid3a0ebvs8o9",
+    "id": "g26-1",
+    "rank": 4,
+    "groupId": "group-26",
+    "dates": [
+      "2026-12-05"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Dark Order",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/51FlUDQZXQzjd8gx8VoymB",
+        "trackUrl": "https://open.spotify.com/track/11ogf5yYiPPC2EovcdCM8W",
+        "trackName": "Operation Condor"
+      },
+      {
+        "name": "BrainTattoo",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/3zcxc3mo1piudRD3eL0QWM",
+        "trackUrl": "https://open.spotify.com/track/6gMPIWHAk2yxY3yuQDV8it",
+        "trackName": "Kicking the Hare Out"
+      },
+      {
+        "name": "Twin Palace",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Bad Absalom",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/318wH3I7iiUQykVe37De0g",
+        "trackUrl": "https://open.spotify.com/track/0O6hBWFQVxIMnMe69g7rb1",
+        "trackName": "Greys"
+      }
+    ]
+  },
+  {
+    "lineup": [
       "Rise Against",
       "Dropkick Murphys",
       "Haywire"
@@ -404,11 +456,11 @@ window.GIGS = [
     "style": "Melodic hardcore / punk rock",
     "url": "https://www.sydneyoperahouse.com/on-the-steps/rise-against",
     "price": "A$199.90 + A$8.95/order",
-    "availability": "Unreserved standing. Current checkout inventory not verified.",
+    "availability": "Unreserved standing; children 15 and under must be accompanied. Outdoor event proceeds in rain unless the venue deems it unsafe. Checkout inventory unverified.",
     "fit": "Melodic hardcore with big choruses, Boston punk and a heavier opening set.",
     "source": "Opera House venue and Live Nation confirm dates, lineup and all three set times. https://www.livenation.com.au/event/rise-against-sydney-tickets-edp1676591; Ticketmaster also advertises A$199.90 standard with a fee from A$5/order: https://www.ticketmaster.com.au/rise-against-sydney-01-12-2026/event/130064A58E822523",
     "id": "g04-1",
-    "rank": 4,
+    "rank": 5,
     "groupId": "group-04",
     "dates": [
       "2026-12-01"
@@ -456,7 +508,7 @@ window.GIGS = [
     "fit": "Four heavy underground bands in a small all-ages, alcohol-free space.",
     "source": "https://www.eventbrite.com/e/arterial-wound-exchange-of-power-face-to-foot-old-heathens-tickets-2003283920132 Four-band bill confirmed by organizer; aggregator says from A$15 but primary price check separate.",
     "id": "g05-1",
-    "rank": 5,
+    "rank": 6,
     "groupId": "group-05",
     "dates": [
       "2026-12-04"
@@ -493,6 +545,121 @@ window.GIGS = [
       }
     ],
     "eventTitle": "Arterial Wound + Old Heathens"
+  },
+  {
+    "lineup": [
+      "Pyrefly",
+      "T-Rex Autopsy",
+      "Noveaux",
+      "Virescent",
+      "Conspiracy Lunch"
+    ],
+    "date": "2026-12-06",
+    "venue": "Elton Chong",
+    "suburb": "Penrith",
+    "time": "15:00 listed",
+    "style": "Metalcore / metal / alternative heavy rock",
+    "url": "https://www.eltonchong.com.au/whatson",
+    "price": "Free entry advertised",
+    "availability": "Venue lists free entry; capacity unverified.",
+    "fit": "Free Sunday Western Sydney bill led by Pyrefly, with crushing metal and melodic heavy alternatives.",
+    "source": "Elton Chong’s official Ez’s B’Day Bash listing names five bands and the DJ separately.",
+    "id": "g27-1",
+    "rank": 7,
+    "groupId": "group-27",
+    "dates": [
+      "2026-12-06"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Pyrefly",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/0hJt6OTc4A7sx4yp34iWFO",
+        "trackUrl": "https://open.spotify.com/track/5323wNZnrgahGOvabCJtMr",
+        "trackName": "The Void"
+      },
+      {
+        "name": "T-Rex Autopsy",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/44gXLNE4o4qP5ZO9I9lsT4",
+        "trackUrl": "https://open.spotify.com/track/27CnJYQe24SMFFstivE7HQ",
+        "trackName": "Ibn Sina"
+      },
+      {
+        "name": "Noveaux",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/2fsPGGcZFhul4aCRKUO3NJ",
+        "trackUrl": "https://open.spotify.com/track/4CGHtPGgRb1V2evld4qg1J",
+        "trackName": "Denied"
+      },
+      {
+        "name": "Virescent",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/7HqWHrMPA7Ce546SWYJM1i",
+        "trackUrl": "https://open.spotify.com/track/7ABlQuRhCPesAEBbCvFmGM",
+        "trackName": "SOUPLEX"
+      },
+      {
+        "name": "Conspiracy Lunch",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/6UJAzw1LbAvXIlePj0Ks5C",
+        "trackUrl": "https://open.spotify.com/track/0hWUZoqoxXqnrrtg4WqYym",
+        "trackName": "Not My Problem"
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "Halcyon Reign",
+      "Bitter Kings",
+      "Aircrash",
+      "Tamara Roldan"
+    ],
+    "date": "2026-12-04",
+    "venue": "Elton Chong",
+    "suburb": "Penrith",
+    "time": "20:00 listed",
+    "style": "Progressive metal / sludge / heavy alternative",
+    "url": "https://www.moshtix.com.au/v2/event/elton-chong-presents-halcyon-reign-bitter-kings-aircrash-tamara-roldan/202822",
+    "price": "A$20 GA advertised",
+    "availability": "18+; ticket selector shown, checkout availability unverified.",
+    "fit": "Progressive heavy riffs and sludge from a small-room Western Sydney bill.",
+    "source": "Elton Chong and Moshtix date header match; artist spelling from Moshtix. https://www.eltonchong.com.au/whatson",
+    "id": "g28-1",
+    "rank": 8,
+    "groupId": "group-28",
+    "dates": [
+      "2026-12-04"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Halcyon Reign",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/2r1S6cjPNK1qOLHLRiEl8i",
+        "trackUrl": "https://open.spotify.com/track/2F9BXca3zrDTHGJQ8xBn5w",
+        "trackName": "The Kraken"
+      },
+      {
+        "name": "Bitter Kings",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/5MGtFkuIpenbdPOLkYvDZl",
+        "trackUrl": "https://open.spotify.com/track/7an3AWoUiUd3cUsfBmD5G2",
+        "trackName": "Jeremy The Magpie"
+      },
+      {
+        "name": "Aircrash",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Tamara Roldan",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/4UXMp3lWpu98qtVun1RhjQ",
+        "trackUrl": "https://open.spotify.com/track/5IdRJjd6KsbLuVvkekXOKM",
+        "trackName": "Now Wasn't Our Time"
+      }
+    ]
   },
   {
     "lineup": [
@@ -534,7 +701,7 @@ window.GIGS = [
     "fit": "A full day of local and interstate punk and hardcore, with both waged and unwaged prices.",
     "source": "https://crowbarsyd.oztix.com.au/outlet/event/e8ab3639-ce25-42d6-8ccc-432df34780b1?Event=254549 18+, ends 22:30; seller names 26 acts while copy says 25; use list not count if needed.",
     "id": "g06-1",
-    "rank": 6,
+    "rank": 9,
     "groupId": "group-06",
     "dates": [
       "2026-12-06"
@@ -687,7 +854,7 @@ window.GIGS = [
     "date": "2026-12-03",
     "venue": "The Chippo Hotel",
     "suburb": "Chippendale",
-    "time": "18:30 doors; music from 19:20",
+    "time": "18:30 doors; bands 19:20–22:00",
     "style": "Hard rock / grunge / punk",
     "url": "https://www.moshtix.com.au/v2/event/playne-jayne-live-at-goodspace-gallery-with-orange-empress-our-thing/202075",
     "price": "GA A$18.35",
@@ -695,7 +862,7 @@ window.GIGS = [
     "fit": "Three local bands with big riffs and a garage, grunge and punk crossover.",
     "source": "Promoter ticket listing confirms the three acts; Goodspace Gallery at The Chippo Hotel. https://www.moshtix.com.au/v2/event/playne-jayne-live-at-goodspace-gallery-with-orange-empress-our-thing/202075",
     "id": "g07-1",
-    "rank": 7,
+    "rank": 10,
     "groupId": "group-07",
     "dates": [
       "2026-12-03"
@@ -721,97 +888,6 @@ window.GIGS = [
   },
   {
     "lineup": [
-      "Uncle Acid & The Deadbeats",
-      "Khan"
-    ],
-    "date": "2026-12-03",
-    "venue": "Crowbar",
-    "suburb": "Leichhardt",
-    "time": "20:00 listed",
-    "style": "Doom / psychedelic heavy rock",
-    "url": "https://tickets.oztix.com.au/outlet/event/81a3092a-2756-4351-bc5c-229c300b0cb9",
-    "price": "Sold out; former GA A$79.90",
-    "availability": "18+. Official seller marks sold out; no current primary allocation verified.",
-    "fit": "Fuzzed-out doom and psychedelic heaviness with a three-piece progressive stoner support.",
-    "source": "Oztix promoter listing names Khan, venue and time, with allocation marked sold out.",
-    "id": "g08-1",
-    "rank": 8,
-    "groupId": "group-08",
-    "dates": [
-      "2026-12-03"
-    ],
-    "calendarAvailable": false,
-    "artists": [
-      {
-        "name": "Uncle Acid & The Deadbeats",
-        "status": "Exact playable representative recording; not a setlist guarantee.",
-        "url": "https://open.spotify.com/artist/16PcI6JjJuUfPlsX8Ffvfl",
-        "trackUrl": "https://open.spotify.com/track/2f9K9Gm9CLj0eKFW3BQZE8",
-        "trackName": "I'll Cut You Down"
-      },
-      {
-        "name": "Khan",
-        "status": "Exact playable representative recording; not a setlist guarantee.",
-        "url": "https://open.spotify.com/artist/58HjcrZgkKUaldPPK7BuDX",
-        "trackUrl": "https://open.spotify.com/track/1nfhaqkZqktkV99ICyhOKw",
-        "trackName": "Monsoons"
-      }
-    ]
-  },
-  {
-    "lineup": [
-      "Fear of Horses",
-      "Our Mutual Friend",
-      "C’est La Vie",
-      "Buffy"
-    ],
-    "date": "2026-12-05",
-    "venue": "The Chippo Hotel",
-    "suburb": "Chippendale",
-    "time": "19:00–23:00 advertised",
-    "style": "Emo rock",
-    "url": "https://events.humanitix.com/fear-of-horses-eora/tickets",
-    "price": "A$16.75 GA advertised",
-    "availability": "GA shown by Humanitix; checkout availability and any further fees not verified.",
-    "fit": "An energetic local bill on the heavy side of Sydney guitar music.",
-    "source": "https://events.humanitix.com/fear-of-horses-eora Early ticket price not exposed in page text.",
-    "id": "g09-1",
-    "rank": 9,
-    "groupId": "group-09",
-    "dates": [
-      "2026-12-05"
-    ],
-    "calendarAvailable": false,
-    "artists": [
-      {
-        "name": "Fear of Horses",
-        "status": "Exact playable representative recording; not a setlist guarantee.",
-        "url": "https://open.spotify.com/artist/7xOHTpszt5y2zxI4t6AHLP",
-        "trackUrl": "https://open.spotify.com/track/6Osm1I63sEAyKs3M2BKr65",
-        "trackName": "Changing"
-      },
-      {
-        "name": "Our Mutual Friend",
-        "status": "Exact playable representative recording; not a setlist guarantee.",
-        "url": "https://open.spotify.com/artist/1Xx9GRtX8Wl3tvGmgcDrnm",
-        "trackUrl": "https://open.spotify.com/track/6UiF5AGfofjIFlDzw7Xvhf",
-        "trackName": "by your side"
-      },
-      {
-        "name": "C’est La Vie",
-        "status": "Exact playable representative recording; not a setlist guarantee.",
-        "url": "https://open.spotify.com/artist/58MdI45IfJZxmW2S1dYCd1",
-        "trackUrl": "https://open.spotify.com/track/6fvlPGPbNMmzOZXzt6PqZ6",
-        "trackName": "cadel's song"
-      },
-      {
-        "name": "Buffy",
-        "status": "No exact playable Spotify recording verified; no namesake substituted."
-      }
-    ]
-  },
-  {
-    "lineup": [
       "Hekate",
       "Nunchukka Superfly",
       "Black Owl Duet"
@@ -827,7 +903,7 @@ window.GIGS = [
     "fit": "A smaller alternative-guitar option alongside the heavier bills.",
     "source": "https://www.deadsetdarlo.com.au/whats-on/hekate.html 17:00 doors; price not stated.",
     "id": "g10-1",
-    "rank": 10,
+    "rank": 11,
     "groupId": "group-10",
     "dates": [
       "2026-12-05"
@@ -868,7 +944,7 @@ window.GIGS = [
     "fit": "An energetic local bill on the heavy side of Sydney guitar music.",
     "source": "https://www.moshtix.com.au/v2/event/after-dark-w-maxwell-jxhn-exit-future-static-haven/202278 18+; live bands 20:00–23:00, DJs after.",
     "id": "g11-1",
-    "rank": 11,
+    "rank": 12,
     "groupId": "group-11",
     "dates": [
       "2026-12-04"
@@ -910,7 +986,7 @@ window.GIGS = [
     "fit": "An energetic local bill on the heavy side of Sydney guitar music.",
     "source": "https://tickets.oztix.com.au/outlet/event/3922c6f6-fdae-4bf3-96d9-91c801fbf555 18+; early bird exhausted; supports derived from organiser event-body mirror https://stayhappening.com/e/public-figures-push-my-buttons-tour-%E2%80%94-gadigal-sydney-E2IT057HTEO corroborated by SydneyMusic/Gigtea; Oztix body generic.",
     "id": "g12-1",
-    "rank": 12,
+    "rank": 13,
     "groupId": "group-12",
     "dates": [
       "2026-12-04"
@@ -956,7 +1032,7 @@ window.GIGS = [
     "fit": "Dark melodic rock and metal textures, with a more intimate sideshow than the main festival.",
     "source": "Official Moshtix lists Kami Kehoe and Sydney support YAGKI in the Oxford Art Factory Main Room.",
     "id": "g13-1",
-    "rank": 13,
+    "rank": 14,
     "groupId": "group-13",
     "dates": [
       "2026-12-02"
@@ -976,44 +1052,6 @@ window.GIGS = [
         "url": "https://open.spotify.com/artist/1ICD9z7waFlpX0RHl2V80Y",
         "trackUrl": "https://open.spotify.com/track/3yRDuQPi6xNaTQ0gf8ElbO",
         "trackName": "Chasing"
-      }
-    ]
-  },
-  {
-    "lineup": [
-      "Superhands",
-      "Ollie Ashby",
-      "The Geodes"
-    ],
-    "date": "2026-12-03",
-    "venue": "Mixtape Brewing & Bar",
-    "suburb": "Marrickville",
-    "time": "Music from 19:30",
-    "style": "Alt-punk / garage rock",
-    "url": "https://www.mixtapebrewing.com.au/whatson/htuok6h2hc03hrpvzwsguemmrh8w34",
-    "price": "Free",
-    "availability": "18+. Free per venue; capacity not verified.",
-    "fit": "A smaller alternative-guitar option alongside the heavier bills.",
-    "source": "https://www.mixtapebrewing.com.au/whatson/htuok6h2hc03hrpvzwsguemmrh8w34 Music from 19:30; 18+. Artist-submitted Gigtea confirms plural spelling and full name Oliver Ashby; venue title says Superhand + ollie ashby while body says SUPERHANDS.",
-    "id": "g14-1",
-    "rank": 14,
-    "groupId": "group-14",
-    "dates": [
-      "2026-12-03"
-    ],
-    "calendarAvailable": false,
-    "artists": [
-      {
-        "name": "Superhands",
-        "status": "No exact playable Spotify recording verified; no namesake substituted."
-      },
-      {
-        "name": "Ollie Ashby",
-        "status": "No exact playable Spotify recording verified; no namesake substituted."
-      },
-      {
-        "name": "The Geodes",
-        "status": "No exact playable Spotify recording verified; no namesake substituted."
       }
     ]
   },
@@ -1052,6 +1090,135 @@ window.GIGS = [
   },
   {
     "lineup": [
+      "Uncle Acid & The Deadbeats",
+      "Khan"
+    ],
+    "date": "2026-12-03",
+    "venue": "Crowbar",
+    "suburb": "Leichhardt",
+    "time": "20:00 listed",
+    "style": "Doom / psychedelic heavy rock",
+    "url": "https://tickets.oztix.com.au/outlet/event/81a3092a-2756-4351-bc5c-229c300b0cb9",
+    "price": "Sold out; former GA A$79.90",
+    "availability": "18+. Official seller marks sold out; no current primary allocation verified.",
+    "fit": "Fuzzed-out doom and psychedelic heaviness with a three-piece progressive stoner support.",
+    "source": "Oztix promoter listing names Khan, venue and time, with allocation marked sold out.",
+    "id": "g08-1",
+    "rank": 16,
+    "groupId": "group-08",
+    "dates": [
+      "2026-12-03"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Uncle Acid & The Deadbeats",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/16PcI6JjJuUfPlsX8Ffvfl",
+        "trackUrl": "https://open.spotify.com/track/2f9K9Gm9CLj0eKFW3BQZE8",
+        "trackName": "I'll Cut You Down"
+      },
+      {
+        "name": "Khan",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/58HjcrZgkKUaldPPK7BuDX",
+        "trackUrl": "https://open.spotify.com/track/1nfhaqkZqktkV99ICyhOKw",
+        "trackName": "Monsoons"
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "Fear of Horses",
+      "Our Mutual Friend",
+      "C’est La Vie",
+      "Buffy"
+    ],
+    "date": "2026-12-05",
+    "venue": "The Chippo Hotel",
+    "suburb": "Chippendale",
+    "time": "19:00–23:00 advertised",
+    "style": "Emo rock",
+    "url": "https://events.humanitix.com/fear-of-horses-eora/tickets",
+    "price": "A$16.75 GA advertised",
+    "availability": "GA shown by Humanitix; checkout availability and any further fees not verified.",
+    "fit": "An energetic local bill on the heavy side of Sydney guitar music.",
+    "source": "https://events.humanitix.com/fear-of-horses-eora Early ticket price not exposed in page text.",
+    "id": "g09-1",
+    "rank": 17,
+    "groupId": "group-09",
+    "dates": [
+      "2026-12-05"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Fear of Horses",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/7xOHTpszt5y2zxI4t6AHLP",
+        "trackUrl": "https://open.spotify.com/track/6Osm1I63sEAyKs3M2BKr65",
+        "trackName": "Changing"
+      },
+      {
+        "name": "Our Mutual Friend",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/1Xx9GRtX8Wl3tvGmgcDrnm",
+        "trackUrl": "https://open.spotify.com/track/6UiF5AGfofjIFlDzw7Xvhf",
+        "trackName": "by your side"
+      },
+      {
+        "name": "C’est La Vie",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/58MdI45IfJZxmW2S1dYCd1",
+        "trackUrl": "https://open.spotify.com/track/6fvlPGPbNMmzOZXzt6PqZ6",
+        "trackName": "cadel's song"
+      },
+      {
+        "name": "Buffy",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "Superhands",
+      "Ollie Ashby",
+      "The Geodes"
+    ],
+    "date": "2026-12-03",
+    "venue": "Mixtape Brewing & Bar",
+    "suburb": "Marrickville",
+    "time": "Music from 19:30",
+    "style": "Alt-punk / garage rock",
+    "url": "https://www.mixtapebrewing.com.au/whatson/htuok6h2hc03hrpvzwsguemmrh8w34",
+    "price": "Free",
+    "availability": "18+. Free per venue; capacity not verified.",
+    "fit": "A smaller alternative-guitar option alongside the heavier bills.",
+    "source": "https://www.mixtapebrewing.com.au/whatson/htuok6h2hc03hrpvzwsguemmrh8w34 Music from 19:30; 18+. Artist-submitted Gigtea confirms plural spelling and full name Oliver Ashby; venue title says Superhand + ollie ashby while body says SUPERHANDS.",
+    "id": "g14-1",
+    "rank": 18,
+    "groupId": "group-14",
+    "dates": [
+      "2026-12-03"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Superhands",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Ollie Ashby",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "The Geodes",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      }
+    ]
+  },
+  {
+    "lineup": [
       "Dirty Harry",
       "Bennett's Grove"
     ],
@@ -1066,7 +1233,7 @@ window.GIGS = [
     "fit": "A lighter local side option for the week’s guitar-led shows.",
     "source": "https://tickets.oztix.com.au/outlet/event/4d47e1ac-0f51-409b-a9b5-3997e8eb9c79 Use promoter’s 21:00, not artist Gigtea 22:00.",
     "id": "g16-1",
-    "rank": 16,
+    "rank": 19,
     "groupId": "group-16",
     "dates": [
       "2026-12-04"
@@ -1104,7 +1271,7 @@ window.GIGS = [
     "fit": "A smaller alternative-guitar option alongside the heavier bills.",
     "source": "https://events.humanitix.com/lorelei-w-cherubs-son-superblock-and-livid All ages with parent/adult guardian for minors. Ticket title identifies Cherubs Son; description has stray typo.",
     "id": "g17-1",
-    "rank": 17,
+    "rank": 20,
     "groupId": "group-17",
     "dates": [
       "2026-12-04"
@@ -1146,7 +1313,7 @@ window.GIGS = [
     "fit": "A smaller alternative-guitar option alongside the heavier bills.",
     "source": "https://botanyviewhotel.oztix.com.au/outlet/event/3800b431-99c4-42c1-b1cc-b75f4ded2fac?Event=252921 18+; use primary 20:00, not aggregator 19:00.",
     "id": "g18-1",
-    "rank": 18,
+    "rank": 21,
     "groupId": "group-18",
     "dates": [
       "2026-12-05"
@@ -1190,7 +1357,7 @@ window.GIGS = [
     "fit": "A smaller alternative-guitar option alongside the heavier bills.",
     "source": "Official Oztix EP launch listing confirms the bill, 20:00 and A$20 GA.",
     "id": "g19-1",
-    "rank": 19,
+    "rank": 22,
     "groupId": "group-19",
     "dates": [
       "2026-12-04"
@@ -1230,7 +1397,7 @@ window.GIGS = [
     "fit": "Chunky heavy-pop guitars and a scene-relevant Sydney support.",
     "source": "Promoter/Moshtix listing confirms Sydney Closure and allocation status.",
     "id": "g20-1",
-    "rank": 20,
+    "rank": 23,
     "groupId": "group-20",
     "dates": [
       "2026-12-01"
@@ -1272,7 +1439,7 @@ window.GIGS = [
     "fit": "A DIY punk and hardcore tape launch in an independent Petersham bookshop.",
     "source": "DIY event/flyer; spellings may be stylized, see flyer.",
     "id": "g21-1",
-    "rank": 21,
+    "rank": 24,
     "groupId": "group-21",
     "dates": [
       "2026-12-05"
@@ -1321,7 +1488,7 @@ window.GIGS = [
     "fit": "Heavier-edged Los Angeles darkwave and post-punk for a different side of the week",
     "source": "Moshtix official ticket listing for 19:00; performing support The Veil confirms both supports and links the same ticket: https://linktr.ee/theveilband",
     "id": "g22-1",
-    "rank": 22,
+    "rank": 25,
     "groupId": "group-22",
     "dates": [
       "2026-12-04"
@@ -1368,7 +1535,7 @@ window.GIGS = [
     "fit": "Alternative rock balancing shoegaze textures and heavier guitar bursts",
     "source": "Opera House official; Ticketmaster standard tier https://www.ticketmaster.com.au/wolf-alice-australian-tour-2026-sydney-04-12-2026/event/1300643EE746E004",
     "id": "g23-1",
-    "rank": 23,
+    "rank": 26,
     "groupId": "group-23",
     "dates": [
       "2026-12-04"
@@ -1414,7 +1581,7 @@ window.GIGS = [
     "fit": "A small-room local bill for abrasive guitar and jagged post-punk.",
     "source": "Official Coral listing and artist-submitted bill https://gigtea.com.au/e/d9061ee1-65fd-4987-93a8-b4a0efdb23d1",
     "id": "g24-1",
-    "rank": 24,
+    "rank": 27,
     "groupId": "group-24",
     "dates": [
       "2026-12-04"
@@ -1452,7 +1619,7 @@ window.GIGS = [
     "fit": "A second night of this local noise-rock and post-punk set.",
     "source": "Official Coral second-show listing; no Saturday support verified.",
     "id": "g24-2",
-    "rank": 25,
+    "rank": 28,
     "groupId": "group-24",
     "dates": [
       "2026-12-05"
@@ -1484,7 +1651,7 @@ window.GIGS = [
     "fit": "A lighter alternative-rock option with a guitar-driven UK indie headline set.",
     "source": "Metro Theatre confirms Sydney time and support. Official seller https://premier.ticketek.com.au/shows/show.aspx?sh=REYTNS26; advertised Australian tour price https://www.destroyalllines.com/tours/the-reytons",
     "id": "g25-1",
-    "rank": 26,
+    "rank": 29,
     "groupId": "group-25",
     "dates": [
       "2026-12-04"
@@ -1504,6 +1671,210 @@ window.GIGS = [
         "url": "https://open.spotify.com/artist/35Bteh0kYNrDTyBOG1BDvD",
         "trackUrl": "https://open.spotify.com/track/05tmDr5fUBU8SCjvwiMJyE",
         "trackName": "Low Mood Season"
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "Neon Rust",
+      "Parallel Processing",
+      "Vanity Project"
+    ],
+    "date": "2026-12-02",
+    "venue": "Lazybones Lounge",
+    "suburb": "Marrickville",
+    "time": "18:00 doors; bands 19:30, 20:30 and 21:30",
+    "style": "Alternative rock / grunge",
+    "url": "https://www.moshtix.com.au/v2/event/lvl-1-off-the-clock-%F0%9F%8E%B8-presented-by-all-age-music/200485",
+    "price": "A$22.13 GA + A$1.10/order",
+    "availability": "Level 1; online GA cutoff 18:00. Checkout stock unverified.",
+    "fit": "Three Sydney bands spanning rock, alternative and grunge in a small club.",
+    "source": "Official All Age Music seller confirms the three named sets and GA fee.",
+    "id": "g29-1",
+    "rank": 30,
+    "groupId": "group-29",
+    "dates": [
+      "2026-12-02"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Neon Rust",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Parallel Processing",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Vanity Project",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "The Dandy Warhols",
+      "Nice Biscuit"
+    ],
+    "date": "2026-12-01",
+    "venue": "Enmore Theatre",
+    "suburb": "Newtown",
+    "time": "Nice Biscuit 20:00; The Dandy Warhols 21:00",
+    "style": "Alternative rock / psych rock / shoegaze",
+    "url": "https://www.enmoretheatre.com.au/event/the-dandy-warhols-2/",
+    "price": "From A$98.90 advertised tour price",
+    "availability": "18+ standing; under-18s in reserved seating only. Sydney checkout price and stock unverified.",
+    "fit": "A psych-rock and shoegaze alternative, with Brisbane’s Nice Biscuit opening.",
+    "source": "Venue running times and performing artist confirm support; promoter tour price https://www.sbmpresents.com/tours/the-dandy-warhols-2026",
+    "id": "g30-1",
+    "rank": 31,
+    "groupId": "group-30",
+    "dates": [
+      "2026-12-01"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "The Dandy Warhols",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/7siPLyFwRFYQkKgWKJ5Sod",
+        "trackUrl": "https://open.spotify.com/track/3APHT3KjbHi9OllkVQsuXF",
+        "trackName": "Bohemian Like You"
+      },
+      {
+        "name": "Nice Biscuit",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/1HDNxhUcc8y6JukY45KHyv",
+        "trackUrl": "https://open.spotify.com/track/6qxM7q9yUCID0qT69Rf2r7",
+        "trackName": "Candle"
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "Midnight Howlers",
+      "Boys At The Back"
+    ],
+    "date": "2026-12-04",
+    "venue": "The Duke of Enmore",
+    "suburb": "Enmore",
+    "time": "21:00 first listed band; Boys At The Back 23:00",
+    "style": "Alternative rock / post-punk",
+    "url": "https://www.oddculture.group/event/duke-gig-guide",
+    "price": "Price unconfirmed",
+    "availability": "Venue’s 22:00 artist slot is not confirmed by name.",
+    "fit": "A late Enmore pub bill with local guitar music.",
+    "source": "Official venue gives exact listed sets. Social Strangers appear in secondary listings but are not confirmed for the placeholder slot.",
+    "id": "g33-1",
+    "rank": 32,
+    "groupId": "group-33",
+    "dates": [
+      "2026-12-04"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Midnight Howlers",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Boys At The Back",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "AURELIUS",
+      "Pixie Minerva",
+      "Hearts",
+      "Daysea",
+      "Grace Curran",
+      "Lucy Bollinger"
+    ],
+    "date": "2026-12-05",
+    "venue": "Sean & Dolly’s",
+    "suburb": "Kings Cross",
+    "time": "17:00 doors",
+    "style": "Heavy rock / mixed live bill",
+    "url": "https://redinkz.com.au/event/aurelius-sean-dollys-heroes-villains-party/",
+    "price": "Free entry advertised",
+    "availability": "Promoter advertises free entry; capacity unverified.",
+    "fit": "A local heavy-rock headliner at a small basement venue, with a mixed-genre undercard.",
+    "source": "Red Inkz organiser and Sean & Dolly’s gig guide https://seananddollys.com/whats-on/",
+    "id": "g32-1",
+    "rank": 33,
+    "groupId": "group-32",
+    "dates": [
+      "2026-12-05"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "AURELIUS",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/5HKfFZACDD5UEUi1HRlLSm",
+        "trackUrl": "https://open.spotify.com/track/15MEpjm2NbS7IOpqw7PRSh",
+        "trackName": "The Forgotten"
+      },
+      {
+        "name": "Pixie Minerva",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Hearts",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Daysea",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Grace Curran",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Lucy Bollinger",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "Fret",
+      "Room 109",
+      "Massive Issues"
+    ],
+    "date": "2026-12-06",
+    "venue": "Wings and Tins Dee Why",
+    "suburb": "Dee Why",
+    "time": "14:30 doors; listed end 18:00",
+    "style": "Local rock",
+    "url": "https://events.humanitix.com/fret-w-room-109-and-massive-issues/tickets",
+    "price": "A$11.53 presale incl. fee / A$15 door advertised",
+    "availability": "Venue advertises door tickets; stock or capacity unverified.",
+    "fit": "A Sunday afternoon pub bill of three local rock acts playing originals.",
+    "source": "Venue-hosted Humanitix event confirms bill and advertised door price; its ticket page lists A$10 + A$1.53.",
+    "id": "g31-1",
+    "rank": 34,
+    "groupId": "group-31",
+    "dates": [
+      "2026-12-06"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Fret",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Room 109",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Massive Issues",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
       }
     ]
   }
