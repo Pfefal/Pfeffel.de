@@ -1,4 +1,4 @@
-/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 1 December 2026; no checkout tested. */
+/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 2 December 2026; no checkout tested. */
 window.GIGS = [
   {
     "lineup": [
@@ -1877,5 +1877,276 @@ window.GIGS = [
         "status": "No exact playable Spotify recording verified; no namesake substituted."
       }
     ]
+  },
+  {
+    "lineup": [
+      "Blame The Widow",
+      "Desperate Cry",
+      "Kompound Fracture",
+      "Discö",
+      "Scum Fu",
+      "Snitch Trial",
+      "Padre Primate",
+      "T-Set",
+      "Ketabscess",
+      "Larcen",
+      "Lugnut",
+      "Mortifyr",
+      "Necrovore",
+      "Speak Your Violence",
+      "Stars of Track & Field"
+    ],
+    "date": "2026-12-05",
+    "venue": "Secret location",
+    "suburb": "Sydney",
+    "time": "12:00 listed",
+    "style": "Deathcore / crossover hardcore / heavy punk",
+    "url": "https://www.instagram.com/p/DfZN4mFnfuO/",
+    "price": "Price unconfirmed",
+    "availability": "No public venue address; see the organiser’s announcement for access and donation details.",
+    "fit": "A daytime grassroots fundraiser with an unusually deep local deathcore and hardcore bill.",
+    "source": "Performing band’s Gigtea submission corroborates the event and date https://gigtea.com.au/e/08df2b78-c676-446b-9656-b9e76a5249cb ; scene guide matches the current listed bill. No address published.",
+    "id": "g34-1",
+    "rank": 35,
+    "groupId": "group-34",
+    "dates": [
+      "2026-12-05"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Blame The Widow",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Desperate Cry",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/7FclV0u0tfSI1myqahFnSY",
+        "trackUrl": "https://open.spotify.com/track/0MIIljJnBqCCP8yi3Cun4M",
+        "trackName": "SUFFER NO MORE"
+      },
+      {
+        "name": "Kompound Fracture",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Discö",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Scum Fu",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/6Lx8gO7ceOdXl5GViEfXf4",
+        "trackUrl": "https://open.spotify.com/track/36vFdCk2sitCTOORRLBHns",
+        "trackName": "No Legs"
+      },
+      {
+        "name": "Snitch Trial",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Padre Primate",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/7bv7ZAr2QIl3rec9ktBT6T",
+        "trackUrl": "https://open.spotify.com/track/6wwclZzXmfqm4Mw8V0wwKJ",
+        "trackName": "The Padre Primate"
+      },
+      {
+        "name": "T-Set",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Ketabscess",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Larcen",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Lugnut",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Mortifyr",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Necrovore",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Speak Your Violence",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Stars of Track & Field",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      }
+    ],
+    "eventTitle": "Penrith Street Kitchen Fundraiser #6"
+  },
+  {
+    "lineup": [
+      "Smacked Youth",
+      "Electrik",
+      "Jericho"
+    ],
+    "date": "2026-12-05",
+    "venue": "Chuck Trailer’s (CBD)",
+    "suburb": "Sydney",
+    "time": "19:00 listed",
+    "style": "Alternative punk / punk rock",
+    "url": "https://tickets.oztix.com.au/outlet/event/d6e4160e-765f-4d4e-987b-8dcbc6fa8f12",
+    "price": "Free RSVP",
+    "availability": "18+; $0 RSVP advertised; checkout availability unverified.",
+    "fit": "A fast Newcastle punk trio on a free small-room CBD bill.",
+    "source": "Official Oztix tour listing confirms three bands, the CBD venue, and free RSVP.",
+    "id": "g35-1",
+    "rank": 36,
+    "groupId": "group-35",
+    "dates": [
+      "2026-12-05"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Smacked Youth",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/3JSQHGWlAvZmDns4iDSJkB",
+        "trackUrl": "https://open.spotify.com/track/3ZzueCfv4xKMLTSlUS0oeR",
+        "trackName": "My Station"
+      },
+      {
+        "name": "Electrik",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Jericho",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "Fly Wall",
+      "Demolition Man"
+    ],
+    "date": "2026-12-05",
+    "venue": "Gifts of Mercy Emporium",
+    "suburb": "Petersham",
+    "time": "19:00 doors; listed end 22:00",
+    "style": "Alternative rock / garage punk",
+    "url": "https://www.eventbrite.com/e/fly-wall-demolition-man-gome-tickets-2005031793067",
+    "price": "A$10 entry advertised",
+    "availability": "All ages; no alcohol. Online fees and checkout inventory not verified.",
+    "fit": "An inexpensive all-ages show with loud local alternative rock and garage punk.",
+    "source": "Venue’s Eventbrite page names both artists and advertises A$10 entry; the support also confirms the pairing https://gigtea.com.au/e/977e345b-bb1f-478f-8ade-eab567b8949b",
+    "id": "g36-1",
+    "rank": 37,
+    "groupId": "group-36",
+    "dates": [
+      "2026-12-05"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Fly Wall",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Demolition Man",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/2ABm4MVtGXOJATi0TgawrD",
+        "trackUrl": "https://open.spotify.com/track/6a11Px0on5o2EWNocdEuY6",
+        "trackName": "Thief"
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "The Belair Lip Bombs",
+      "Zach Stephenson",
+      "Public Figures"
+    ],
+    "date": "2026-12-03",
+    "venue": "Metro Theatre",
+    "suburb": "Sydney",
+    "time": "19:30 doors; Public Figures 20:00, Zach Stephenson 20:45, The Belair Lip Bombs 21:40",
+    "style": "Alternative rock / indie rock",
+    "url": "https://www.metrotheatre.com.au/event/the-belair-lip-bombs/",
+    "price": "Price unconfirmed",
+    "availability": "Official Ticketek listing; exact GA price and inventory not verified.",
+    "fit": "Melodic guitar-driven indie rock, with punk-leaning locals Public Figures opening.",
+    "source": "Metro Theatre confirms running times and both supports; official seller https://premier.ticketek.com.au/shows/show.aspx?sh=BELIPBOM26",
+    "id": "g37-1",
+    "rank": 38,
+    "groupId": "group-37",
+    "dates": [
+      "2026-12-03"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "The Belair Lip Bombs",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/6viWvP8YChO4DcOi1BpNvT",
+        "trackUrl": "https://open.spotify.com/track/2wtPOLm0mVbf1OfOimj2rp",
+        "trackName": "Hey You"
+      },
+      {
+        "name": "Zach Stephenson",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/1HIoL8j6NeBRIdZLO8alwN",
+        "trackUrl": "https://open.spotify.com/track/0IYyXOUTFN7TujYe5qkYNq",
+        "trackName": "I Needed To Hear Me Say It"
+      },
+      {
+        "name": "Public Figures",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/3A93doBF2yINkhxYRxaw5b",
+        "trackUrl": "https://open.spotify.com/track/4MdZDv0iHDYCHGIKy0pSPM",
+        "trackName": "Push My Buttons"
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "Thee Long Knights",
+      "The Escapes",
+      "The Detectives"
+    ],
+    "date": "2026-12-05",
+    "venue": "The Lansdowne",
+    "suburb": "Chippendale",
+    "time": "16:00 listed",
+    "style": "Garage rock / garage punk",
+    "url": "https://www.moshtix.com.au/v2/event/beat-freaks-gala-the-born-loser-launch-edition/200257",
+    "price": "A$19.17 GA advertised",
+    "availability": "18+; online GA cutoff 15:00; no checkout stock verified.",
+    "fit": "Three live bands for raw 1960s-inspired garage rock, with DJs only between bands.",
+    "source": "Official promoter listing on Moshtix names all three live bands, age restriction and GA tier.",
+    "id": "g38-1",
+    "rank": 39,
+    "groupId": "group-38",
+    "dates": [
+      "2026-12-05"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Thee Long Knights",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "The Escapes",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "The Detectives",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
+      }
+    ],
+    "eventTitle": "Beat Freaks Gala"
   }
 ];
