@@ -1,5 +1,5 @@
 SYDNEY GIGS — SOURCES AND ATTRIBUTION
-Week: 30 November–6 December 2026. Official-source review: 2 December 2026, Sydney time.
+Week: 30 November–6 December 2026. Official-source review: 3 December 2026, Sydney time.
 
 39 source-backed listings; the site shows the strongest 15. Playlist is broader; representative recordings, not setlists. Prices are advertised and ticket selectors are not proof of checkout inventory.
 
@@ -14,7 +14,7 @@ CURRENT WEEK
 2. Congregation of Blasphemy — 2026-12-04 — Dead Set — https://deadsetdarlo.com.au/whats-on/grindhead-records.html
    https://www.deadsetdarlo.com.au/whats-on/grindhead-records.html 17:00 doors, not band start; regional support Circle of Blood (VIC). Gigtea poster 19:30, SydneyMusic 20:00, therefore rely on known official doors.
 3. Black Majesty — 2026-12-05 — Factory Theatre — https://www.factorytheatre.com.au/event/metal-evilution-23rd-anniversary/
-   Factory Theatre confirms Factory Floor, 19:00 and all four bands and links TicketSearch, whose price and inventory were not verified. https://aucentury.sales.ticketsearch.com/sales/salesevent/168434
+   Factory Theatre confirms Factory Floor, 19:00 listed and all four bands; AntiPope 666 19:20, Killrazer 20:10. Temtris and Black Majesty set times are not verified; venue’s simultaneous 19:00 headliner field conflicts with opener times. TicketSearch price and inventory not verified. https://aucentury.sales.ticketsearch.com/sales/salesevent/168434
    Metal Evilution's first-person event announcement and the named ticket operator link establish Factory Floor, four acts and date. https://stayhappening.com/e/metal-evilution-23rd-anniversary-w-black-majesty-temtris-killrazer-antipope-666-E2ISYUW1HQ3
 4. Dark Order + BrainTattoo + Twin Palace + Bad Absalom — 2026-12-05 — The Duke of Enmore — https://www.oddculture.group/event/duke-gig-guide
    20:00 first set. Free entry advertised. Duke official: Dark Order 20:00, Twin Palace 22:00, Bad Absalom 23:00. BrainTattoo’s own event copy confirms their act, doors and free entry: https://happeningnext.com/event/live-at-the-duke-with-bad-absalom-twin-palace-braintattoo-and-dark-order-eid3a0ebvs8o9
@@ -32,7 +32,7 @@ CURRENT WEEK
    https://crowbarsyd.oztix.com.au/outlet/event/e8ab3639-ce25-42d6-8ccc-432df34780b1?Event=254549 18+, ends 22:30; seller names 26 acts while copy says 25; use list not count if needed.
 10. Playne Jayne — 2026-12-03 — The Chippo Hotel — https://www.moshtix.com.au/v2/event/playne-jayne-live-at-goodspace-gallery-with-orange-empress-our-thing/202075
    Promoter ticket listing confirms the three acts; Goodspace Gallery at The Chippo Hotel. https://www.moshtix.com.au/v2/event/playne-jayne-live-at-goodspace-gallery-with-orange-empress-our-thing/202075
-   A$18.35 GA; 15:30 online cutoff; 18:30 doors and bands 19:20–22:00.
+   A$18.35 GA; latest Moshtix listing shows 22:00 online cutoff; 18:30 doors and bands 19:20–22:00.
 11. Hekate — 2026-12-05 — Dead Set — https://deadsetdarlo.com.au/whats-on/hekate.html
    https://www.deadsetdarlo.com.au/whats-on/hekate.html 17:00 doors; price not stated.
 12. After Dark — 2026-12-04 — The Lansdowne — https://www.moshtix.com.au/v2/event/after-dark-w-maxwell-jxhn-exit-future-static-haven/202278
@@ -64,7 +64,7 @@ CURRENT WEEK
 25. DECEITS — 2026-12-04 — The Vanguard — https://www.moshtix.com.au/v2/event/deceits-us/196821
    Moshtix lists 19:00 and the GA fee; The Veil confirms both Sydney supports, The Veil and Cheap Coffins, and links the same ticket: https://linktr.ee/theveilband
 26. Wolf Alice — 2026-12-04 — Sydney Opera House Forecourt — https://www.sydneyoperahouse.com/on-the-steps/wolf-alice
-   Opera House official; Ticketmaster standard tier https://www.ticketmaster.com.au/wolf-alice-australian-tour-2026-sydney-04-12-2026/event/1300643EE746E004
+   Opera House official A$129.90 plus A$8.95/order. Ticketmaster Forecourt index shows no availability, but the event still has a generic Find Tickets link; neither authorised seller’s checkout stock was verified. https://www.ticketmaster.com.au/sydney-opera-house-forecourt-tickets-sydney/venue/156015?language=en-au https://www.ticketmaster.com.au/wolf-alice-australian-tour-2026-sydney-04-12-2026/event/1300643EE746E004
 27. The Engine + Boiling Hot Politician — 2026-12-04 — Sneaky Possum — https://tickets.wearecoral.org/e/the-engine-live-in-the-attic
    Official ticket listing and artist-submitted Friday bill: https://gigtea.com.au/e/d9061ee1-65fd-4987-93a8-b4a0efdb23d1
 28. The Engine (second show) — 2026-12-05 — Sneaky Possum — https://tickets.wearecoral.org/e/the-engine-live-in-the-attic-2nd-show
@@ -75,8 +75,8 @@ CURRENT WEEK
    18:00 doors; bands 19:30, 20:30 and 21:30. A$22.13 GA + A$1.10/order. Official All Age Music seller confirms the three named sets and GA fee.
 31. The Dandy Warhols + Nice Biscuit — 2026-12-01 — Enmore Theatre — https://www.enmoretheatre.com.au/event/the-dandy-warhols-2/
    Nice Biscuit 20:00; The Dandy Warhols 21:00. From A$98.90 advertised tour price. Venue running times and performing artist confirm support; promoter tour price https://www.sbmpresents.com/tours/the-dandy-warhols-2026
-32. Midnight Howlers + Boys At The Back — 2026-12-04 — The Duke of Enmore — https://www.oddculture.group/event/duke-gig-guide
-   21:00 first listed band; Boys At The Back 23:00. Price unconfirmed. Official venue gives exact listed sets. Social Strangers appear in secondary listings but are not confirmed for the placeholder slot.
+32. Midnight Howlers + Social Strangers + Boys At The Back — 2026-12-04 — The Duke of Enmore — https://www.oddculture.group/event/duke-gig-guide
+   21:00 Midnight Howlers, 22:00 Social Strangers, 23:00 Boys At The Back. Price unconfirmed. All three sets directly listed by the venue.
 33. AURELIUS + Pixie Minerva + Hearts + Daysea + Grace Curran + Lucy Bollinger — 2026-12-05 — Sean & Dolly’s — https://redinkz.com.au/event/aurelius-sean-dollys-heroes-villains-party/
    17:00 doors. Free entry advertised. Red Inkz organiser and Sean & Dolly’s gig guide https://seananddollys.com/whats-on/
 34. Fret + Room 109 + Massive Issues — 2026-12-06 — Wings and Tins Dee Why — https://events.humanitix.com/fret-w-room-109-and-massive-issues/tickets

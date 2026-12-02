@@ -1,4 +1,4 @@
-/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 2 December 2026; no checkout tested. */
+/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 3 December 2026; no checkout tested. */
 window.GIGS = [
   {
     "lineup": [
@@ -345,13 +345,13 @@ window.GIGS = [
     "date": "2026-12-05",
     "venue": "Factory Theatre",
     "suburb": "Marrickville",
-    "time": "19:00 listed",
+    "time": "19:00 listed; AntiPope 666 19:20, Killrazer 20:10",
     "style": "Power metal / heavy metal / thrash metal",
     "url": "https://www.factorytheatre.com.au/event/metal-evilution-23rd-anniversary/",
     "price": "Price unconfirmed",
-    "availability": "Factory Floor. Official ticket operator linked; live allocation and price not verified.",
+    "availability": "Factory Floor. Temtris and Black Majesty set times, ticket price and inventory not verified.",
     "fit": "An Australian metal anniversary bill spanning melodic power metal, traditional heavy riffs and thrash.",
-    "source": "Factory Theatre official venue listing confirms 19:00, Factory Floor and all four acts. Venue links to the official ticket seller; live price and inventory unverified.",
+    "source": "Factory Theatre confirms the four-band bill and both opener times. Its separate 19:00 main-act field conflicts with the running order; 19:00 is used only as the event’s listed time.",
     "id": "g03-1",
     "rank": 3,
     "groupId": "group-03",
@@ -858,7 +858,7 @@ window.GIGS = [
     "style": "Hard rock / grunge / punk",
     "url": "https://www.moshtix.com.au/v2/event/playne-jayne-live-at-goodspace-gallery-with-orange-empress-our-thing/202075",
     "price": "GA A$18.35",
-    "availability": "Goodspace Gallery upstairs; 18+. GA displayed, advertised online cutoff 15:30; no checkout stock verified.",
+    "availability": "Goodspace Gallery upstairs; 18+ with photo ID. Moshtix lists online GA sales to 22:00; checkout stock unverified.",
     "fit": "Three local bands with big riffs and a garage, grunge and punk crossover.",
     "source": "Promoter ticket listing confirms the three acts; Goodspace Gallery at The Chippo Hotel. https://www.moshtix.com.au/v2/event/playne-jayne-live-at-goodspace-gallery-with-orange-empress-our-thing/202075",
     "id": "g07-1",
@@ -1531,9 +1531,9 @@ window.GIGS = [
     "style": "Alternative rock / indie / shoegaze",
     "url": "https://www.sydneyoperahouse.com/on-the-steps/wolf-alice",
     "price": "A$129.90 + $8.95/order through Opera House",
-    "availability": "15+ recommendation; regular tier displayed on Ticketmaster",
+    "availability": "Ticketmaster’s Forecourt index showed no availability. Authorised seller checkout inventory not verified; not confirmed sold out. Children 15 and under must be accompanied.",
     "fit": "Alternative rock balancing shoegaze textures and heavier guitar bursts",
-    "source": "Opera House official; Ticketmaster standard tier https://www.ticketmaster.com.au/wolf-alice-australian-tour-2026-sydney-04-12-2026/event/1300643EE746E004",
+    "source": "Official Opera House venue price and gates; the Ticketmaster venue index shows no availability while its event page still displays Find Tickets: https://www.ticketmaster.com.au/sydney-opera-house-forecourt-tickets-sydney/venue/156015?language=en-au https://www.ticketmaster.com.au/wolf-alice-australian-tour-2026-sydney-04-12-2026/event/1300643EE746E004",
     "id": "g23-1",
     "rank": 26,
     "groupId": "group-23",
@@ -1754,18 +1754,19 @@ window.GIGS = [
   {
     "lineup": [
       "Midnight Howlers",
+      "Social Strangers",
       "Boys At The Back"
     ],
     "date": "2026-12-04",
     "venue": "The Duke of Enmore",
     "suburb": "Enmore",
-    "time": "21:00 first listed band; Boys At The Back 23:00",
+    "time": "Midnight Howlers 21:00; Social Strangers 22:00; Boys At The Back 23:00",
     "style": "Alternative rock / post-punk",
     "url": "https://www.oddculture.group/event/duke-gig-guide",
     "price": "Price unconfirmed",
-    "availability": "Venue’s 22:00 artist slot is not confirmed by name.",
+    "availability": "Venue confirms the three set times. Entry price and capacity not verified.",
     "fit": "A late Enmore pub bill with local guitar music.",
-    "source": "Official venue gives exact listed sets. Social Strangers appear in secondary listings but are not confirmed for the placeholder slot.",
+    "source": "Odd Culture’s current Duke December Gig Guide names all three artists and gives the times.",
     "id": "g33-1",
     "rank": 32,
     "groupId": "group-33",
@@ -1777,6 +1778,13 @@ window.GIGS = [
       {
         "name": "Midnight Howlers",
         "status": "No exact playable Spotify recording verified; no namesake substituted."
+      },
+      {
+        "name": "Social Strangers",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/4XDetrXLgibRlAvK9SmBhU",
+        "trackUrl": "https://open.spotify.com/track/0t7H9ydtYwnx0eXQzdd6e6",
+        "trackName": "Pull The Plug"
       },
       {
         "name": "Boys At The Back",
