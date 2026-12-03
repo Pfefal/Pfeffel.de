@@ -1,4 +1,4 @@
-/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 3 December 2026; no checkout tested. */
+/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 4 December 2026; no checkout tested. */
 window.GIGS = [
   {
     "lineup": [
@@ -44,7 +44,7 @@ window.GIGS = [
     "url": "https://goodthingsfest.com.au/event-info",
     "price": "Adult / youth GA A$274.95 advertised",
     "availability": "16+. Adult and youth tiers displayed; further fee and checkout availability unverified.",
-    "fit": "Modern heavy picks: vianova 12:20 S4, House of Protection 12:50 S3, Feel the Pain 13:30 S5, Polaris 17:30 S2, Spiritbox 18:30 S1 and Alexisonfire’s Crisis set 19:30 S4. Train via Lidcombe Platform Zero; Olympic Park to Central extras every 15 minutes from 22:00 to midnight. Dec 5–6: L2/L3 trams replaced by buses; T1/T5 western rail replacement via Granville. Check Transport for NSW for the 526 diversion.",
+    "fit": "Modern heavy picks: vianova 12:20 S4, House of Protection 12:50 S3, Feel the Pain 13:30 S5, Polaris 17:30 S2, Spiritbox 18:30 S1 and Alexisonfire’s Crisis set 19:30 S4. Train via Lidcombe Platform Zero; Olympic Park to Central extras every 15 minutes from 22:00 to midnight. Dec 5–6: L2/L3 trams replaced by buses; T1/T5 western rail replacement via Granville. Check Transport for NSW for the 526 diversion. Sydney Showground says no backpacks and bags no larger than A4. The organiser permits one empty water bottle for refilling.",
     "source": "Official Sydney playing-times PDF, promoter lineup and battle winners, venue date and seller GA. https://www.goodthingsfestival.com.au/band-comp https://www.sydneyshowground.com.au/whats-on/good-things-festival/ https://tickets-gen.goodthingsfestival.com.au/outlet/event/1b87d5ef-df7f-4be4-a2a6-f3a2efda46d3 https://transportnsw.info/events/2026/12/good-things-festival-2026",
     "id": "g01-1",
     "rank": 1,
@@ -1532,8 +1532,8 @@ window.GIGS = [
     "url": "https://www.sydneyoperahouse.com/on-the-steps/wolf-alice",
     "price": "A$129.90 + $8.95/order through Opera House",
     "availability": "Ticketmaster’s Forecourt index showed no availability. Authorised seller checkout inventory not verified; not confirmed sold out. Children 15 and under must be accompanied.",
-    "fit": "Alternative rock balancing shoegaze textures and heavier guitar bursts",
-    "source": "Official Opera House venue price and gates; the Ticketmaster venue index shows no availability while its event page still displays Find Tickets: https://www.ticketmaster.com.au/sydney-opera-house-forecourt-tickets-sydney/venue/156015?language=en-au https://www.ticketmaster.com.au/wolf-alice-australian-tour-2026-sydney-04-12-2026/event/1300643EE746E004",
+    "fit": "Alternative rock balancing shoegaze textures and heavier guitar bursts The Fri 4 Dec morning BOM forecast says thunderstorms are likely in the afternoon and early evening; check the venue before leaving. Outdoor show proceeds unless the venue deems it unsafe.",
+    "source": "Official Opera House venue price and gates; the Ticketmaster venue index shows no availability while its event page still displays Find Tickets: https://www.ticketmaster.com.au/sydney-opera-house-forecourt-tickets-sydney/venue/156015?language=en-au https://www.ticketmaster.com.au/wolf-alice-australian-tour-2026-sydney-04-12-2026/event/1300643EE746E004 https://www.bom.gov.au/nsw/forecasts/sydneywaters.shtml",
     "id": "g23-1",
     "rank": 26,
     "groupId": "group-23",
@@ -2156,5 +2156,36 @@ window.GIGS = [
       }
     ],
     "eventTitle": "Beat Freaks Gala"
+  },
+  {
+    "lineup": [
+      "The Sharp"
+    ],
+    "date": "2026-12-04",
+    "venue": "The Bridge Hotel",
+    "suburb": "Rozelle",
+    "time": "19:30 listed",
+    "style": "Alternative rock / guitar pop",
+    "url": "https://moshtix.com.au/v2/event/the-sharp-live-loud-at-the-bridge-hotel/195573",
+    "price": "A$35 GA + A$1.95/order",
+    "availability": "18+; advertised online GA cutoff 17:30; checkout inventory unverified; no featured support named.",
+    "fit": "A guitar-heavy alternative to the heavier Friday bills, with the Australian 1990s power-pop trio.",
+    "source": "Official Moshtix event listing confirms date, time, venue, terms and GA price.",
+    "id": "g39-1",
+    "rank": 40,
+    "groupId": "group-39",
+    "dates": [
+      "2026-12-04"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "The Sharp",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/7wVuwPWImDkUeQl5FiZ1dD",
+        "trackUrl": "https://open.spotify.com/track/01sXnP9t1pJkez5UORGKl0",
+        "trackName": "Scratch My Back"
+      }
+    ]
   }
 ];
