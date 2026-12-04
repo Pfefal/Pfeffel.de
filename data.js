@@ -1,4 +1,4 @@
-/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 4 December 2026; no checkout tested. */
+/* Official-source Sydney snapshot: 30 November–6 December 2026. Reviewed 5 December 2026; no checkout tested. */
 window.GIGS = [
   {
     "lineup": [
@@ -1606,7 +1606,8 @@ window.GIGS = [
   },
   {
     "lineup": [
-      "The Engine"
+      "The Engine",
+      "The Factory"
     ],
     "date": "2026-12-05",
     "venue": "Sneaky Possum",
@@ -1617,7 +1618,7 @@ window.GIGS = [
     "price": "Price unconfirmed",
     "availability": "Separate second show; price and ticket availability unverified.",
     "fit": "A second night of this local noise-rock and post-punk set.",
-    "source": "Official Coral second-show listing; no Saturday support verified.",
+    "source": "Coral confirms the separate second show; The Engine’s own event listing confirms The Factory as Saturday support. https://gigtea.com.au/e/f584645b-89bd-43f3-b704-c7dec3fefeee",
     "id": "g24-2",
     "rank": 28,
     "groupId": "group-24",
@@ -1632,6 +1633,10 @@ window.GIGS = [
         "url": "https://open.spotify.com/artist/5i3cjWes0xYvWVPH6R2Fah",
         "trackUrl": "https://open.spotify.com/track/4f4ntEIVYrpmlouRs8BoS3",
         "trackName": "Rorschach"
+      },
+      {
+        "name": "The Factory",
+        "status": "No exact playable Spotify recording verified; no namesake substituted."
       }
     ]
   },
