@@ -518,5 +518,27 @@
     "query": "Gifts of Mercy Emporium, 452 Parramatta Road, Petersham",
     "license": "Event venue listing",
     "attribution": "Organiser listing via Eventbrite"
+  },
+  "Carriageworks": {
+    "point": {
+      "lat": -33.8941553,
+      "lon": 151.1916021,
+      "source": "https://www.openstreetmap.org/way/24415904",
+      "accuracy": "Approximate OSM arts precinct point; not an entrance"
+    },
+    "matchedName": "Carriageworks, 245 Wilson Street, Eveleigh, Sydney, NSW, Australia",
+    "query": "OSM way 24415904, exact venue; street address cross-checked against https://carriageworks.com.au/visit/",
+    "licence": "OpenStreetMap contributors, ODbL 1.0"
+  },
+  "TikTok Entertainment Centre": {
+    "point": {
+      "lat": -33.8768991,
+      "lon": 151.2006539,
+      "source": "https://www.openstreetmap.org/way/487371417",
+      "accuracy": "Approximate OSM theatre building point; not an entrance"
+    },
+    "matchedName": "TikTok Entertainment Centre, Zollner Circuit, Sydney, NSW 2000, Australia",
+    "query": "OSM way 487371417, exact venue; cross-checked against https://tiktokentcent.com/visit/getting-here/",
+    "licence": "OpenStreetMap contributors, ODbL 1.0"
   }
 }

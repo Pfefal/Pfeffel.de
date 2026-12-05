@@ -1,237 +1,161 @@
 SYDNEY GIGS — SOURCES AND ATTRIBUTION
-Week: 30 November–6 December 2026. Official-source review: 5 December 2026, Sydney time.
+Week: 7–13 December 2026. Official-source review: 6 December 2026, Sydney time.
 
-40 source-backed listings; the site shows the strongest 15. Playlist is broader; representative recordings, not setlists. Prices are advertised and ticket selectors are not proof of checkout inventory.
+29 source-backed research listings; this edition features the first 15. Listed prices are Australian dollars. Selectors are not proof of checkout availability, and doors, listed starts and set times are distinguished. Weekend and Today use Australia/Sydney.
 
-GOOD THINGS SYDNEY: Sydney Showground lists an 11:00 start without defining gates; ticket seller 12:00; first scheduled live set 12:10. Confirmed by the direct organiser playing-times PDF; official event-info page links it. Flavuh is the promoter-confirmed Sydney Stage 5 winner in the 12:45 slot, and Feel The Pain play Stage 5 at 13:30. Stage 666 sideshow/DJ content is not counted as the main-stage band bill. Chad Gray is billed to perform material from Mudvayne and HELLYEAH, whose original recordings represent the project.
-Festival playing times and site map: https://www.goodthingsfestival.com.au/event-info
-Official competition: https://www.goodthingsfestival.com.au/band-comp
-Sydney Showground’s event-specific conditions prohibit backpacks and bags larger than A4; follow those stricter venue conditions even though the organiser’s general FAQ allows a small backpack. The organiser permits one empty water bottle. https://www.sydneyshowground.com.au/whats-on/good-things-festival/ https://www.goodthingsfestival.com.au/event-info
-Transport for NSW: trains via Lidcombe Platform Zero and 22:00–midnight extras to Central. Dec 5–6 L2/L3 buses replace trams between Randwick/Kingsford and Central; T1/T5 buses replace trains between Penrith/Richmond and Granville. The 526 is diverted from Sat 01:30 to Sun 01:30 and skips Dawn Fraser Avenue and a Park Street stop. The event ticket includes trains, metro and light rail, not ordinary buses or ferries. https://transportnsw.info/events/2026/12/good-things-festival-2026
+01. vianova | 2026-12-08 | Burdekin Hotel, Darlinghurst
+   Bill: vianova / Future Static / Elision.
+   19:00 listed. A$69.90 GA. 18+. Promoter says selling fast; checkout stock unverified.
+   Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/44903d70-a125-43d0-a201-9ba4a3e20ef8
 
-CURRENT WEEK
-1. Good Things Festival — 2026-12-05 — Sydney Showground — https://goodthingsfest.com.au/event-info
-   Official Sydney playing-times PDF, promoter lineup and battle winners, venue date and seller GA. https://www.goodthingsfestival.com.au/band-comp https://www.sydneyshowground.com.au/whats-on/good-things-festival/ https://tickets-gen.goodthingsfestival.com.au/outlet/event/1b87d5ef-df7f-4be4-a2a6-f3a2efda46d3 https://transportnsw.info/events/2026/12/good-things-festival-2026
-2. Congregation of Blasphemy — 2026-12-04 — Dead Set — https://deadsetdarlo.com.au/whats-on/grindhead-records.html
-   https://www.deadsetdarlo.com.au/whats-on/grindhead-records.html 17:00 doors, not band start; regional support Circle of Blood (VIC). Gigtea poster 19:30, SydneyMusic 20:00, therefore rely on known official doors.
-3. Black Majesty — 2026-12-05 — Factory Theatre — https://www.factorytheatre.com.au/event/metal-evilution-23rd-anniversary/
-   Factory Theatre confirms Factory Floor, 19:00 listed and all four bands; AntiPope 666 19:20, Killrazer 20:10. Temtris and Black Majesty set times are not verified; venue’s simultaneous 19:00 headliner field conflicts with opener times. TicketSearch price and inventory not verified. https://aucentury.sales.ticketsearch.com/sales/salesevent/168434
-   Metal Evilution's first-person event announcement and the named ticket operator link establish Factory Floor, four acts and date. https://stayhappening.com/e/metal-evilution-23rd-anniversary-w-black-majesty-temtris-killrazer-antipope-666-E2ISYUW1HQ3
-4. Dark Order + BrainTattoo + Twin Palace + Bad Absalom — 2026-12-05 — The Duke of Enmore — https://www.oddculture.group/event/duke-gig-guide
-   20:00 first set. Free entry advertised. Duke official: Dark Order 20:00, Twin Palace 22:00, Bad Absalom 23:00. BrainTattoo’s own event copy confirms their act, doors and free entry: https://happeningnext.com/event/live-at-the-duke-with-bad-absalom-twin-palace-braintattoo-and-dark-order-eid3a0ebvs8o9
-5. Rise Against — 2026-12-01 — Sydney Opera House Forecourt — https://www.sydneyoperahouse.com/on-the-steps/rise-against
-   Opera House venue and Live Nation confirm dates, lineup and all three set times. https://www.livenation.com.au/event/rise-against-sydney-tickets-edp1676591
-   Opera House remains A$199.90 + A$8.95/order. Alternate official Ticketmaster A$199.90 standard and fee from A$5/order: https://www.ticketmaster.com.au/rise-against-sydney-01-12-2026/event/130064A58E822523
-   Forecourt venue: accompanying adult required for children 15 and younger; rain is not a cancellation unless the venue considers conditions unsafe.
-6. Arterial Wound + Old Heathens — 2026-12-04 — Gifts of Mercy Emporium — https://www.eventbrite.com/e/arterial-wound-exchange-of-power-face-to-foot-old-heathens-tickets-2003283920132
-   https://www.eventbrite.com/e/arterial-wound-exchange-of-power-face-to-foot-old-heathens-tickets-2003283920132 Four-band bill confirmed by organizer; aggregator says from A$15 but primary price check separate.
-7. Pyrefly + T-Rex Autopsy + Noveaux + Virescent + Conspiracy Lunch — 2026-12-06 — Elton Chong — https://www.eltonchong.com.au/whatson
-   15:00 listed. Free entry advertised. Elton Chong’s official Ez’s B’Day Bash listing names five bands and the DJ separately.
-8. Halcyon Reign + Bitter Kings + Aircrash + Tamara Roldan — 2026-12-04 — Elton Chong — https://www.moshtix.com.au/v2/event/elton-chong-presents-halcyon-reign-bitter-kings-aircrash-tamara-roldan/202822
-   20:00 listed. A$20 GA advertised. Elton Chong and Moshtix date header match; artist spelling from Moshtix. https://www.eltonchong.com.au/whatson
-9. Punks For Peace — 2026-12-06 — Crowbar — https://crowbarsyd.oztix.com.au/outlet/event/e8ab3639-ce25-42d6-8ccc-432df34780b1?Event=254549
-   https://crowbarsyd.oztix.com.au/outlet/event/e8ab3639-ce25-42d6-8ccc-432df34780b1?Event=254549 18+, ends 22:30; seller names 26 acts while copy says 25; use list not count if needed.
-10. Playne Jayne — 2026-12-03 — The Chippo Hotel — https://www.moshtix.com.au/v2/event/playne-jayne-live-at-goodspace-gallery-with-orange-empress-our-thing/202075
-   Promoter ticket listing confirms the three acts; Goodspace Gallery at The Chippo Hotel. https://www.moshtix.com.au/v2/event/playne-jayne-live-at-goodspace-gallery-with-orange-empress-our-thing/202075
-   A$18.35 GA; latest Moshtix listing shows 22:00 online cutoff; 18:30 doors and bands 19:20–22:00.
-11. Hekate — 2026-12-05 — Dead Set — https://deadsetdarlo.com.au/whats-on/hekate.html
-   https://www.deadsetdarlo.com.au/whats-on/hekate.html 17:00 doors; price not stated.
-12. After Dark — 2026-12-04 — The Lansdowne — https://www.moshtix.com.au/v2/event/after-dark-w-maxwell-jxhn-exit-future-static-haven/202278
-   https://www.moshtix.com.au/v2/event/after-dark-w-maxwell-jxhn-exit-future-static-haven/202278 18+; live bands 20:00–23:00, DJs after.
-13. Public Figures — 2026-12-04 — The Chippo Hotel — https://tickets.oztix.com.au/outlet/event/3922c6f6-fdae-4bf3-96d9-91c801fbf555
-   https://tickets.oztix.com.au/outlet/event/3922c6f6-fdae-4bf3-96d9-91c801fbf555 18+; early bird exhausted; supports derived from organiser event-body mirror https://stayhappening.com/e/public-figures-push-my-buttons-tour-%E2%80%94-gadigal-sydney-E2IT057HTEO corroborated by SydneyMusic/Gigtea; Oztix body generic.
-14. Kami Kehoe — 2026-12-02 — Oxford Art Factory — https://www.moshtix.com.au/v2/event/kami-kehoe-with-yagki/200220
-   Official Moshtix lists Kami Kehoe and Sydney support YAGKI in the Oxford Art Factory Main Room.
-15. House of Her — 2026-12-05 — Vic on the Park — https://tickets.oztix.com.au/outlet/event/1f49e36a-f731-4110-b587-eb8b5edc25d8
-   https://tickets.oztix.com.au/outlet/event/1f49e36a-f731-4110-b587-eb8b5edc25d8 18+.
-16. Uncle Acid & The Deadbeats — 2026-12-03 — Crowbar — https://tickets.oztix.com.au/outlet/event/81a3092a-2756-4351-bc5c-229c300b0cb9
-   Oztix promoter listing names Khan, venue and time, with allocation marked sold out.
-17. Fear of Horses — 2026-12-05 — The Chippo Hotel — https://events.humanitix.com/fear-of-horses-eora/tickets
-   https://events.humanitix.com/fear-of-horses-eora Early ticket price not exposed in page text.
-18. Superhands — 2026-12-03 — Mixtape Brewing & Bar — https://www.mixtapebrewing.com.au/whatson/htuok6h2hc03hrpvzwsguemmrh8w34
-   https://www.mixtapebrewing.com.au/whatson/htuok6h2hc03hrpvzwsguemmrh8w34 Music from 19:30; 18+. Artist-submitted Gigtea confirms plural spelling and full name Oliver Ashby; venue title says Superhand + ollie ashby while body says SUPERHANDS.
-19. Dirty Harry — 2026-12-04 — Vic on the Park — https://tickets.oztix.com.au/outlet/event/4d47e1ac-0f51-409b-a9b5-3997e8eb9c79
-   https://tickets.oztix.com.au/outlet/event/4d47e1ac-0f51-409b-a9b5-3997e8eb9c79 Use promoter’s 21:00, not artist Gigtea 22:00.
-20. Lorelei — 2026-12-04 — Wings and Tins Dee Why — https://events.humanitix.com/lorelei-w-cherubs-son-superblock-and-livid
-   https://events.humanitix.com/lorelei-w-cherubs-son-superblock-and-livid All ages with parent/adult guardian for minors. Ticket title identifies Cherubs Son; description has stray typo.
-21. Verdani — 2026-12-05 — Botany View Hotel — https://botanyviewhotel.oztix.com.au/outlet/event/3800b431-99c4-42c1-b1cc-b75f4ded2fac?Event=252921
-   https://botanyviewhotel.oztix.com.au/outlet/event/3800b431-99c4-42c1-b1cc-b75f4ded2fac?Event=252921 18+; use primary 20:00, not aggregator 19:00.
-22. Ligature — 2026-12-04 — Botany View Hotel — https://tickets.oztix.com.au/outlet/event/737cf8c1-691e-4c50-bd32-b253c5539284
-   https://tickets.oztix.com.au/outlet/event/737cf8c1-691e-4c50-bd32-b253c5539284 18+; EP launch. A$20 GA advertised; no checkout fees or stock verified.
-23. The Home Team — 2026-12-01 — Oxford Art Factory — https://www.moshtix.com.au/v2/event/the-home-team-usa-with-closure/200223
-   Promoter/Moshtix listing confirms Sydney Closure and allocation status.
-24. Pro-Rata — 2026-12-05 — Jura Books — https://sydney.askapunk.au/event/pro-rata-tape-launch-with-bract-disco-cumquats-urethra-stockade-jura
-   DIY event/flyer; spellings may be stylized, see flyer.
-25. DECEITS — 2026-12-04 — The Vanguard — https://www.moshtix.com.au/v2/event/deceits-us/196821
-   Moshtix lists 19:00 and the GA fee; The Veil confirms both Sydney supports, The Veil and Cheap Coffins, and links the same ticket: https://linktr.ee/theveilband
-26. Wolf Alice — 2026-12-04 — Sydney Opera House Forecourt — https://www.sydneyoperahouse.com/on-the-steps/wolf-alice
-   Opera House official A$129.90 plus A$8.95/order. Ticketmaster Forecourt index shows no availability, but the event still has a generic Find Tickets link; neither authorised seller’s checkout stock was verified. https://www.ticketmaster.com.au/sydney-opera-house-forecourt-tickets-sydney/venue/156015?language=en-au https://www.ticketmaster.com.au/wolf-alice-australian-tour-2026-sydney-04-12-2026/event/1300643EE746E004
-   Friday morning Bureau forecast for Sydney Harbour: thunderstorms likely afternoon/early evening. Opera House still lists the Forecourt show and proceeds in rain unless deemed unsafe; check current venue updates. https://www.bom.gov.au/nsw/forecasts/sydneywaters.shtml
-27. The Engine + Boiling Hot Politician — 2026-12-04 — Sneaky Possum — https://tickets.wearecoral.org/e/the-engine-live-in-the-attic
-   Official ticket listing and artist-submitted Friday bill: https://gigtea.com.au/e/d9061ee1-65fd-4987-93a8-b4a0efdb23d1
-28. The Engine + The Factory (second show) — 2026-12-05 — Sneaky Possum — https://tickets.wearecoral.org/e/the-engine-live-in-the-attic-2nd-show
-   Saturday support The Factory confirmed by The Engine’s own event listing https://gigtea.com.au/e/f584645b-89bd-43f3-b704-c7dec3fefeee. Separate booking; ticket price and inventory unverified. Sydney/Eora recording identity tied to official Dissent listing for Punish / Years of Carnival (https://events.humanitix.com/the-engine-dissent-july-2026), the same Spotify profile, and ABC Unearthed Rorschach.
-29. The Reytons + Casey Lowery — 2026-12-04 — Metro Theatre — https://www.metrotheatre.com.au/event/the-reytons-2/
-   Official Sydney seller https://premier.ticketek.com.au/shows/show.aspx?sh=REYTNS26; promotional Australian price A$84.90 https://www.destroyalllines.com/tours/the-reytons. No checkout fees or inventory verified.
-30. Neon Rust + Parallel Processing + Vanity Project — 2026-12-02 — Lazybones Lounge — https://www.moshtix.com.au/v2/event/lvl-1-off-the-clock-%F0%9F%8E%B8-presented-by-all-age-music/200485
-   18:00 doors; bands 19:30, 20:30 and 21:30. A$22.13 GA + A$1.10/order. Official All Age Music seller confirms the three named sets and GA fee.
-31. The Dandy Warhols + Nice Biscuit — 2026-12-01 — Enmore Theatre — https://www.enmoretheatre.com.au/event/the-dandy-warhols-2/
-   Nice Biscuit 20:00; The Dandy Warhols 21:00. From A$98.90 advertised tour price. Venue running times and performing artist confirm support; promoter tour price https://www.sbmpresents.com/tours/the-dandy-warhols-2026
-32. Midnight Howlers + Social Strangers + Boys At The Back — 2026-12-04 — The Duke of Enmore — https://www.oddculture.group/event/duke-gig-guide
-   21:00 Midnight Howlers, 22:00 Social Strangers, 23:00 Boys At The Back. Price unconfirmed. All three sets directly listed by the venue.
-33. AURELIUS + Pixie Minerva + Hearts + Daysea + Grace Curran + Lucy Bollinger — 2026-12-05 — Sean & Dolly’s — https://redinkz.com.au/event/aurelius-sean-dollys-heroes-villains-party/
-   17:00 doors. Free entry advertised. Red Inkz organiser and Sean & Dolly’s gig guide https://seananddollys.com/whats-on/
-34. Fret + Room 109 + Massive Issues — 2026-12-06 — Wings and Tins Dee Why — https://events.humanitix.com/fret-w-room-109-and-massive-issues/tickets
-   14:30 doors; listed end 18:00. A$11.53 presale incl. fee / A$15 door advertised. Venue-hosted Humanitix event confirms bill and advertised door price; its ticket page lists A$10 + A$1.53.
+02. Inertia | 2026-12-11 | Crowbar, Leichhardt
+   Bill: Inertia / Mirrors / Above, Below / Closure / Backlash.
+   19:00 listed. A$39.90 GA. 18+. GA displayed; checkout stock unverified.
+   Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/489404d4-fc33-426a-9482-7d5cb6185671 https://crowbarsyd.oztix.com.au/Default.aspx?Event=251668
 
-35. Penrith Street Kitchen Fundraiser #6 — 2026-12-05 — Secret location — https://www.instagram.com/p/DfZN4mFnfuO/
-   12:00 listed. Price unconfirmed. Performing band’s Gigtea submission corroborates the event and date https://gigtea.com.au/e/08df2b78-c676-446b-9656-b9e76a5249cb ; scene guide matches the current listed bill. No address published.
-36. Smacked Youth + Electrik + Jericho — 2026-12-05 — Chuck Trailer’s (CBD) — https://tickets.oztix.com.au/outlet/event/d6e4160e-765f-4d4e-987b-8dcbc6fa8f12
-   19:00 listed. Free RSVP. Official Oztix tour listing confirms three bands, the CBD venue, and free RSVP.
-37. Fly Wall + Demolition Man — 2026-12-05 — Gifts of Mercy Emporium — https://www.eventbrite.com/e/fly-wall-demolition-man-gome-tickets-2005031793067
-   19:00 doors; listed end 22:00. A$10 entry advertised. Venue’s Eventbrite page names both artists and advertises A$10 entry; the support also confirms the pairing https://gigtea.com.au/e/977e345b-bb1f-478f-8ade-eab567b8949b
-38. The Belair Lip Bombs + Zach Stephenson + Public Figures — 2026-12-03 — Metro Theatre — https://www.metrotheatre.com.au/event/the-belair-lip-bombs/
-   19:30 doors; Public Figures 20:00, Zach Stephenson 20:45, The Belair Lip Bombs 21:40. Price unconfirmed. Metro Theatre confirms running times and both supports; official seller https://premier.ticketek.com.au/shows/show.aspx?sh=BELIPBOM26
-39. Beat Freaks Gala — 2026-12-05 — The Lansdowne — https://www.moshtix.com.au/v2/event/beat-freaks-gala-the-born-loser-launch-edition/200257
-   16:00 listed. A$19.17 GA advertised. Official promoter listing on Moshtix names all three live bands, age restriction and GA tier.
+03. The Amity Affliction | 2026-12-12 | Sydney Opera House Forecourt, Sydney CBD
+   Bill: The Amity Affliction / Thornhill / WAAX.
+   Gates 17:30. A$139.90 + A$8.95/order. Outdoor show. Checkout availability unverified.
+   Venue, promoter, artist or seller evidence: https://www.sydneyoperahouse.com/on-the-steps/the-amity-affliction https://www.ticketmaster.com.au/the-amity-affliction-sydney-12-12-2026/event/13006491CB0A8DAE
 
-40. The Sharp — 2026-12-04 — The Bridge Hotel — https://moshtix.com.au/v2/event/the-sharp-live-loud-at-the-bridge-hotel/195573
-   19:30 listed, 18+, A$35 GA + A$1.95/order; online sales cutoff shown as 17:30. No support confirmed.
+04. FANGZ | 2026-12-12 | Waywards Ballroom, Newtown
+   Bill: FANGZ / Starcrazy / Billy Punton and the Mental Health Plan / Orphan Drug.
+   19:00 listed. A$31.60 final release + A$1.95/order. 18+. First tier exhausted; final tier displayed. Online sales listed until 18:00.
+   Venue, promoter, artist or seller evidence: https://www.moshtix.com.au/v2/event/fangz-the-final-tour-sydney/201475
 
-Earlier review notes below are historical; do not use old stock or timing claims.
+05. Mowgli | 2026-12-13 | The Vanguard, Newtown
+   Bill: Mowgli / Keratin.
+   19:00 listed. A$20 + A$0.95/order. 18+. Online sales listed until 17:00; checkout stock unverified.
+   Venue, promoter, artist or seller evidence: https://www.moshtix.com.au/v2/event/mowgli/202031
 
+06. A Perfect Circle | 2026-12-10 | Carriageworks, Eveleigh
+   Bill: A Perfect Circle / Puscifer / Dave Hill.
+   Time not confirmed by venue or promoter. A$139.90 + A$5/order. 18+. Extra Sydney show; checkout stock unverified.
+   Venue, promoter, artist or seller evidence: https://carriageworks.com.au/events/a-perfect-circle/ https://www.livenation.com.au/a-perfect-circle-tickets-adp42726
 
-28 NOVEMBER DAILY UPDATE
-Drift: Burdekin/Oztix lists the original 27 November show as postponed. No replacement date confirmed; it is not in the active selection or weekly playlist. https://burdekinlive.oztix.com.au/Default.aspx?Event=222500
-MoshPit: The Final Day returns to the featured 15; free, 18+, doors 12:00 and music from 13:00. Set starts: 13:00 Asaiah Riley; 14:00 The Black Pints; 15:00 VICTA; 16:00 Slack Punks; 17:00 Los Monaros; 18:00 Blurter; 19:00 The Jane Does; 20:00 Dunhill Blues; 21:00 CH!X; 22:00 Tantichrist; 23:00 Operation Ibis. Venue-authored event listing reproduced at https://happeningnext.com/event/the-final-day-with-operation-ibis-tantichrist-chx-dunhill-blues-the-jane-does-loads-more-eid3a0e9fu6gh . No door capacity verified.
-Broader research: Good Day Out at 7th Day Brewery, Brookvale, opens at noon with DJs; the first live band is 15:30, The Good Kids 22:00. Free; under-18s with an adult until 20:00. Eleven live acts are on the venue's running order. https://www.7thdaybrewery.com.au/whatson
-Earlier review notes below are historical where superseded.
+07. Beherit | 2026-12-12 | Manning Bar, Camperdown
+   Bill: Beherit / Portal / Host.
+   19:30 listed. A$89 + A$4.20/order. 18+. Current tier displayed; online sales listed until 20:00. Seller warns the lift is out of order.
+   Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/beherit-w-special-guests-portal/198139 https://www.manningbar.com/event/beherit/
 
-27 NOVEMBER DAILY UPDATE
-Total Order: Moshtix marks the event past and sales closed. The Thursday 2-for-1 tier and standard GA have ended; prices are historical. No door-sales or sold-out claim.
-Drift: confirmed at Burdekin Hotel, Darlinghurst, Fri 27 Nov 19:30, 18+, Oztix GA A$20 advertised. Dead Mall and Yearn are locally listed, not seller-confirmed. Drift enters Featured; MoshPit Final Day remains in the broader research. https://tickets.oztix.com.au/outlet/event/a75815ff-d463-48ff-b048-3f8f3b59d244
-Broader research also adds HARU NEMURI and Jaguar Jonze (Factory Theatre), Static Haven with Hearts and Audrey (Gifts of Mercy Emporium), Albatross (Roundhouse) and Overboard with Bunny Bear (Lord Gladstone). Ticket links and timing are recorded in gig data. Dead Set retains the current primary venue lineup for Aurateque, not the conflicting older Pyrokinesis bill.
+08. The Crooked Fiddle Band | 2026-12-12 | Metro Social, Sydney CBD
+   Bill: The Crooked Fiddle Band / SEIMS.
+   19:30 listed. Official ticket price not verified. Checkout availability unverified.
+   Venue, promoter, artist or seller evidence: https://www.metrotheatre.com.au/event/crooked-fiddle/ https://aucentury.sales.ticketsearch.com/sales/salesevent/165896 https://www.seims.net/tour
 
-Earlier review notes below are historical where superseded.
-26 NOVEMBER DAILY UPDATE
-Total Order: Moshtix displayed standard GA unchanged and a separate 2-for-1 tier at A$24.47 plus A$2.10/order until Thursday 26 November 19:00 Sydney time. Checkout stock and final conditions were not verified.
-LOW & HEAVY: the existing four-act lineup now has a working Full line-up disclosure, including 19:30 opener Migret; lineup and time source unchanged.
-Broader research: Noon Shift with Playne Jayne and Kaunta, Burdekin Hotel, Sat 28 November 19:00. Oztix advertises A$29.10 GA, 18+; further fees and checkout stock unverified. https://tickets.oztix.com.au/outlet/event/efd152c8-0994-4ac4-be61-df6ad9a8d0fb
-Featured selection and order unchanged.
+09. Straight Arrows | 2026-12-12 | Vic on the Park, Marrickville
+   Bill: Straight Arrows / Love Banana.
+   21:00 listed. Free RSVP. 18+. RSVP tier advertised; entry/capacity unverified.
+   Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/743e4d9e-6419-49a1-a32c-62ebd1996089
 
-Earlier review notes below are historical where superseded.
-25 NOVEMBER DAILY UPDATE
-Step In Blood: Moshtix now marks the 2 FOR 1 tier closed. Standard GA remains A$22.50; no separate order fee displayed. Selector shown and checkout stock untested. The venue and seller time discrepancy is retained.
-MoshPit: venue posters confirm free entry for both farewell shows. Friday: doors 17:00, music 19:00, all five acts confirmed. Saturday: doors 12:00, music 13:00, all eleven acts confirmed. Individual set times and door capacity not verified. No other featured positions changed.
+10. Jimmy Eat World | 2026-12-10 | Hordern Pavilion, Moore Park
+   Bill: Jimmy Eat World / Ruby Fields / A. Swayze & The Ghosts.
+   AXS: doors 18:00 / show 19:00; venue: 19:00 / 20:00. A$152.85 GA advertised. Licensed all ages. Published times conflict; check before setting out. Checkout stock unverified.
+   Venue, promoter, artist or seller evidence: https://www.axs.com/au/events/1542677/jimmy-eat-world-tickets https://thehordern.com.au/event/jimmy-eat-world/
 
-Earlier review notes below are historical where superseded.
-24 NOVEMBER DAILY UPDATE
-Total Order: Moshtix now marks the 2 FOR 1 tier closed. Standard GA remains A$24.47 plus A$2.10 per order, A$26.57 for one; selector shown and checkout stock untested.
-Step In Blood: Moshtix separately displays a 2 FOR 1 TIX tier at A$22.50 through Tuesday 24 November at 17:00 Sydney time. Standard GA remains A$22.50. No separate fee displayed; offer conditions, quantity and stock not tested. The venue and seller time discrepancy is retained.
-In the broader research: Vinted Vineer with jnr. plays a free RSVP 18+ live bill at Vic on the Park on Saturday, advertised at 21:00. Official Oztix RSVP selector displayed; capacity not tested. The 15 featured selections and their order are retained.
+11. Loud Bark | 2026-12-13 | Vic on the Park, Marrickville
+   Bill: Fifth Valley / Metanoia / Physical Copy / The Desert Mile / The Tryouts / Trip Fandino.
+   15:00 listed. Free RSVP. 18+. Lineup is alphabetic, not running order; capacity unverified.
+   Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/c19c8247-ab52-44f1-97ac-4f48f0d11fb1
 
-Earlier review notes below are historical where superseded.
-23 NOVEMBER DAILY UPDATE
-Total Order: official Moshtix now displays a selectable 2 FOR 1 TIX tier at A$24.47 plus A$2.10/order, with an advertised Monday 23 November 23:59 Sydney cutoff. Standard GA remains A$24.47 plus A$2.10/order. The tier’s final quantity, conditions and inventory were not tested.
-Three verified local bills enter the broader selection. MoshPit: The Final Day moves into the featured 15; the earlier Trepan showcase remains in the research and companion playlist. The venue-organiser listings confirm five Friday acts and five directly named Saturday acts. Friday times are conflicting; quoted free admission and Saturday running times are attributed rather than guaranteed.
-Morituri with Blackened Rose and If Anything! plays Botany View Hotel on Saturday. Oztix lists A$16 GA, doors at 20:00 and individual set times. No checkout inventory was tested.
-Confirmed playable recordings for the newly curated acts are included where Spotify identities were verified. Earlier tracks retain their relative order.
+12. Mach Stem | 2026-12-13 | Crowbar, Leichhardt
+   Bill: Mach Stem / The Midwives / Bring Back The Kane.
+   19:00 listed. A$15 GA. 18+. GA displayed; checkout stock unverified.
+   Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/7bc0c62d-ec67-4a06-a7ec-967a0d03846b
 
-Earlier review notes below are historical where superseded.
-WEEKLY EDITION — 22 NOVEMBER
-The public list shows 15 of 21 researched shows, ranked by musical fit. Small local metalcore, hardcore, progressive metal and riff-heavy live bands lead the guide. Rock, emo and verified pub bills add breadth. The companion playlist covers qualifying tracks across the broader list. Representative tracks are not setlists; no namesake substitutes.
+13. Friday at The Duke | 2026-12-11 | The Duke of Enmore, Enmore
+   Bill: Ruffians / Flavuh / Ace on Fire / Neon Sunset.
+   20:00 / 21:00 / 22:00 / 23:00 in lineup order. Free advertised. Pub capacity unverified.
+   Venue, promoter, artist or seller evidence: https://www.oddculture.group/event/duke-gig-guide https://gigtea.com.au/e/b14c8359-392e-4bb0-b0ea-625489b9372c https://sydneymusic.net/gig-guide/venues/the-duke-of-enmore
 
-Aurateque follows the newest public Dead Set lineup, not conflicting older artist listings. No free-entry claim for Dead Set was verified for this edition. For Step In Blood, both 18:00 venue and 18:30 ticket timings are retained rather than treating either as confirmed doors. The Total Order two-for-one offer is not verified and is not used. Ron Keel is excluded as cancelled. The Sisters of Mercy is sold out on primary sources and appears outside the featured cap. No ticket checkout, calendar action or redesign.
+14. TNT XXXX | 2026-12-12 | Elton Chong, Penrith
+   Bill: Visualis / Ethereal Realm.
+   18:00 listed. Free advertised. Capacity unverified.
+   Venue, promoter, artist or seller evidence: https://www.eltonchong.com.au/whatson
 
-Current primary event sources:
-1. Aurateque — 2026-11-27 — https://deadsetdarlo.com.au/whats-on/aurateque.html
-2. RVN//NT — 2026-11-28 — https://www.moshtix.com.au/v2/event/rvn-nt-%E2%80%98no-consequences%E2%80%99-tour/201405
-3. Total Order — 2026-11-26 — https://www.moshtix.com.au/v2/event/total-order-into-oblivion-bootleggers-newtown-w-hokkaido-and-watching-wolves/201391
-4. Verdicts — 2026-11-27 — https://www.moshtix.com.au/v2/event/verdicts-at-chongs/201771
-5. Northern Horizon Fest — 2026-11-28 — https://tickets.oztix.com.au/outlet/event/f7cf5d8b-b8dd-4477-81e9-13e46c8eed65
-6. Step In Blood — 2026-11-29 — https://www.moshtix.com.au/v2/event/step-in-blood-%E2%80%98the-art-of-blood%E2%80%99-album-launch/202247
-7. VADER — 2026-11-27 — https://tickets.oztix.com.au/outlet/event/6920d695-35fc-4895-86ff-939a2a2d371c
-8. Bastardizer — 2026-11-28 — https://deadsetdarlo.com.au/whats-on/bastardizer.html
-9. Frenzee — 2026-11-27 — https://tickets.oztix.com.au/outlet/event/9aaba9e9-8759-4ea9-8848-e045f7fd116c
-10. LOW & HEAVY Vol. I — 2026-11-28 — https://www.moshtix.com.au/v2/event/low-heavy-vol-i/198628
-11. SPLIT: Sydney Emo — 2026-11-28 — https://www.moshtix.com.au/v2/event/split-with-our-mutual-friend-goblin-violence-pushkin-cest-la-vie-bughug-al/201948
-12. Sly Withers — 2026-11-27 — https://www.moshtix.com.au/v2/event/sly-withers-tbh-album-tour/198259
-13. Seedy Jeezus — 2026-11-27 — https://www.oddculture.group/event/duke-gig-guide
-14. Flight To Dubai — 2026-11-27 — https://tickets.oztix.com.au/outlet/event/50a7d17e-0c57-4e18-a5a1-7e9d7fcde30a
-15. Trepan Presents — 2026-11-29 — https://www.moshtix.com.au/v2/event/trepan-presents-ghazza-jade-yee-smith-trepan-failsafe-and-embrosia-all-ages/202375
-16. The Sisters of Mercy — 2026-11-27 — https://premier.ticketek.com.au/shows/show.aspx?sh=TSISOM26&v=MET
-17. The Trouble With Violet — 2026-11-29 — https://events.humanitix.com/the-trouble-with-violet-w-social-stranger-braeside-and-bandwidth
-18. Cytosis — 2026-11-27 — https://www.moshtix.com.au/v2/event/after-dark-w-cytosis-maxgamble-drench/201994
-19. Drunken Sun — 2026-11-26 — https://tickets.oztix.com.au/outlet/event/99f0d3b0-1b6b-4082-b638-c15e318e1483
-20. Goonbag — 2026-11-27 — https://events.humanitix.com/goonbag-w-ghazza-playne-jane-and-stoked-salmon-fri-nov-27-at-wings-x-tins-dee-why
-21. Local Business — 2026-11-24 — https://moshtix.com.au/v2/event/local-business-bear-the-knee-seldoon-and-insteria/201137
+15. Restless Leg | 2026-12-10 | Mixtape Brewing & Bar, Marrickville
+   Bill: Restless Leg / Knievel.
+   19:30 listed. Free. Venue advertises free entry. Capacity not published.
+   Venue, promoter, artist or seller evidence: https://www.mixtapebrewing.com.au/whatson/restless-leg-knievel
 
-PREVIOUS EDITION HISTORY — 16–22 NOVEMBER
-21 NOVEMBER DAILY UPDATE
-OUTLOVED's Moshtix listing now shows a separate Secret Stash general admission tier at A$30 alongside standard GA at A$25. Both display selectors and a 21:00 online-sales cutoff, plus A$2.10 per order. No checkout inventory or tier inclusions were tested. This does not change the cheapest advertised ticket, lineup, doors time or position in the guide.
+16. Revora | 2026-12-12 | Botany View Hotel, Newtown
+   Bill: Revora / Flannel Flower / Bunny Bear.
+   20:00 listed. A$18.10 GA. 18+. GA shown; checkout stock unverified.
+   Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/587815e3-3a48-4580-a86e-e226330d9256
 
-LOUD WOMEN's 2 For 1 tier is still closed despite a changed historical cutoff shown by the seller; it is not a current offer. No rank, lineup, playlist, application, calendar or design change.
+17. Last Words 2nd Birthday | 2026-12-12 | Bootleggers, Newtown
+   Bill: RinRin / st.sinner / Live Like Animals / 51st Avenue.
+   Doors 19:00. Both allocations exhausted; former GA A$33.64 + A$2.10/order. Seller explicitly shows both tiers exhausted.
+   Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/last-words-2nd-birthday-xmas-party-w-rinrin-st-sinner-live-like-animals-51/201495
 
+18. Locked Shut | 2026-12-08 | The Lansdowne, Chippendale
+   Bill: Locked Shut / Illan Kaapan / L.O.W.
+   19:00 listed. Sold out; former GA A$69.90 + A$2.95/order. Promoter marks Sydney sold out; seller waitlist displayed.
+   Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/locked-shut-usa-with-special-guests/199916 https://goodthingsfestival.com.au/sideshows/locked-shut
 
-20 NOVEMBER DAILY UPDATE
-Arbiter's Moshtix GA allocation is now exhausted. This is not a cancellation and door availability is unconfirmed. LOUD WOMEN's former 2 For 1 promotion is explicitly closed; regular GA A$35 and concession/mob A$25 remain selectable, plus A$2.95 per order. No checkout inventory was tested.
+19. Ministry | 2026-12-08 | Liberty Hall, Moore Park
+   Bill: Ministry.
+   Doors 19:00. Allocation exhausted; former GA A$119.90 + A$4.10/order. Official seller waitlist displayed.
+   Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/ministry-farewell-australia/199909?skin=libertyhall
 
-SEIMS at the Chippo remains confirmed for 20 November with Mowgli, Fabulous Contraption and Foiled Fishing Plans, A$23.50. Regurgitator at Beach Road remains confirmed for the same date, A$47.94 plus A$2.95/order, with no named support in the seller text. Both already appear in the research and companion playlist; SEIMS remains featured at rank 10 and Regurgitator outside the 15-show cap. Their reconfirmation does not justify duplication or taste-order changes.
+20. Mac the Knife | 2026-12-12 | Deus Ex Machina, Camperdown
+   Bill: Mac the Knife.
+   Doors 19:00 listed. Free advertised. RSVP mentioned in event listing; direct link and capacity not verified.
+   Venue, promoter, artist or seller evidence: https://www.bandsintown.com/e/109209192-mac-the-knife-at-deus-ex-machina-camperdown https://gigtea.com.au/e/06a7f322-7402-443d-a066-6ac720ef2dbf https://www.deuscafe.com.au/contact
 
-The 58-show research set, 15 featured cards and all 137 unique playable companion tracks retain their exact order. Named live-music pubs and featured sources were reviewed, with cached or inaccessible sources not claimed as freshly confirmed. Existing source-date limitations remain. No playlist, application, design, calendar or unrelated repository changes.
+21. Boner Contention | 2026-12-12 | Dead Set, Darlinghurst
+   Bill: Boner Contention / Stockade / Judas in JNCOS / Ace on Fire.
+   Doors 17:00. Price not published by venue. Availability unverified.
+   Venue, promoter, artist or seller evidence: https://www.deadsetdarlo.com.au/whats-on/boner-contention.html
 
+22. Freaky’s Funhouse | 2026-12-11 | Dead Set, Darlinghurst
+   Bill: Thraxxy / Astrodeath / Carter Mullins / The Cunning Linguists.
+   Doors 17:00. Price not published by venue. Venue lists additional appearances; running order and availability unverified.
+   Venue, promoter, artist or seller evidence: https://www.deadsetdarlo.com.au/whats-on/freakys-funhouse.html
 
-19 NOVEMBER DAILY UPDATE
-T-PARTY's official Oztix prose now agrees with its header: Sunday 22 November. The old date-conflict warning has been removed; the four-band lineup, free RSVP and stalls12:00/music14:30 are unchanged. The 58-show research set and 15 featured shows retain their order. LOUD WOMEN's explicitly dated promotion still closes at09:00 on19November; it was rechecked before that deadline, not extended.
+23. Culture Wars | 2026-12-12 | Metro Theatre, Sydney CBD
+   Bill: Culture Wars / EGOISM.
+   19:00 listed. Ticket price not verified. Official seller checkout availability unverified.
+   Venue, promoter, artist or seller evidence: https://www.metrotheatre.com.au/event/culture-wars/ https://premier.ticketek.com.au/shows/show.aspx?sh=CULWAR26
 
-Featured ticket sources and live-music pubs were rechecked with source/cache limitations retained in the private research checkpoint. New secondary-only support claims remain unconfirmed and were not added. All 137 companion tracks remain unique, playable and in exact prior order; no playlist or calendar mutation. Application logic and design remain unchanged.
+24. Spacey Jane | 2026-12-07 | Enmore Theatre, Newtown
+   Bill: Spacey Jane / Stagger / Civic Video.
+   19:00 listed by Ticketek. Ticket price not verified. Licensed all ages. Special all-ages show. Checkout stock unverified.
+   Venue, promoter, artist or seller evidence: https://premier.ticketek.com.au/Shows/Show.aspx?sh=WHATEVA26 https://www.enmoretheatre.com.au/event/spacey-jane/
 
-18 NOVEMBER DAILY UPDATE
-LOUD WOMEN Fest's official Moshtix page now advertises a "2 For 1" tier at A$17.50, closing Thursday 19 November at 09:00 Sydney time; A$2.95 applies per order. GA A$35 and concession/mob A$25 remain listed. Quantity/eligibility rules and checkout inventory were not tested, so the site does not claim a guaranteed two-person total. The 13-act lineup, venue and date are unchanged.
+25. Loose Content | 2026-12-11 | Burdekin Hotel, Darlinghurst
+   Bill: Loose Content.
+   19:00 listed. A$23.75 GA. 18+. No named supports in seller listing; checkout stock unverified.
+   Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/db0539d6-3a62-4a87-9056-637358b2f662
 
-The 58-show research set, 15 featured shows and taste order are preserved. No new confirmed lineup change requiring a Spotify edit was established. All 137 unique playable companion tracks were read back in exact previous order. No playlist metadata, cover, visibility, playback or calendar changes. Unchanged row-level evidence dates and uncertainty labels remain; the checked date is not a claim of fresh transactional inventory for every listing.
+26. Crash and the Crapenters | 2026-12-12 | The Duke of Enmore, Enmore
+   Bill: Crash and the Crapenters / Revenant / Spice Child / Sails Away.
+   Set times not yet published by venue. Free per gig guide. Pub capacity unverified.
+   Venue, promoter, artist or seller evidence: https://www.oddculture.group/event/duke-gig-guide https://sydneymusic.net/gig-guide/venues/the-duke-of-enmore
 
-17 NOVEMBER DAILY UPDATE
-The 58-show research set and 15 featured shows remain in the same taste order. Haywire's evening Lansdowne allocation now shows exhausted on Moshtix, superseding the selectable GA state observed on 16 November. Its date, price, support and guardian conditions are unchanged. This is the advertised seller status, not a checkout test.
+27. Outsider Arts Carnival | 2026-12-12 | Trocadero Room, Enmore
+   Bill: Apocalypseboyo / Jordan Kenny / Bughouse / Lemonwire.
+   18:00 event start. A$11.53 advertised. Event combines live bands and art; individual set times and checkout availability unverified.
+   Venue, promoter, artist or seller evidence: https://events.humanitix.com/outsider-arts-carnival
 
-Featured shows and live-music pubs were rechecked. Existing row-level source dates and limitations remain where no substantive change was verified. Golden Barley advertises Young Offenders with Jongo Bones and Jawgee on 21 November; official Dashville/organiser sources also bill the first two acts in Lower Belford that evening, so the Sydney addition is withheld pending resolution. Among The Restless's date conflict and Sonic Reducer's secondary-only lead remain unresolved. No cancellation or relocation is inferred from these conflicts.
+28. A Perfect Circle | 2026-12-11 | TikTok Entertainment Centre, Darling Harbour
+   Bill: A Perfect Circle / Puscifer / Dave Hill.
+   19:45 listed by Ticketek. Sold out per promoter. No available allocation confirmed for this date; see Thursday’s separate show.
+   Venue, promoter, artist or seller evidence: https://premier.ticketek.com.au/shows/show.aspx?sh=EATTELPS26 https://www.livenation.com.au/a-perfect-circle-tickets-adp42726
 
-The existing companion playlist's 137 unique playable tracks were read back in exact existing order. No track, title, description, cover, visibility, playback or calendar changes were made. Website changes are limited to this review note, Haywire availability/source, the checked date and matching data/provenance cache hashes; application logic and design are unchanged.
+29. The Array | 2026-12-11 | Vic on the Park, Marrickville
+   Bill: The Array / Tea Towel.
+   21:00 listed. Free RSVP. 18+. Capacity unverified.
+   Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/08ffe0a7-e23e-4b17-92ac-55f5a19b1fe4
 
-16 NOVEMBER DAILY UPDATE
-58 individual shows are now researched; only the first 15 are featured. All 51 previously verified shows keep their relative order. Seven newly primary-confirmed bills are inserted by musical fit. ADRIAAAN with Face to Foot and Six Month Search Party enters at rank 8, taking the featured selection to its unchanged 15-show cap; the Chats dates remain in the broader research.
+Official/artist-linked source only for booking and program facts, with evidence gaps explicitly labelled. For Jimmy Eat World, use the earlier advertised doors time for planning until the seller and venue agree. For A Perfect Circle, do not assume the sold-out Friday ticket status applies to the extra Thursday show. Locked Shut and Last Words seller allocations are exhausted, not labelled as available. No purchases, reservations, waitlists, subscriptions or messages were made.
 
-Haywire’s 22 November Lansdowne seller now offers a GA selector, superseding the exhausted allocation observed on 15 November. Price remains A$44.86 plus A$1.95/order, with online sales advertised to close 22:30. This is not a checkout-stock guarantee. Mouseatouille with The Enthusiast and Our Mutual Friend is separately listed at the same venue and time; specific rooms remain unconfirmed and no cancellation or move is inferred.
-
-MoshPit has now published this week’s official weekly guide and individual posters. Five free bills are added: CrimesOnArt/Three Out Change (17th), ADRIAAAN/Face to Foot/Six Month Search Party (19th), Medusa’s Wake and four supports (20th), the twelve-act Farewell to MoshPit (21st), and Aerials, an explicit System of a Down tribute, with Cut/Run/Else (22nd). CrimesOnArt’s additional support conflicts between Allan & Grant and Motordose, so neither is treated as confirmed. Detailed time conflicts are retained: ADRIAAAN doors 19:00 versus an unlabeled 19:30 weekly time; Medusa’s Wake 17:00 versus 18:00; Farewell doors 13:30/music 14:00 versus weekly 13:00; Aerials poster 16:00–19:00 versus weekly 15:30. No unsupported doors or set times are inferred. Exact official poster links are recorded in each row.
-
-ELECTRIK, RIPLEY BAND and KINGSCOTE are added from the official Lansdowne seller: live bands 20:00–23:00 on Friday 20 November, free, 18+. The seller’s end date and sales cutoff instead show 27–28 November, conflicting with its start and the venue index; confirm with the venue. The later DJ segment is excluded. Among The Restless is withheld because Sydney seller/artist-interview dates conflict and the Canberra venue also lists the band on 21 November. Sonic Reducer remains secondary-only. Chiodos cancellation is reconfirmed.
-
-The current pass rechecked the featured bills plus the broader venue/pub sweep. Some dynamic or cached sources could not be refreshed; retained rows keep their earlier source dates rather than claiming new confirmation. No checkout stock was tested. The playlist additions follow these confirmed new bills only, with exact identity checks, no duplicate tracks and every prior track’s relative order preserved. Unresolved acts, conflicting supports and original-band substitutes for tributes stay omitted. Site design, player logic, maps, all unrelated files and all calendar files remain unchanged.
-
-15 NOVEMBER WEEKLY EDITION (HISTORICAL BASELINE; DAILY UPDATE ABOVE SUPERSEDES CHANGED DETAILS)
-This new weekly edition replaces the previous week's selection. 51 individual shows are researched in musical-fit order, with only the first 15 featured on the website. Multiple dates and separate venues remain separate shows. The companion playlist covers the broader ranked research, not only the featured cards. The strongest matches prioritize melodic metalcore/post-hardcore, dynamic heavy guitars, hardcore and small punk/alternative rooms. Free Vic on the Park and Dead Set gigs are included alongside selected international bills.
-
-OUTLOVED with Broken Earth, Alera and Dreamcult leads the selection. Its official seller was freshly retrieved on 15 November: doors 19:00, A$25 plus A$2.10/order, 18+, online sales to 21:00. Slow Mass with Melbourne's Great ~ Falls and Miners follows; this is not Seattle's namesake Great Falls. Delilah Bon with NIGHTLIGHT has moved to Metro Social; GA and VIP are exhausted. The Haywire daytime Hunters Hill and evening Lansdowne shows are separate events. At the 15 November check the evening allocation was exhausted; the daytime seller names Winnerz Circle, Bleach to Death and Feel The Pain, with further locals TBA. Wired Shut and xDevotionx are secondary-only claims and are not included.
-
-Chiodos with Rain City Drive and The Beautiful Monument on 22 November is CANCELLED according to the official Ticketek seller, despite the Metro's stale promotion. It is excluded. https://premier.ticketek.com.au/shows/show.aspx?sh=CHIOAWT26
-Golgothan Remains at Hopsters on 19 November is an album-listening gathering with DJ Forever Blind, not a live-band show. It is excluded. https://hopsters.coop/events/ and https://hopsters.coop/wp-content/uploads/2026/10/1000016670.jpg
-
-The IRKED Jura Books organizer currently names Dvrkworld, Sarah Jane & The Noise and Alex Fears; its older poster instead names Second Idol. The current text is used and the disagreement disclosed. Second Idol is independently confirmed at LOUD WOMEN Fest. That festival's 13-act list is alphabetical, not a headliner or set order. https://www.trybooking.com/au/event/1672694 and https://www.moshtix.com.au/v2/event/loud-women-fest-sydney-gadigal-2026/200973
-
-The three Chats Crowbar dates have different support bills. SEIMS is A$23.50 according to its seller, not the secondary A$25 claim. The T-PARTY seller header is Sunday 22 November, but its prose says Sunday 23 November; the broader research explicitly retains a date warning and does not invent certainty. Brookie Music Fest's official poster names Vertigo in addition to the five acts in page prose. Tribute acts, acoustic openers and original bands are distinguished; no original superstar is substituted for a tribute performer.
-
-Mortiis / Nytt Land / TiR has an added 18 November Factory Floor show; the promoter marks 19 November sold out. Sweet's 19 November Enmore running order names TMG and Starcrazy, whereas the Penrith 20 November order names only Starcrazy. Prices for Sweet and Mortiis could not be verified from the dynamic sellers. MONSTR has a seller/venue 19:00 versus 19:30 conflict. These and other uncertain prices, fee components, times and cover/original balances are disclosed rather than guessed.
-
-The broad source sweep includes Vic, Duke, Dead Set, Bootleggers, MoshPit, Botany View, Golden Barley, Mixtape, Gasoline Pony, 7th Day Brewery, Wings and Tins, Hopsters, Chippo, Waywards, Jura Books, Low 302, Crowbar, Metro, OAF, Enmore, Hordern, Factory and Northern Beaches/Western Sydney rooms. At the 15 November check MoshPit's primary website still showed 9–15 November: next-week secondary leads, including ADRIAAAN and the farewell event, remain outside the confirmed dataset pending a primary update. Sonic Reducer/Chuck Trailer's and other unsupported secondary leads are likewise withheld. DJ-only nights are not concerts. No cancellation beyond the explicit Chiodos notice was verified.
-
-Each row contains its sources and evidence limitations. Advertised times, doors and confirmed sets are distinguished. Selectable ticket types are not reserved inventory. Some pages are cached, some dynamic checkout prices inaccessible; additional fees and unknown support slots remain labeled. No purchase, reservation, subscription, waitlist registration or outreach occurred.
-
-Spotify links represent exact verified artists and representative recordings, never promised setlists. The existing public companion playlist is refreshed for this new week in show/lineup rank order, without duplicate tracks; repeated performers do not generate duplicate entries. Ambiguous or unavailable identities stay unlinked and are not replaced with namesakes. Playlist identity, title, public status and approved artwork are preserved. Printed IN ROTATION names on the cover are branding, not the current lineup. Player behavior remains unchanged, including no autoplay.
-
-No calendar service or calendar file is created, edited or recreated. Existing unused calendar files remain untouched and download links stay disabled. Layout, stylesheet, map artwork, playlist artwork, Kaff, CNAME and robots policy are preserved. App changes are limited to edition labels, compact price summaries and a display-title override for the alphabetically billed LOUD WOMEN festival; the artist list and player logic are unchanged. Link validation semantics are unchanged, with only verified source hosts added.
+Spotify is the same existing public playlist, with exact representative recordings, not promised setlists; artists named in the bill remain visible even if no exact track was verified. Repeated artists or recordings are not duplicated. No playlist identity, title or cover change; no playback started.
+No calendar service or file changed. Existing design, map assets, local cover and unrelated paths are unchanged.
 
 GEOGRAPHY
+Two new attributable OpenStreetMap points, Carriageworks and TikTok Entertainment Centre, are indexed in venue-coordinate-sources.json and separately checked against their official location pages. A street or suburb centroid does not stand in for an unverified venue. The unfeatured Deus Ex Machina event remains in the research data without a map point pending exact-source verification.
+
 Four new factual venue/address points are added for Hunters Hill Town Hall, Jura Books, Trocadero Room and Waywards Ballroom. They come from official event seller directions links, with addresses checked against the current venue/seller. Waywards' postcode is 2042 per the Bank Hotel, correcting the seller's 2041. Sources and the actual point links are recorded in venue-coordinate-sources.json. No Google imagery, map tiles, descriptive listing data or map code is copied.
 The map uses actual NSW Spatial Services water/coast and road geometry, cropped and simplified for this guide. © State of NSW (Spatial Services, Department of Customer Service NSW), CC BY 4.0. See MAP-LICENSE.txt for exact sources, licence links and modifications.
 Wings and Tins Dee Why, The Bridge Hotel, Allianz Stadium, Burdekin Hotel, Bootleggers, Manning Bar, Hordern Pavilion and Liberty Hall use separately verified venue/address points (Allianz matched from the official address; other additions from official venue/seller-linked maps), not OSM-derived. Metro Theatre shares the verified Metro Social building point; Factory Theatre shares the verified Factory Courtyard precinct point. Oxford Art Factory Main Room shares the Gallery Bar building point. See venue-coordinate-sources.json for primary sources. No Google map imagery or tiles are copied. Other venue points retain their original OSM source records.

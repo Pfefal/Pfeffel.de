@@ -266,6 +266,18 @@ window.GIG_GEO = {
       "lon": 151.1589245,
       "source": "https://www.eventbrite.com/e/arterial-wound-exchange-of-power-face-to-foot-old-heathens-tickets-2003283920132",
       "accuracy": "Approximate organiser-listed venue point; not an entrance or survey"
+    },
+    "Carriageworks": {
+      "lat": -33.8941553,
+      "lon": 151.1916021,
+      "source": "https://www.openstreetmap.org/way/24415904",
+      "accuracy": "Approximate OSM arts precinct point; not an entrance"
+    },
+    "TikTok Entertainment Centre": {
+      "lat": -33.8768991,
+      "lon": 151.2006539,
+      "source": "https://www.openstreetmap.org/way/487371417",
+      "accuracy": "Approximate OSM theatre building point; not an entrance"
     }
   }
 };
