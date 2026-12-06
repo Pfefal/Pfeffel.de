@@ -6,11 +6,13 @@
 <meta name="color-scheme" content="light">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-<title>Outfits · 2D-Anprobe</title>
-<link rel="stylesheet" href="style.css?v=7">
-<script src="contours.js?v=7" defer></script>
-<script src="app.js?v=7" defer></script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Outfits · KI-Anprobe</title>
+<link rel="stylesheet" href="style.css?v=16">
+<script src="contours.js?v=9" defer></script>
+<script src="raster.js?v=12" defer></script>
+<script src="mix-full/composer.js?v=20261206" defer></script>
+<script src="app.js?v=20261206" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Zum Inhalt</a>
@@ -19,19 +21,47 @@
 <p id="error" role="alert" hidden>Das Inventar konnte nicht geladen werden. Lade die Seite neu.</p>
 <section id="fit" class="fit" aria-label="Anprobe">
 <div class="stage">
-<svg id="figure" class="figure" viewBox="0 0 280 585" role="img" aria-label="Gesichtslose Outfit-Vorschau"></svg>
+<div id="figure" class="raster-figure">
+<img id="outfit-render" width="416" height="960" alt="" hidden>
+<canvas id="mix-canvas" role="img" width="416" height="960" hidden></canvas>
+<section id="render-empty" aria-labelledby="render-empty-title" hidden>
+<h2 id="render-empty-title">Vorschau konnte nicht geladen werden</h2>
+<p id="selection-summary"></p>
+<button type="button" id="verified-look">Erneut laden</button>
+</section>
+</div>
 <div class="rail rail-left" id="left" aria-label="Kleidung"></div>
 <div class="rail rail-right" id="right" aria-label="Socken, Accessoires und Looks"></div>
-<span class="contour-note">2D-Anprobe · Silhouette und Farbe</span>
+<div class="fit-footer">
+<span class="contour-note" id="render-status">Geprüfter KI-Freisteller</span>
+<button type="button" id="save-look" aria-pressed="false">Look merken</button>
+</div>
 <div id="announce" class="sr-only" role="status" aria-live="polite"></div>
 </div>
 </section>
 <section id="closet" class="closet" aria-label="Schrankinventar" hidden>
+<div class="closet-intro"><p id="inventory-coverage"></p><button type="button" id="new-piece">Neues Teil vormerken</button></div>
 <div class="filters" aria-label="Schrankfilter"></div>
 <div class="results"><p id="result" role="status"></p><button type="button" id="clear-filters" hidden>Filter leeren</button></div>
 <div id="cards" class="cards"></div>
 </section>
 <dialog id="picker" aria-labelledby="picker-title"><div class="dialog-head"><h2 id="picker-title"></h2><button type="button" id="close-picker" aria-label="Auswahl schließen">Fertig</button></div><div id="options"></div></dialog>
+<dialog id="piece-form" aria-labelledby="piece-title">
+<div class="dialog-head"><h2 id="piece-title">Neues Teil vormerken</h2><button type="button" id="piece-close">Schließen</button></div>
+<div class="piece-body">
+<p>Merkliste auf diesem Gerät, noch keine Änderung am Schrank. Die Teile können gesammelt als Liste für die nächste Render-Runde übernommen werden.</p>
+<label for="piece-name">Name oder Modell</label>
+<input id="piece-name" maxlength="100" placeholder="z. B. weißes Leinenhemd">
+<label for="piece-slot">Kategorie</label>
+<select id="piece-slot"><option>Oberteil</option><option>Hose / Shorts</option><option>Schuhe</option><option>Accessoire</option></select>
+<label for="piece-note">Farbe oder Notiz</label>
+<input id="piece-note" maxlength="140" placeholder="optional">
+<button type="button" id="piece-add">Vormerken</button>
+<p id="piece-feedback" role="status"></p>
+<ul id="piece-list"></ul>
+<button type="button" id="piece-export">Merkliste exportieren</button>
+</div>
+</dialog>
 </main>
 <noscript>Die Anprobe braucht JavaScript, um die Teile zu kombinieren.</noscript>
 </body>

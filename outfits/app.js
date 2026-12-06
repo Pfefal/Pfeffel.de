@@ -1,9 +1,9 @@
 'use strict';
 const $ = (id) => document.getElementById(id);
 const svgNS = 'http://www.w3.org/2000/svg';
-const key = 'pfeffel-outfit-konturprobe-v1';
+const key = 'pfeffel-outfit-raster-v1';
 const groups = {tee:'T-Shirt & Polo',layer:'Hemd als Layer',pants:'Hose',shoes:'Schuhe',accessory:'Accessoires',belt:'Gürtel'};
-const statusLabels = {owned:'Im Schrank',ok:'OK-Liste',rotation:'T-Shirt-Rotation',idea:'Styling-Idee'};
+const statusLabels = {owned:'Im Schrank',ok:'OK-Liste',rotation:'T-Shirt-Rotation',special:'Special Outfit',idea:'Styling-Idee'};
 const sockLabels = {'black-high':'Hoch schwarz','white-high':'Hoch weiß','black-low':'Niedrig schwarz','white-low':'Niedrig weiß','none':'Keine'};
 const categories = {tops:'Oberteile',pants:'Hosen & Shorts',shoes:'Schuhe',others:'Accessoires'};
 const frames = {
@@ -13,9 +13,9 @@ const frames = {
   twill:[79,242,122,151],easy:[80,242,120,128],shoe:[87,520,106,53],
   cap:[103,16,74,43],watch:[197,270,18,9],ring:[199,297,9,5],onyx:[67,298,9,5],chain:[118,94,44,37],belt:[98,244,84,13]
 };
-let data, items, state, opener, pickSlot='', tab='fit', activeRail='', topTab='tee', lookIndex=-1;
-const filters={category:new Set(),color:new Set(),status:new Set()};
-const base = {tee:'tee-black',layer:'',pants:'cargo-black',shoes:'vans',socks:'black-high',teeTuck:false,layerTuck:false,open:false,rolled:true,extras:[],belt:''};
+let data, items, state, opener, raster, displayedAsset='', composer, renderSeq=0, lookFilter='', lookGroup='new', showMixed=false, storedLooks=[], pieceNotes=[], pickSlot='', tab='fit', activeRail='', topTab='tee', lookIndex=-1;
+const filters={category:new Set(),color:new Set(),status:new Set(),coverage:new Set()};
+const base = {tee:'polo',layer:'',pants:'denim',shoes:'reebok',socks:'white-low',teeTuck:false,layerTuck:false,open:false,rolled:true,extras:[],belt:''};
 const find = (id) => items.get(id);
 const valid = (id,slot) => find(id)?.slot === slot;
 const el = (tag, text, cls) => { const x = document.createElement(tag); if(text!==undefined) x.textContent=text; if(cls) x.className=cls; return x; };
@@ -29,7 +29,7 @@ function clean(raw) {
   if(!valid(s.belt,'belt') || !find(s.pants)?.belt) s.belt='';
   if(!Object.hasOwn(sockLabels,s.socks)) s.socks=base.socks;
   for(const flag of ['teeTuck','layerTuck','open']) s[flag]=s[flag]===true;
-  s.rolled=s.rolled!==false;
+  s.rolled=find(s.layer)?.shortSleeve?true:s.rolled!==false;
   if(!s.layer){s.open=false;s.layerTuck=false;s.rolled=true;}
   s.extras=Array.isArray(s.extras)?[...new Set(s.extras.filter(x=>valid(x,'accessory')))]:[];
   return s;
@@ -55,17 +55,103 @@ function setTab(next) {
   if(next==='closet') {drawFilters();drawInventory();}
   window.scrollTo(0,0);
 }
-function draw() {
-  const canvas=$('figure');
-  const top=find(state.tee),outer=find(state.layer),pant=find(state.pants),shoes=find(state.shoes);
-  window.OutfitContours.render(canvas,state);
-  canvas.setAttribute('aria-label',[outer?.name,top.name,pant.name,shoes.name,sockLabels[state.socks]].filter(Boolean).join(', ')+' · 2D-Anprobe');
+function localList(name){
+  try {const value=JSON.parse(localStorage.getItem(name)||'[]');return Array.isArray(value)?value:[];}catch{return [];}
 }
+function saveList(name,value){try{localStorage.setItem(name,JSON.stringify(value));return true;}catch{return false;}}
+const lookStore=key+'-saved';
+const pieceStore=key+'-pieces';
+function visiblePieceIds(s){
+  return [s.layer,(!s.layer||s.open)?s.tee:'',s.pants,s.shoes,s.belt,...s.extras].filter(Boolean);
+}
+function looksFor(id){return raster.entries.filter(x=>visiblePieceIds(x.state).includes(id));}
+const lookGroups={
+  owned:{name:'Bestehender Schrank',help:'Alle sichtbaren Teile sind bereits in deinem Schrank.'},
+  new:{name:'Neue Basics',help:'Diese Outfits bestehen nur aus Teilen der OK-Liste.'},
+  special:{name:'Special Outfits',help:'Die zwei Looks aus deinem Sommer-Guide.'}
+};
+function categoryForLook(look){
+  if(look.specialId)return 'special';
+  const worn=visiblePieceIds(look.state);
+  if(worn.every(id=>find(id)?.status==='owned'))return 'owned';
+  return worn.every(id=>data.okList.includes(id))?'new':'mixed';
+}
+function currentLookGroups(){
+  const matches=lookFilter?looksFor(lookFilter):raster.entries;
+  const groups={owned:[],new:[],mixed:[],special:[]};
+  for(const look of matches){
+    const k=categoryForLook(look);
+    if(k==='special'){
+      const details=data.specialLooks.find(x=>x.id===look.specialId);
+      if(details)groups.special.push({...details,outfit:look});
+    }else groups[k].push(look);
+  }
+  return groups;
+}
+function usesRemovedPiece(s){
+  return ['tee','layer','pants','shoes','belt'].some(k=>data.removedIds.includes(s[k]))||
+    (Array.isArray(s.extras)&&s.extras.some(id=>data.removedIds.includes(id)));
+}
+function persistLooks(){
+  const saved=localList(lookStore).filter(x=>x&&typeof x==='object'&&usesRemovedPiece(x));
+  return saveList(lookStore,[...storedLooks,...saved]);
+}
+function renderSave(){
+  const pressed=storedLooks.some(x=>window.OutfitRaster.stateKey(x)===window.OutfitRaster.stateKey(state));
+  $('save-look').setAttribute('aria-pressed',String(pressed));
+  $('save-look').textContent=pressed?'Gemerkt':'Look merken';
+}
+function saveSelection(){
+  const id=window.OutfitRaster.stateKey(state);
+  const ix=storedLooks.findIndex(x=>window.OutfitRaster.stateKey(x)===id);
+  if(ix<0){if(storedLooks.length>=60){$('announce').textContent='Die Merkliste ist voll.';return;}storedLooks.push(clean(state));}
+  else storedLooks.splice(ix,1);
+  const written=persistLooks();
+  renderSave();$('announce').textContent=(ix<0?'Look gemerkt.':'Look entfernt.')+(written?'':' Nur bis zum Schließen dieser Seite.');
+}
+function choiceSummary(s){
+  const top=find(s.tee),outer=find(s.layer),pant=find(s.pants),shoes=find(s.shoes);
+  const names=[outer?.name,(!outer||s.open)?top?.name:null,pant?.name,shoes?.name].filter(Boolean);
+  const detail=s.layer?[s.open?'offen':'zu',s.layerTuck?'eingesteckt':'locker',outer?.shortSleeve?'kurze Ärmel':s.rolled?'Ärmel gekrempelt':'Ärmel lang']:[s.teeTuck?'eingesteckt':'locker'];
+  const extras=[...s.extras.map(x=>find(x)?.name),s.belt?find(s.belt)?.name:null].filter(Boolean);
+  return [...names,...detail,sockLabels[s.socks],...extras].filter(Boolean).join(' · ');
+}
+async function draw() {
+  const n=++renderSeq, selected=raster.match(state), asset=selected?.asset||'';
+  const image=$('outfit-render'),canvas=$('mix-canvas'),empty=$('render-empty'),fig=$('figure'),label=$('render-status');
+  const detail=choiceSummary(state);
+  empty.hidden=true;renderSave();
+  if(selected){
+    composer.cancel();canvas.hidden=true;
+    image.alt='Geprüfte Illustration: '+detail;
+    if(asset!==displayedAsset){displayedAsset=asset;image.src=asset;}
+    image.hidden=false;label.hidden=false;label.textContent='Geprüfter Look';
+    fig.dataset.mode='exact';fig.setAttribute('aria-busy','false');
+    return;
+  }
+  displayedAsset='';image.hidden=true;image.removeAttribute('src');
+  canvas.setAttribute('aria-label','Kombinierte Vorschau: '+detail);
+  label.hidden=false;label.textContent='Baukasten · Vorschau';
+  fig.dataset.mode='mix';fig.setAttribute('aria-busy','true');
+  try {
+    const shown=await composer.paint(state);
+    if(n!==renderSeq||!shown)return;
+    canvas.hidden=false;fig.setAttribute('aria-busy','false');
+  } catch {
+    if(n!==renderSeq)return;
+    fig.setAttribute('aria-busy','false');canvas.hidden=true;empty.hidden=false;label.hidden=true;
+    $('selection-summary').textContent=detail;
+    $('verified-look').onclick=draw;
+  }
+}
+
 function card(item,click,selected,caption) {
   const card=button('',click,selected);
   card.className='item';
   const pic=el('span',undefined,'product-img');
-  if(item.id)pic.append(window.OutfitContours.thumb(item));
+  if(item.preview){
+    const thumb=el('img');thumb.src=item.preview;thumb.alt='';thumb.loading='lazy';pic.append(thumb);
+  }else if(item.id)pic.append(window.OutfitContours.thumb(item));
   else pic.append(el('span',item.name));
   const info=el('span',undefined,'item-info');
   info.append(el('strong',item.name,'item-name'));
@@ -102,7 +188,7 @@ function updateRail(){
 }
 function gesture(target, callback, distance=29){
   let start=null, suppressAt=0;
-  target.addEventListener('pointerdown',e=>{if(e.isPrimary&&e.button===0){start={x:e.clientX,y:e.clientY,id:e.pointerId};target.setPointerCapture?.(e.pointerId);}});
+  target.addEventListener('pointerdown',e=>{if(target.id==='figure'&&e.target.closest?.('button,a,input,select'))return;if(e.isPrimary&&e.button===0){start={x:e.clientX,y:e.clientY,id:e.pointerId};target.setPointerCapture?.(e.pointerId);}});
   target.addEventListener('pointercancel',()=>{start=null;});
   target.addEventListener('pointerup',e=>{
     if(!start||e.pointerId!==start.id)return;
@@ -130,6 +216,12 @@ function mountRail(id,slots){
     return b;
   }));
 }
+function applyLook(look){
+  if(tab!=='fit'){setTab('fit');opener='rail-looks';}
+  lookIndex=data.presets.findIndex(x=>x.id===look.id);
+  set(look.state,{replace:true});
+  $('announce').textContent=look.label;
+}
 function setLook(i) {
   lookIndex=(i+data.presets.length)%data.presets.length;
   set(data.presets[lookIndex].state,{replace:true});
@@ -138,7 +230,17 @@ function setLook(i) {
 const idsFor=(slot)=>data.items.filter(d=>d.slot===slot).map(d=>d.id);
 function cycle(slot,dir){
   syncRail(slot);
-  if(slot==='looks') return setLook(lookIndex<0?(dir>0?0:data.presets.length-1):lookIndex+dir);
+  if(slot==='looks'){
+    if(pickSlot==='looks'&&$('picker').open){
+      const groups=currentLookGroups();
+      const pool=lookGroup==='special'?groups.special.map(x=>x.outfit):lookGroup==='new'&&showMixed?[...groups.new,...groups.mixed]:groups[lookGroup];
+      if(!pool.length)return;
+      const curr=pool.findIndex(x=>x.id===raster.match(state)?.id);
+      const next=pool[curr<0?(dir>0?0:pool.length-1):(curr+dir+pool.length)%pool.length];
+      return applyLook(next);
+    }
+    return setLook(lookIndex<0?(dir>0?0:data.presets.length-1):lookIndex+dir);
+  }
   if(slot==='extras') return;
   const type=slot==='tops'?topTab:slot;
   const stock=type==='socks'?Object.keys(sockLabels):type==='head'?['',...data.items.filter(x=>x.slot==='accessory'&&x.shape==='cap').map(x=>x.id)]:type==='layer'?['',...idsFor(type)]:idsFor(type);
@@ -171,6 +273,12 @@ function cycler(slot){
   }
   return c;
 }
+function addActualDetail(root){
+  const d=raster.match(state)?.detail;
+  if(!d||!/^art\/detail-[a-z0-9-]+\.webp$/.test(d.asset))return;
+  const z=el('figure',undefined,'render-detail'),im=el('img');im.alt=d.label+' im geprüften Look';im.src=d.asset;
+  z.append(im,el('figcaption',d.label+' · Ausschnitt aus der Anprobe'));root.append(z);
+}
 function drawPicker(){
   const root=$('options');root.replaceChildren();
   const slot=pickSlot;
@@ -183,27 +291,8 @@ function drawPicker(){
       },state.extras.includes(item.id));
       choice.id=id;access.append(choice);
     }
-    root.append(access);
-    const zones=[];
-    if(state.extras.includes('watch')&&state.extras.includes('ring'))zones.push(['Handgelenk & Ring','188 258 32 80']);
-    else if(state.extras.includes('watch'))zones.push(['Handgelenk','192 257 27 36']);
-    else if(state.extras.includes('ring'))zones.push(['Silberring','188 294 32 43']);
-    if(state.extras.includes('onyx'))zones.push(['Onyx-Ring','63 294 32 47']);
-    if(state.extras.includes('chain'))zones.push(['Kette','109 92 62 49']);
-    if(zones.length){
-      const details=el('div',undefined,'contour-details');
-      zones.forEach(([name,box])=>{
-        const cell=el('figure',undefined,'contour-detail');
-        const zoom=svg('svg',{viewBox:box,role:'img','aria-label':name+' · Detail'});
-        window.OutfitContours.render(zoom,state);
-        const children=[...zoom.children], cid='zone-'+name.replace(/[^a-zA-Z]/g,'-');
-        const [x,y,width,height]=box.split(' ');
-        const def=svg('defs',{}),region=svg('clipPath',{id:cid,clipPathUnits:'userSpaceOnUse'}),cg=svg('g',{'clip-path':'url(#'+cid+')'});
-        region.append(svg('rect',{x,y,width,height}));def.append(region);cg.append(...children);zoom.append(def,cg);
-        cell.append(zoom,el('figcaption',name));details.append(cell);
-      });
-      root.append(details);
-    }
+    root.append(access);addActualDetail(root);
+    root.append(el('p','Accessoires werden mit dem Outfit kombiniert. Lange Ärmel können die Uhr verdecken.','hint'));
     const g=el('fieldset',undefined,'edit-group belt-group'), cs=el('div',undefined,'cards accessory-cards');g.append(el('legend','Gürtel'));
     if(find(state.pants).belt){
       for(const item of [{id:'',name:'Kein Gürtel'},...data.items.filter(x=>x.slot==='belt')]){
@@ -228,10 +317,57 @@ function drawPicker(){
     root.append(zone);return;
   }
   if(slot==='looks'){
-    const zone=el('div',undefined,'chips');
-    data.presets.forEach((d,i)=>zone.append(chip(d.name,lookIndex===i,()=>{setLook(i);$('picker').close();})));
-    zone.append(chip('Zurücksetzen',undefined,()=>{lookIndex=-1;set(base,{replace:true});$('picker').close();}));
-    root.append(zone,el('p','Auf der Figur nach links oder rechts wischen, um den Look zu wechseln.','hint'));return;
+    const groups=currentLookGroups();
+    const entries=groups[lookGroup];
+    const zone=el('div',undefined,'look-list');
+    zone.setAttribute('aria-label',lookGroups[lookGroup].name);
+    if(lookFilter){
+      root.append(el('p','Geprüfte Looks mit '+find(lookFilter)?.name,'hint'));
+      root.append(chip('Alle Looks',undefined,()=>{lookFilter='';showMixed=false;drawPicker();}));
+    }
+    const nav=el('div',undefined,'chips look-groups');
+    nav.setAttribute('role','group');nav.setAttribute('aria-label','Komplette Looks');
+    for(const [id,group] of Object.entries(lookGroups)){
+      if(lookFilter&&id==='special'&&!groups.special.length)continue;
+      const key='look-group-'+id;
+      const b=chip(group.name+' · '+groups[id].length,lookGroup===id,()=>{
+        lookGroup=id;showMixed=!!lookFilter&&id==='new'&&!groups.new.length;
+        drawPicker();$(key)?.focus({preventScroll:true});
+      },key);
+      nav.append(b);
+    }
+    root.append(nav,el('p',lookGroups[lookGroup].help,'hint look-group-hint'));
+    function populate(target,looks){
+      for(const d of looks){
+        const b=button('',()=>{applyLook(d);$('picker').close();});
+        b.className='look-card';b.setAttribute('aria-label',d.label);
+        const im=el('img');im.src=d.asset;im.alt='';im.loading='lazy';im.width=104;im.height=240;
+        b.append(im,el('span',d.label));target.append(b);
+      }
+    }
+    if(entries.length){populate(zone,lookGroup==='special'?entries.map(x=>x.outfit):entries);root.append(zone);}
+    else if(lookGroup!=='new'||!groups.mixed.length)root.append(el('p','Keine geprüften Looks in dieser Gruppe.','hint'));
+    if(lookGroup==='new'&&groups.mixed.length){
+      const more=el('details',undefined,'mixed-looks');more.open=showMixed;
+      more.append(el('summary','Weitere Kombinationen · '+groups.mixed.length),
+        el('p','Mit Teilen aus deinem Schrank oder aus der T-Shirt-Rotation.','hint'));
+      more.ontoggle=()=>{if(more.isConnected)showMixed=more.open;};
+      const mixed=el('div',undefined,'look-list');populate(mixed,groups.mixed);more.append(mixed);
+      root.append(more);
+    }
+    if(!lookFilter&&storedLooks.length){
+      const saved=el('details',undefined,'saved-list');
+      saved.append(el('summary','Meine gemerkten Looks · '+storedLooks.length));
+      storedLooks.forEach(st=>{
+        const item=el('div',undefined,'saved-row');
+        item.append(button((raster.match(st)?'Geprüfter Look · ':'Baukasten · ')+choiceSummary(st),()=>{set(st,{replace:true});$('picker').close();}));
+        item.append(button('Entfernen',()=>{storedLooks=storedLooks.filter(x=>x!==st);persistLooks();renderSave();drawPicker();}));
+        saved.append(item);
+      });
+      root.append(saved);
+    }
+    if(!lookFilter)root.append(chip('Auswahl zurücksetzen',undefined,()=>{lookIndex=-1;set(base,{replace:true});$('picker').close();}));
+    return;
   }
   if(slot==='tops'){
     const g=el('div',undefined,'edit-group');
@@ -258,16 +394,24 @@ function drawPicker(){
     if(type==='head') putHead(i.id);else choose(type,i.id);
     $('picker').close();
   },current===i.id,current===i.id?'Ausgewählt':'Anprobieren'));
-  root.append(cards);
+  root.append(cards);if(slot==='head')addActualDetail(root);
 }
-function openPicker(slot){
-  pickSlot=slot;opener='rail-'+slot;
+function openPicker(slot,filter='',from=''){
+  lookFilter=slot==='looks'?filter:'';pickSlot=slot;opener=from||'rail-'+slot;
+  if(slot==='looks'){
+    showMixed=false;
+    if(filter){
+      const groups=currentLookGroups();
+      lookGroup=groups.owned.length?'owned':(groups.new.length||groups.mixed.length||!groups.special.length)?'new':'special';
+      showMixed=lookGroup==='new'&&!groups.new.length;
+    }
+  }
   syncRail(slot);$('picker-title').textContent=railCaptions[slot];
   drawPicker();$('picker').showModal();
 }
 function category(d){return d.slot==='tee'||d.slot==='layer'?'tops':d.slot==='belt'||d.slot==='accessory'?'others':d.slot;}
 function drawFilters(){
-  const rows=[['category','Kategorie',Object.entries(categories)],['color','Farbe',[...new Set(data.items.map(i=>i.color))].sort((a,b)=>a.localeCompare(b,'de')).map(x=>[x,x])],['status','Status',Object.entries(statusLabels)]];
+  const rows=[['category','Kategorie',Object.entries(categories)],['color','Farbe',[...new Set(data.items.map(i=>i.color))].sort((a,b)=>a.localeCompare(b,'de')).map(x=>[x,x])],['status','Status',Object.entries(statusLabels)],['coverage','Anprobe',[['rendered','Mit geprüftem Look'],['pending','Noch ohne Look']]]];
   document.querySelector('.filters').replaceChildren(...rows.map(([key,label,opts])=>{
     const wrap=el('div',undefined,'filter-row'), c=el('div',undefined,'chips');
     c.setAttribute('role','group');c.setAttribute('aria-label',label);
@@ -288,9 +432,48 @@ function drawFilters(){
 }
 function drawInventory(){
   const has=(key,v)=>!filters[key].size||filters[key].has(v);
-  const visible=data.items.filter(i=>has('category',category(i))&&has('color',i.color)&&has('status',i.status));
+  const coverage=i=>looksFor(i.id);
+  const visible=data.items.filter(i=>has('category',category(i))&&has('color',i.color)&&has('status',i.status)&&has('coverage',coverage(i).length?'rendered':'pending'));
+  $('inventory-coverage').textContent=data.items.length+' Teile · '+data.items.filter(x=>coverage(x).length).length+' mit geprüftem Look';
   $('result').textContent=visible.length?visible.length+(visible.length===1?' Teil':' Teile'):'Keine Teile für diese Filter.';
-  $('cards').replaceChildren(...visible.map(d=>card(d,()=>use(d),undefined,'Anprobieren')));
+  $('cards').replaceChildren(...visible.map(d=>{
+    const tile=el('article',undefined,'closet-tile');
+    const tabcard=card(d,()=>use(d),undefined,'Anprobieren');tile.append(tabcard);
+    const count=coverage(d).length;
+    if(count){
+      const b=button(count+(count===1?' geprüfter Look':' geprüfte Looks'),()=>openPicker('looks',d.id,'closet-look-'+d.id));
+      b.id='closet-look-'+d.id;b.className='item-coverage';b.setAttribute('aria-label',count+(count===1?' geprüfter Look für ':' geprüfte Looks für ')+d.name);tile.append(b);
+    }else tile.append(el('p','Noch ohne geprüften Look','item-coverage pending'));
+    return tile;
+  }));
+}
+function showPieceNotes(){
+  const ul=$('piece-list');ul.replaceChildren(...pieceNotes.map((d,i)=>{
+    const li=el('li',undefined,'saved-row');
+    const del=button('Entfernen',()=>{pieceNotes.splice(i,1);saveList(pieceStore,pieceNotes);showPieceNotes();});
+    li.append(el('span',[d.name,d.slot,d.note].filter(Boolean).join(' · ')),del);return li;
+  }));
+  $('piece-export').disabled=!pieceNotes.length;
+}
+function initPieceNotes(){
+  $('new-piece').onclick=()=>{showPieceNotes();$('piece-form').showModal();};
+  $('piece-close').onclick=()=>$('piece-form').close();
+  $('piece-form').addEventListener('close',()=>$('new-piece').focus());
+  $('piece-add').onclick=()=>{
+    const name=$('piece-name').value.trim(),note=$('piece-note').value.trim(),slot=$('piece-slot').value;
+    if(!name){$('piece-feedback').textContent='Bitte gib dem Teil einen Namen.';$('piece-name').focus();return;}
+    if(pieceNotes.length>=50){$('piece-feedback').textContent='Die Liste ist voll. Bitte exportieren oder einen Eintrag entfernen.';return;}
+    pieceNotes.push({name,slot,note});
+    const ok=saveList(pieceStore,pieceNotes);
+    $('piece-feedback').textContent=ok?'Teil auf diesem Gerät vorgemerkt.':'Teil bis zum Schließen dieser Seite vorgemerkt.';
+    $('piece-name').value='';$('piece-note').value='';showPieceNotes();
+  };
+  $('piece-export').onclick=()=>{
+    if(!pieceNotes.length)return;
+    const file=new Blob([JSON.stringify({schema:1,pendingPieces:pieceNotes},null,2)],{type:'application/json'});
+    const url=URL.createObjectURL(file),a=el('a');a.href=url;a.download='Neue-Outfit-Teile.json';
+    document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  };
 }
 function use(d){
   setTab('fit');
@@ -306,12 +489,28 @@ function use(d){
   if(!$('picker').open)document.querySelector('[data-tab="fit"]').focus({preventScroll:true});
 }
 async function init(){
-  const r=await fetch('./data.json?v=7');
-  if(!r.ok)throw new Error('inventory');
+  const [r,rd,m]=await Promise.all([fetch('./data.json?v=20261206'),fetch('./renders.json?v=20261206'),fetch('./mix-full/manifest.json?v=20261206')]);
+  if(!r.ok||!rd.ok||!m.ok)throw new Error('inventory');
   data=await r.json();items=new Map(data.items.map(d=>[d.id,d]));
+  raster=window.OutfitRaster.build(await rd.json());
+  composer=window.OutfitComposer.create(await m.json(),$('mix-canvas'));
+  data.presets=raster.entries.filter(x=>!x.specialId).sort((a,b)=>{
+    const rank={new:0,owned:1,mixed:2};
+    return rank[categoryForLook(a)]-rank[categoryForLook(b)];
+  }).map(x=>({id:x.id,name:x.label,state:x.state}));
+  $('outfit-render').addEventListener('error',()=>{
+    if($('figure').dataset.mode!=='exact')return;
+    $('outfit-render').hidden=true;$('render-status').hidden=true;$('render-empty').hidden=false;
+    $('selection-summary').textContent='Das Bild konnte nicht geladen werden.';
+    $('verified-look').textContent='Erneut laden';
+    $('verified-look').onclick=()=>{displayedAsset='';draw();};
+  });
   let raw={};
   try{raw=JSON.parse(localStorage.getItem(key)||'{}');}catch{}
-  state=clean(raw);
+  state=clean(!raw||usesRemovedPiece(raw)?base:raw);
+  storedLooks=localList(lookStore).slice(0,60).filter(x=>x&&typeof x==='object'&&!usesRemovedPiece(x)).map(clean);
+  pieceNotes=localList(pieceStore).slice(0,50).filter(x=>x&&typeof x.name==='string');
+  $('save-look').onclick=saveSelection;initPieceNotes();
   mountRail('left',['head','tops','pants','shoes']);
   mountRail('right',['socks','extras','looks']);
   gesture($('figure'),dir=>cycle('looks',dir),40);
