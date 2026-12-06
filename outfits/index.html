@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Outfits · Pfeffel.de</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt</a>
+<div class="page">
+<header class="mast"><div><p class="eyebrow">PFEFFEL.DE</p><h1>Outfits</h1><p>Was im Schrank ist. Was dazukommen könnte.</p></div><a class="back" href="/">Sydney Gigs</a></header>
+<main id="content">
+<nav class="tabs" aria-label="Ansicht"><button type="button" data-tab="fit" aria-pressed="true">Anprobe</button><button type="button" data-tab="closet" aria-pressed="false">Schrank</button></nav>
+<p id="error" role="alert" hidden>Das Inventar konnte nicht geladen werden. Lade die Seite neu.</p>
+<section id="fit" class="fit" aria-label="Anprobe">
+<div class="stage">
+<div class="stage-head"><span>ANPROBE</span><button type="button" id="reset">Zurücksetzen</button></div>
+<svg id="figure" class="figure" viewBox="0 0 280 600" role="img" aria-label="Gesichtslose Outfit-Vorschau"><ellipse cx="140" cy="580" rx="83" ry="10" fill="#352623" opacity=".12"/></svg>
+<p class="stage-note">Gerenderte Vorschau · keine Originalfotos</p>
+</div>
+<div class="controls">
+<div class="presets" id="presets" aria-label="Start-Looks"></div>
+<div id="slots"></div>
+<fieldset><legend>Socken</legend><div id="socks" class="chips"></div></fieldset>
+<details id="addon"><summary>Accessoires <span id="addon-count"></span></summary><fieldset><legend>Extras</legend><div id="extras" class="extras"></div></fieldset><fieldset><legend>Gürtel</legend><div id="belts" class="chips"></div><p id="belt-note" class="hint"></p></fieldset></details>
+</div>
+</section>
+<section id="closet" aria-label="Schrankinventar" hidden>
+<div class="filters">
+<div><label for="category">Kategorie</label><select id="category"></select></div>
+<div><label for="color">Farbe</label><select id="color"></select></div>
+<div><label for="status">Status</label><select id="status"></select></div>
+</div>
+<p class="hint" id="result" role="status"></p>
+<div id="cards" class="cards"></div>
+</section>
+<dialog id="picker" aria-labelledby="picker-title"><div class="dialog-head"><h2 id="picker-title"></h2><form method="dialog"><button type="submit">Schließen</button></form></div><div id="options" class="cards"></div></dialog>
+</main>
+<footer>Nur Stilvorschau. „OK-Liste“ heißt zum Anprobieren, nicht gekauft oder auf Lager.</footer>
+</div>
+<noscript>Die Anprobe braucht JavaScript, um die Teile zu kombinieren.</noscript>
+</body>
+</html>

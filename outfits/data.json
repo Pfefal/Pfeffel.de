@@ -1,0 +1,38 @@
+{
+  "items": [
+    {"id":"tee-black","name":"Boxy Basic T-Shirt · Schwarz","slot":"tee","color":"Schwarz","status":"owned","asset":"tee-black","shape":"tee","quantity":2},
+    {"id":"tee-white","name":"Boxy Basic T-Shirt · Weiß","slot":"tee","color":"Weiß","status":"owned","asset":"tee-white","shape":"tee","quantity":2},
+    {"id":"lin-white","name":"Leinenhemd · Weiß, Stehkragen","slot":"layer","color":"Weiß","status":"owned","asset":"lin-white","openAsset":"lin-white-open","shape":"shirt"},
+    {"id":"lin-black","name":"Leinenhemd · Schwarz, Stehkragen","slot":"layer","color":"Schwarz","status":"idea","asset":"lin-black","openAsset":"lin-black-open","shape":"shirt"},
+    {"id":"poplin","name":"Slim-Fit-Hemd · Schwarz","slot":"layer","color":"Schwarz","status":"idea","asset":"poplin","shape":"slim"},
+    {"id":"polo","name":"H&M Strickpolo · Creme","slot":"tee","color":"Creme","status":"ok","asset":"polo","shape":"polo"},
+    {"id":"airism","name":"UNIQLO AIRism T-Shirt · Weiß","slot":"tee","color":"Weiß","status":"rotation","asset":"tee-white","shape":"airism"},
+    {"id":"coal","name":"AS Colour Staple Tee · Coal","slot":"tee","color":"Grau","status":"rotation","asset":"tee-coal","shape":"staple"},
+    {"id":"ecru","name":"AS Colour Staple Tee · Ecru","slot":"tee","color":"Creme","status":"rotation","asset":"tee-ecru","shape":"staple"},
+    {"id":"stripe","name":"Cotton On Cropped Tee · Navy/Powder Blue","slot":"tee","color":"Blau","status":"rotation","asset":"stripe","shape":"crop"},
+    {"id":"cargo-black","name":"Cargo mit Kordelzug · Schwarz","slot":"pants","color":"Schwarz","status":"owned","asset":"cargo-black","shape":"cargo","belt":false},
+    {"id":"cargo-beige","name":"Cargo mit Kordelzug · Beige","slot":"pants","color":"Beige","status":"owned","asset":"cargo-beige","shape":"cargo","belt":false},
+    {"id":"linen-cream","name":"Leinen-Anzughose · Hell","slot":"pants","color":"Creme","status":"owned","asset":"linen-cream","shape":"linen","belt":false},
+    {"id":"olive","name":"Gerade Hose · Oliv","slot":"pants","color":"Oliv","status":"owned","asset":"olive","shape":"chino","belt":true},
+    {"id":"navy","name":"Dunkelblaue Hose · Weißer Knopf","slot":"pants","color":"Blau","status":"owned","asset":"navy","shape":"chino","belt":true},
+    {"id":"denim","name":"UNIQLO Wide Straight Jeans · Schwarz","slot":"pants","color":"Schwarz","status":"ok","asset":"denim","shape":"denim","belt":true},
+    {"id":"twill","name":"Assembly Label Everyday Twill Short · Washed Black","slot":"pants","color":"Schwarz","status":"ok","asset":"twill","shape":"twill","belt":true},
+    {"id":"easy","name":"Cotton On Easy Short · Black Texture","slot":"pants","color":"Schwarz","status":"ok","asset":"easy","shape":"easy","belt":false},
+    {"id":"baggy","name":"Cotton On Baggy Linen Pant · Oatmeal","slot":"pants","color":"Beige","status":"ok","asset":"baggy","shape":"baggy","belt":false},
+    {"id":"vans","name":"Vans Old Skool · Schwarz/Weiß","slot":"shoes","color":"Schwarz","status":"owned","asset":"vans","shape":"shoe","note":"Schon vorhanden; ein neues Paar steht auf der OK-Liste."},
+    {"id":"reebok","name":"Reebok Club C 85 · Weiß/Grün","slot":"shoes","color":"Weiß","status":"ok","asset":"reebok","shape":"shoe"},
+    {"id":"cap","name":"Network Connection Cord-Cap","slot":"accessory","color":"Beige","status":"owned","asset":"cap","shape":"cap"},
+    {"id":"watch","name":"Omega Speedmaster Reduced","slot":"accessory","color":"Silber","status":"owned","asset":"watch","shape":"watch"},
+    {"id":"ring","name":"Schlichter Silberring","slot":"accessory","color":"Silber","status":"idea","asset":"ring","shape":"ring"},
+    {"id":"onyx","name":"Onyx-Siegelring","slot":"accessory","color":"Schwarz","status":"idea","asset":"onyx","shape":"onyx"},
+    {"id":"chain","name":"Feine Silberkette","slot":"accessory","color":"Silber","status":"idea","asset":"chain","shape":"chain"},
+    {"id":"belt-red","name":"Glattleder · Rotbraun","slot":"belt","color":"Braun","status":"owned","asset":"belt-red","shape":"belt"},
+    {"id":"belt-brown","name":"Leder mit Naht · Mittelbraun","slot":"belt","color":"Braun","status":"owned","asset":"belt-brown","shape":"belt"},
+    {"id":"belt-woven","name":"Flechtgürtel · Braun","slot":"belt","color":"Braun","status":"owned","asset":"belt-woven","shape":"belt"}
+  ],
+  "presets":[
+    {"name":"Black on black","state":{"tee":"tee-black","pants":"cargo-black","shoes":"vans","socks":"black-high"}},
+    {"name":"Skate","state":{"tee":"tee-white","pants":"easy","shoes":"vans","socks":"white-high","extras":["cap"]}},
+    {"name":"Sommer-Leinen","state":{"tee":"tee-white","layer":"lin-white","open":true,"pants":"baggy","shoes":"reebok","socks":"white-low","extras":["watch"]}}
+  ]
+}
