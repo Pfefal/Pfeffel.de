@@ -8,7 +8,13 @@
       "status": "owned",
       "asset": "tee-black",
       "shape": "tee",
-      "quantity": 2
+      "quantity": 2,
+      "fit": {
+        "draped": "black-draped",
+        "tucked": "black-tucked",
+        "w": 166,
+        "h": 166
+      }
     },
     {
       "id": "tee-white",
@@ -18,7 +24,13 @@
       "status": "owned",
       "asset": "tee-white",
       "shape": "tee",
-      "quantity": 2
+      "quantity": 2,
+      "fit": {
+        "draped": "white-draped",
+        "tucked": "white-tucked",
+        "w": 166,
+        "h": 166
+      }
     },
     {
       "id": "wine-shirt",
@@ -30,7 +42,15 @@
       "openAsset": "wine-shirt-open",
       "rolledAsset": "wine-shirt-rolled",
       "rolledOpenAsset": "wine-shirt-rolled-open",
-      "shape": "shirt"
+      "shape": "shirt",
+      "fit": {
+        "draped": "wine-draped",
+        "tucked": "wine-tucked",
+        "openDraped": "wine-open-draped",
+        "openTucked": "wine-open-tucked",
+        "w": 151,
+        "h": 180
+      }
     },
     {
       "id": "academy-black",
@@ -197,7 +217,12 @@
       "status": "owned",
       "asset": "cargo-black",
       "shape": "cargo",
-      "belt": false
+      "belt": false,
+      "pairPreview": {
+        "vans": "cargo-vans",
+        "reebok": "cargo-reebok"
+      },
+      "pairWidth": 126
     },
     {
       "id": "cargo-beige",
@@ -247,7 +272,12 @@
       "status": "ok",
       "asset": "denim",
       "shape": "denim",
-      "belt": true
+      "belt": true,
+      "pairPreview": {
+        "vans": "denim-vans",
+        "reebok": "denim-reebok"
+      },
+      "pairWidth": 131
     },
     {
       "id": "twill",
@@ -277,7 +307,12 @@
       "status": "ok",
       "asset": "baggy",
       "shape": "baggy",
-      "belt": false
+      "belt": false,
+      "pairPreview": {
+        "vans": "linen-vans",
+        "reebok": "linen-reebok"
+      },
+      "pairWidth": 143
     },
     {
       "id": "vans",
@@ -307,7 +342,8 @@
       "color": "Beige",
       "status": "owned",
       "asset": "cap",
-      "shape": "cap"
+      "shape": "cap",
+      "previewAsset": "cap-fitted"
     },
     {
       "id": "watch",
@@ -316,7 +352,8 @@
       "color": "Silber",
       "status": "owned",
       "asset": "watch",
-      "shape": "watch"
+      "shape": "watch",
+      "previewAsset": "watch-fitted"
     },
     {
       "id": "ring",
@@ -404,6 +441,21 @@
         "pants": "baggy",
         "shoes": "reebok",
         "socks": "white-low",
+        "extras": [
+          "watch"
+        ]
+      }
+    },
+    {
+      "name": "Schwarz + Weinrot",
+      "state": {
+        "tee": "tee-black",
+        "layer": "wine-shirt",
+        "open": true,
+        "teeTuck": true,
+        "pants": "denim",
+        "shoes": "vans",
+        "socks": "black-high",
         "extras": [
           "watch"
         ]
