@@ -8,3 +8,13 @@ dialog{width:min(calc(100% - 24px),620px);max-height:85dvh;border:1px solid var(
 @media(max-height:470px){.rail button{min-height:45px}.rail svg{width:16px;height:16px}}
 /* The entire piece card is the action, including the image. */
 button.item{position:relative;text-align:left;width:100%;padding:0;color:var(--ink);transition:border-color .15s,background-color .15s}button.item:hover{border-color:#804d5e;background:#f9f1f4}button.item[aria-pressed=true]{border-color:var(--wine);background:var(--wine-lite);box-shadow:inset 0 0 0 1px var(--wine)}.item .product-img{width:100%;position:relative}.item-info,.item-name,.item-meta{display:block;width:100%}.item-name{font-size:.9rem;line-height:1.22}.item-meta{font-size:.75rem;color:var(--muted);margin-top:4px;line-height:1.2}.picked{position:absolute;right:7px;top:7px;width:24px;height:24px;display:grid;place-items:center;background:var(--wine);color:white;border-radius:50%;font-size:.9rem;font-weight:bold}.remove-layer{border-color:#a67d89;color:var(--wine);background:#f7e9ee}.accessory-cards .product-img{height:84px}.belt-group{margin-top:12px}.belt-group legend{padding-inline:3px;font-weight:700;font-size:.9rem}
+
+.stage{background:radial-gradient(ellipse at 50% 45%,#f4efe9,#e5dbd1)}
+.figure{padding-bottom:28px}
+.contour-note{position:absolute;z-index:1;bottom:max(5px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);font-size:.72rem;color:#624a4b;background:#ffffffaf;padding:4px 9px;border-radius:99px;white-space:nowrap;text-decoration:none}
+.contour-note:hover{text-decoration:underline}
+
+.contour-details{display:flex;gap:8px;border-top:1px solid var(--line);margin-top:9px;padding-top:9px}
+.contour-detail{flex:1;min-width:0;margin:0;border:1px solid var(--line);border-radius:10px;background:#e8dfd6;text-align:center;padding-bottom:4px}
+.contour-detail svg{width:100%;height:95px;display:block}.contour-detail figcaption{font-size:.77rem;padding-top:2px}
+.item .product-img svg{width:100%;height:100%}

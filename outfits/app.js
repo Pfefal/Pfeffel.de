@@ -1,7 +1,7 @@
 'use strict';
 const $ = (id) => document.getElementById(id);
 const svgNS = 'http://www.w3.org/2000/svg';
-const key = 'pfeffel-outfits-v1';
+const key = 'pfeffel-outfit-konturprobe-v1';
 const groups = {tee:'T-Shirt & Polo',layer:'Hemd als Layer',pants:'Hose',shoes:'Schuhe',accessory:'Accessoires',belt:'Gürtel'};
 const statusLabels = {owned:'Im Schrank',ok:'OK-Liste',rotation:'T-Shirt-Rotation',idea:'Styling-Idee'};
 const sockLabels = {'black-high':'Hoch schwarz','white-high':'Hoch weiß','black-low':'Niedrig schwarz','white-low':'Niedrig weiß','none':'Keine'};
@@ -13,12 +13,11 @@ const frames = {
   twill:[79,242,122,151],easy:[80,242,120,128],shoe:[87,520,106,53],
   cap:[103,16,74,43],watch:[197,270,18,9],ring:[199,297,9,5],onyx:[67,298,9,5],chain:[118,94,44,37],belt:[98,244,84,13]
 };
-let data, fitted, items, state, opener, pickSlot='', tab='fit', activeRail='', topTab='tee', lookIndex=-1;
+let data, items, state, opener, pickSlot='', tab='fit', activeRail='', topTab='tee', lookIndex=-1;
 const filters={category:new Set(),color:new Set(),status:new Set()};
 const base = {tee:'tee-black',layer:'',pants:'cargo-black',shoes:'vans',socks:'black-high',teeTuck:false,layerTuck:false,open:false,rolled:true,extras:[],belt:''};
 const find = (id) => items.get(id);
 const valid = (id,slot) => find(id)?.slot === slot;
-const asset = (name) => /^[a-z0-9-]+$/.test(name) ? './art/'+name+'.webp' : '';
 const el = (tag, text, cls) => { const x = document.createElement(tag); if(text!==undefined) x.textContent=text; if(cls) x.className=cls; return x; };
 const svg = (tag, attrs) => { const x = document.createElementNS(svgNS,tag); for(const [k,v] of Object.entries(attrs)) x.setAttribute(k,v); return x; };
 const button = (text, fn, pressed) => { const x=el('button',text); x.type='button'; x.onclick=fn; if(pressed!==undefined) x.setAttribute('aria-pressed',pressed); return x; };
@@ -56,77 +55,17 @@ function setTab(next) {
   if(next==='closet') {drawFilters();drawInventory();}
   window.scrollTo(0,0);
 }
-function image(name,frame,clip) {
-  const [x,y,width,height]=frame;
-  return svg('image',{href:asset(name),x,y,width,height,preserveAspectRatio:'none',...(clip?{'clip-path':'url(#'+clip+')'}:{})});
-}
-function clip(def,id,d) { const c=svg('clipPath',{id,clipPathUnits:'userSpaceOnUse'}); c.append(svg('path',{d,'fill-rule':'evenodd','clip-rule':'evenodd'}));def.append(c); }
-function shoeSocks() {
-  const tall=state.socks.endsWith('high'), white=state.socks.startsWith('white');
-  const color=white?'#f3f0e9':'#29272a', edge=white?'#cbc6bd':'#3b383b';
-  const y=tall?496:526;
-  const g=svg('g',{'aria-hidden':'true'});
-  g.append(svg('path',{d:`M102 ${y} Q112 ${y-3} 122 ${y} L123 551 L108 551 Z M158 ${y} Q168 ${y-3} 179 ${y} L171 551 L156 551 Z`,fill:color,stroke:edge,'stroke-width':.7}));
-  for(const x of [107,111,115,119,161,165,169,173]) g.append(svg('path',{d:`M${x} ${y+2} L${x+(x<140?1:-1)} ${Math.min(y+37,551)}`,stroke:edge,'stroke-width':.6,opacity:.8}));
-  return g;
-}
-// One avatar coordinate system: the same documented waist, sole and arm anchors in every tile.
-function fittedTile(name,mask) {
-  const fit=fitted[name];if(!fit)return null;
-  const [x,y,width,height]=fit.frame;
-  const layer=svg('svg',{x,y,width,height,viewBox:fit.crop.join(' '),overflow:'hidden','data-fit':name,
-  });
-  layer.append(svg('image',{href:asset(fit.art),x:0,y:0,width:fit.size[0],height:fit.size[1]}));
-  if(!mask)return layer;
-  const group=svg('g',{'clip-path':'url(#'+mask+')'});group.append(layer);return group;
-}
 function draw() {
-  const canvas=$('figure'),def=svg('defs',{});
+  const canvas=$('figure');
   const top=find(state.tee),outer=find(state.layer),pant=find(state.pants),shoes=find(state.shoes);
-  const waist=237;
-  const rolled=outer&&state.rolled&&outer.rolledAsset;
-  const arms=!outer? 'M54 173 H92 V339 H54 Z M188 173 H226 V339 H188 Z':
-    rolled?'M53 174 H92 V338 H53 Z M188 174 H227 V338 H188 Z':'M53 277 H90 V339 H53 Z M190 277 H227 V339 H190 Z';
-  clip(def,'body-top','M0 0 H280 V96 H167 L174 123 H106 L113 96 H0 Z '+arms);
-  clip(def,'short-legs','M0 353 H280 V550 H0 Z');
-  // The tee centre remains visible without leaking sleeves through an open shirt.
-  clip(def,'inner', 'M118 96 H162 L172 117 L179 173 L182 287 H98 L101 173 L108 117 Z');
-  const g=[def,svg('ellipse',{cx:140,cy:572,rx:65,ry:8,fill:'#302019',opacity:'.13'})];
-  const add=(n,mask)=>{const t=fittedTile(n,mask);if(t)g.push(t);};
-  const layer=outer?outer.id+'-'+Number(state.rolled)+Number(state.open)+Number(state.layerTuck):'';
-  if(outer&&state.open)add(layer+'-back');
-  g.push(image('model',[65,15,150,551],'body-top'));
-  if(fitted[pant.id+'-'+shoes.id])add(pant.id+'-'+shoes.id);
-  else {
-    g.push(image('model-legs',[65,353,150,213],'short-legs'));
-    if(state.socks!=='none')g.push(shoeSocks());
-    add(shoes.id);add(pant.id);
-  }
-  const belt=()=>{if(state.belt)g.push(image(find(state.belt).asset,[94,waist+1,92,11]));};
-  const closedOuter=outer&&!state.open;
-  const tuckedVisible=closedOuter?state.layerTuck:state.teeTuck;
-  if(!tuckedVisible)belt();
-  const tee=top.id+'-'+Number(state.teeTuck);
-  const chain=state.extras.includes('chain');
-  if(!closedOuter)add(tee,outer?'inner':null);
-  if(!closedOuter&&chain)g.push(image('chain',frames.chain));
-  if(!closedOuter&&tuckedVisible)belt();
-  if(outer)add(layer+(state.open?'-front':''));
-  if(closedOuter&&tuckedVisible)belt();
-  if(state.extras.includes('watch')&&(!outer||rolled))g.push(image(find('watch').previewAsset,frames.watch));
-  if(state.extras.includes('ring'))g.push(image('ring',frames.ring));
-  if(state.extras.includes('onyx'))g.push(image('onyx',frames.onyx));
-  const cap=find(getHead());if(cap){if(fitted['cap-new'])add('cap-new');else g.push(image(cap.previewAsset||cap.asset,frames.cap));}
-  canvas.replaceChildren(...g);
-  canvas.setAttribute('aria-label',[outer?.name,top.name,pant.name,shoes.name,sockLabels[state.socks]].filter(Boolean).join(', ')+' · gesichtslose Outfit-Vorschau');
+  window.OutfitContours.render(canvas,state);
+  canvas.setAttribute('aria-label',[outer?.name,top.name,pant.name,shoes.name,sockLabels[state.socks]].filter(Boolean).join(', ')+' · 2D-Anprobe');
 }
 function card(item,click,selected,caption) {
   const card=button('',click,selected);
   card.className='item';
   const pic=el('span',undefined,'product-img');
-  const thumb=item.id==='cap'?'cap-new':item.id==='wine-shirt'?'wine-shirt-100':null;
-  if(thumb&&fitted?.[thumb]){const f=fitted[thumb];const picSvg=svg('svg',{viewBox:f.crop.join(' '),'aria-hidden':'true',width:120,height:83,overflow:'hidden'});picSvg.append(svg('image',{href:asset(f.art),x:0,y:0,width:f.size[0],height:f.size[1]}));pic.append(picSvg);}
-  else if(item.asset){const img=el('img');img.src=asset(item.asset);img.alt='';img.loading='lazy';pic.append(img);}
+  if(item.id)pic.append(window.OutfitContours.thumb(item));
   else pic.append(el('span',item.name));
   const info=el('span',undefined,'item-info');
   info.append(el('strong',item.name,'item-name'));
@@ -245,6 +184,26 @@ function drawPicker(){
       choice.id=id;access.append(choice);
     }
     root.append(access);
+    const zones=[];
+    if(state.extras.includes('watch')&&state.extras.includes('ring'))zones.push(['Handgelenk & Ring','188 258 32 80']);
+    else if(state.extras.includes('watch'))zones.push(['Handgelenk','192 257 27 36']);
+    else if(state.extras.includes('ring'))zones.push(['Silberring','188 294 32 43']);
+    if(state.extras.includes('onyx'))zones.push(['Onyx-Ring','63 294 32 47']);
+    if(state.extras.includes('chain'))zones.push(['Kette','109 92 62 49']);
+    if(zones.length){
+      const details=el('div',undefined,'contour-details');
+      zones.forEach(([name,box])=>{
+        const cell=el('figure',undefined,'contour-detail');
+        const zoom=svg('svg',{viewBox:box,role:'img','aria-label':name+' · Detail'});
+        window.OutfitContours.render(zoom,state);
+        const children=[...zoom.children], cid='zone-'+name.replace(/[^a-zA-Z]/g,'-');
+        const [x,y,width,height]=box.split(' ');
+        const def=svg('defs',{}),region=svg('clipPath',{id:cid,clipPathUnits:'userSpaceOnUse'}),cg=svg('g',{'clip-path':'url(#'+cid+')'});
+        region.append(svg('rect',{x,y,width,height}));def.append(region);cg.append(...children);zoom.append(def,cg);
+        cell.append(zoom,el('figcaption',name));details.append(cell);
+      });
+      root.append(details);
+    }
     const g=el('fieldset',undefined,'edit-group belt-group'), cs=el('div',undefined,'cards accessory-cards');g.append(el('legend','Gürtel'));
     if(find(state.pants).belt){
       for(const item of [{id:'',name:'Kein Gürtel'},...data.items.filter(x=>x.slot==='belt')]){
@@ -347,9 +306,9 @@ function use(d){
   if(!$('picker').open)document.querySelector('[data-tab="fit"]').focus({preventScroll:true});
 }
 async function init(){
-  const [r,m]=await Promise.all([fetch('./data.json?v=6'),fetch('./fit5.json')]);
-  if(!r.ok||!m.ok)throw new Error('inventory');
-  data=await r.json();fitted=await m.json();items=new Map(data.items.map(d=>[d.id,d]));
+  const r=await fetch('./data.json?v=7');
+  if(!r.ok)throw new Error('inventory');
+  data=await r.json();items=new Map(data.items.map(d=>[d.id,d]));
   let raw={};
   try{raw=JSON.parse(localStorage.getItem(key)||'{}');}catch{}
   state=clean(raw);
