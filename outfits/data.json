@@ -60,6 +60,56 @@
       "shape": "merch"
     },
     {
+      "id": "airism-charcoal",
+      "name": "UNIQLO AIRism T-Shirt · Anthrazit",
+      "slot": "tee",
+      "color": "Grau",
+      "status": "owned",
+      "asset": "airism-charcoal",
+      "shape": "airism-owned",
+      "note": "Farbton nach Fotovorlage."
+    },
+    {
+      "id": "airism-tobacco",
+      "name": "UNIQLO AIRism T-Shirt · Tabakbraun",
+      "slot": "tee",
+      "color": "Braun",
+      "status": "owned",
+      "asset": "airism-tobacco",
+      "shape": "airism-owned",
+      "note": "Farbton nach Fotovorlage."
+    },
+    {
+      "id": "airism-petrol",
+      "name": "UNIQLO AIRism T-Shirt · Dunkelpetrol",
+      "slot": "tee",
+      "color": "Blau",
+      "status": "owned",
+      "asset": "airism-petrol",
+      "shape": "airism-owned",
+      "note": "Farbton nach Fotovorlage."
+    },
+    {
+      "id": "airism-navy",
+      "name": "UNIQLO AIRism T-Shirt · Navy",
+      "slot": "tee",
+      "color": "Blau",
+      "status": "owned",
+      "asset": "airism-navy",
+      "shape": "airism-owned",
+      "note": "Farbton nach Fotovorlage."
+    },
+    {
+      "id": "airism-rose",
+      "name": "UNIQLO AIRism T-Shirt · Verwaschenes Rosérot",
+      "slot": "tee",
+      "color": "Rot",
+      "status": "owned",
+      "asset": "airism-rose",
+      "shape": "airism-owned",
+      "note": "Farbton nach Fotovorlage."
+    },
+    {
       "id": "lin-white",
       "name": "Leinenhemd · Weiß, Stehkragen",
       "slot": "layer",

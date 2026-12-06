@@ -7,7 +7,7 @@ const statusLabels = {owned:'Im Schrank',ok:'OK-Liste',rotation:'T-Shirt-Rotatio
 const sockLabels = {'black-high':'Hoch schwarz','white-high':'Hoch weiß','black-low':'Niedrig schwarz','white-low':'Niedrig weiß','none':'Keine'};
 const categories = {tops:'Oberteile',pants:'Hosen & Shorts',shoes:'Schuhe',others:'Accessoires'};
 const frames = {
-  tee:[58,100,164,174],academy:[60,100,160,177],merch:[57,100,166,178], airism:[56,99,168,181], staple:[60,101,160,175], crop:[58,100,164,164], polo:[58,98,164,173],
+  tee:[58,100,164,174],academy:[60,100,160,166],merch:[57,100,166,169],'airism-owned':[56,99,168,165], airism:[56,99,168,181], staple:[60,101,160,175], crop:[58,100,164,164], polo:[58,98,164,173],
   shirt:[58,97,164,194],slim:[61,96,158,193],
   cargo:[80,242,120,304], linen:[80,242,120,301], chino:[83,242,114,302], denim:[75,242,130,307], baggy:[68,242,144,310],
   twill:[79,242,122,151],easy:[80,242,120,128],shoe:[87,520,106,53],
@@ -330,7 +330,7 @@ function use(d){
   if(!$('picker').open)document.querySelector('[data-tab="fit"]').focus({preventScroll:true});
 }
 async function init(){
-  const r=await fetch('./data.json?v=2');
+  const r=await fetch('./data.json?v=3');
   if(!r.ok)throw new Error('inventory');
   data=await r.json();items=new Map(data.items.map(d=>[d.id,d]));
   let raw={};
