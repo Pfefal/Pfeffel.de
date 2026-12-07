@@ -1,7 +1,7 @@
 SYDNEY GIGS — SOURCES AND ATTRIBUTION
-Week: 7–13 December 2026. Official-source review: 6 December 2026, Sydney time.
+Week: 7–13 December 2026. Official-source review: 8 December 2026, Sydney time.
 
-29 source-backed research listings; this edition features the first 15. Listed prices are Australian dollars. Selectors are not proof of checkout availability, and doors, listed starts and set times are distinguished. Weekend and Today use Australia/Sydney.
+30 source-backed research listings; this edition features the first 15. Listed prices are Australian dollars. Selectors are not proof of checkout availability, and doors, listed starts and set times are distinguished. Weekend and Today use Australia/Sydney.
 
 01. vianova | 2026-12-08 | Burdekin Hotel, Darlinghurst
    Bill: vianova / Future Static / Elision.
@@ -78,72 +78,77 @@ Week: 7–13 December 2026. Official-source review: 6 December 2026, Sydney time
    19:30 listed. Free. Venue advertises free entry. Capacity not published.
    Venue, promoter, artist or seller evidence: https://www.mixtapebrewing.com.au/whatson/restless-leg-knievel
 
-16. Revora | 2026-12-12 | Botany View Hotel, Newtown
+16. T.U.R.D. Mini Fest | 2026-12-12 | Chuck Trailer's CBD, Sydney CBD
+   Bill reported by participating artist listing: Tantichrist / The Owen Guns / The Strike Outs / So I Says To Mabel / The Limited / Back By Unpopular Demand. No running order confirmed.
+   20:00 listed. Free entry. Capacity not published. Local surf punk, hardcore and skate punk.
+   Venue programme and artist-linked lineup: https://chucktrailers.com/live-music-events-whats-on/ https://gigtea.com.au/e/6bc60e1f-3769-4884-a1c4-989386ebd00c
+
+17. Revora | 2026-12-12 | Botany View Hotel, Newtown
    Bill: Revora / Flannel Flower / Bunny Bear.
    20:00 listed. A$18.10 GA. 18+. GA shown; checkout stock unverified.
    Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/587815e3-3a48-4580-a86e-e226330d9256
 
-17. Last Words 2nd Birthday | 2026-12-12 | Bootleggers, Newtown
+18. Last Words 2nd Birthday | 2026-12-12 | Bootleggers, Newtown
    Bill: RinRin / st.sinner / Live Like Animals / 51st Avenue.
    Doors 19:00. Both allocations exhausted; former GA A$33.64 + A$2.10/order. Seller explicitly shows both tiers exhausted.
    Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/last-words-2nd-birthday-xmas-party-w-rinrin-st-sinner-live-like-animals-51/201495
 
-18. Locked Shut | 2026-12-08 | The Lansdowne, Chippendale
+19. Locked Shut | 2026-12-08 | The Lansdowne, Chippendale
    Bill: Locked Shut / Illan Kaapan / L.O.W.
    19:00 listed. Sold out; former GA A$69.90 + A$2.95/order. Promoter marks Sydney sold out; seller waitlist displayed.
    Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/locked-shut-usa-with-special-guests/199916 https://goodthingsfestival.com.au/sideshows/locked-shut
 
-19. Ministry | 2026-12-08 | Liberty Hall, Moore Park
+20. Ministry | 2026-12-08 | Liberty Hall, Moore Park
    Bill: Ministry.
    Doors 19:00. Allocation exhausted; former GA A$119.90 + A$4.10/order. Official seller waitlist displayed.
    Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/ministry-farewell-australia/199909?skin=libertyhall
 
-20. Mac the Knife | 2026-12-12 | Deus Ex Machina, Camperdown
+21. Mac the Knife | 2026-12-12 | Deus Ex Machina, Camperdown
    Bill: Mac the Knife.
    Doors 19:00 listed. Free advertised. RSVP mentioned in event listing; direct link and capacity not verified.
    Venue, promoter, artist or seller evidence: https://www.bandsintown.com/e/109209192-mac-the-knife-at-deus-ex-machina-camperdown https://gigtea.com.au/e/06a7f322-7402-443d-a066-6ac720ef2dbf https://www.deuscafe.com.au/contact
 
-21. Boner Contention | 2026-12-12 | Dead Set, Darlinghurst
+22. Boner Contention | 2026-12-12 | Dead Set, Darlinghurst
    Bill: Boner Contention / Stockade / Judas in JNCOS / Ace on Fire.
    Doors 17:00. Price not published by venue. Availability unverified.
    Venue, promoter, artist or seller evidence: https://www.deadsetdarlo.com.au/whats-on/boner-contention.html
 
-22. Freaky’s Funhouse | 2026-12-11 | Dead Set, Darlinghurst
+23. Freaky’s Funhouse | 2026-12-11 | Dead Set, Darlinghurst
    Bill: Thraxxy / Astrodeath / Carter Mullins / The Cunning Linguists.
    Doors 17:00. Price not published by venue. Venue lists additional appearances; running order and availability unverified.
    Venue, promoter, artist or seller evidence: https://www.deadsetdarlo.com.au/whats-on/freakys-funhouse.html
 
-23. Culture Wars | 2026-12-12 | Metro Theatre, Sydney CBD
+24. Culture Wars | 2026-12-12 | Metro Theatre, Sydney CBD
    Bill: Culture Wars / EGOISM.
    19:00 listed. Ticket price not verified. Official seller checkout availability unverified.
    Venue, promoter, artist or seller evidence: https://www.metrotheatre.com.au/event/culture-wars/ https://premier.ticketek.com.au/shows/show.aspx?sh=CULWAR26
 
-24. Spacey Jane | 2026-12-07 | Enmore Theatre, Newtown
+25. Spacey Jane | 2026-12-07 | Enmore Theatre, Newtown
    Bill: Spacey Jane / Stagger / Civic Video.
    19:00 listed by Ticketek. Ticket price not verified. Licensed all ages. Special all-ages show. Checkout stock unverified.
    Venue, promoter, artist or seller evidence: https://premier.ticketek.com.au/Shows/Show.aspx?sh=WHATEVA26 https://www.enmoretheatre.com.au/event/spacey-jane/
 
-25. Loose Content | 2026-12-11 | Burdekin Hotel, Darlinghurst
+26. Loose Content | 2026-12-11 | Burdekin Hotel, Darlinghurst
    Bill: Loose Content.
    19:00 listed. A$23.75 GA. 18+. No named supports in seller listing; checkout stock unverified.
    Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/db0539d6-3a62-4a87-9056-637358b2f662
 
-26. Crash and the Crapenters | 2026-12-12 | The Duke of Enmore, Enmore
+27. Crash and the Crapenters | 2026-12-12 | The Duke of Enmore, Enmore
    Bill: Crash and the Crapenters / Revenant / Spice Child / Sails Away.
    Set times not yet published by venue. Free per gig guide. Pub capacity unverified.
    Venue, promoter, artist or seller evidence: https://www.oddculture.group/event/duke-gig-guide https://sydneymusic.net/gig-guide/venues/the-duke-of-enmore
 
-27. Outsider Arts Carnival | 2026-12-12 | Trocadero Room, Enmore
+28. Outsider Arts Carnival | 2026-12-12 | Trocadero Room, Enmore
    Bill: Apocalypseboyo / Jordan Kenny / Bughouse / Lemonwire.
    18:00 event start. A$11.53 advertised. Event combines live bands and art; individual set times and checkout availability unverified.
    Venue, promoter, artist or seller evidence: https://events.humanitix.com/outsider-arts-carnival
 
-28. A Perfect Circle | 2026-12-11 | TikTok Entertainment Centre, Darling Harbour
+29. A Perfect Circle | 2026-12-11 | TikTok Entertainment Centre, Darling Harbour
    Bill: A Perfect Circle / Puscifer / Dave Hill.
    19:45 listed by Ticketek. Sold out per promoter. No available allocation confirmed for this date; see Thursday’s separate show.
    Venue, promoter, artist or seller evidence: https://premier.ticketek.com.au/shows/show.aspx?sh=EATTELPS26 https://www.livenation.com.au/a-perfect-circle-tickets-adp42726
 
-29. The Array | 2026-12-11 | Vic on the Park, Marrickville
+30. The Array | 2026-12-11 | Vic on the Park, Marrickville
    Bill: The Array / Tea Towel.
    21:00 listed. Free RSVP. 18+. Capacity unverified.
    Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/08ffe0a7-e23e-4b17-92ac-55f5a19b1fe4

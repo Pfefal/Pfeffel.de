@@ -1,4 +1,4 @@
-/* Official-source Sydney snapshot: 7–13 December 2026. Reviewed 6 December 2026; no checkout tested. */
+/* Official-source Sydney snapshot: 7–13 December 2026. Reviewed 8 December 2026; no checkout tested. */
 window.GIGS = [
   {
     "lineup": [
@@ -705,6 +705,72 @@ window.GIGS = [
   },
   {
     "lineup": [
+      "Tantichrist",
+      "The Owen Guns",
+      "The Strike Outs",
+      "So I Says To Mabel",
+      "The Limited",
+      "Back By Unpopular Demand"
+    ],
+    "date": "2026-12-12",
+    "venue": "Chuck Trailer's CBD",
+    "suburb": "Sydney CBD",
+    "time": "20:00 listed",
+    "style": "Surf punk / hardcore / skate punk",
+    "url": "https://gigtea.com.au/e/6bc60e1f-3769-4884-a1c4-989386ebd00c",
+    "price": "Free",
+    "availability": "Venue advertises free entry. Capacity not published.",
+    "fit": "Six local acts, from surf-punk hooks to hardcore and skate punk.",
+    "source": "Venue programme and artist-linked lineup: https://chucktrailers.com/live-music-events-whats-on/ https://gigtea.com.au/e/6bc60e1f-3769-4884-a1c4-989386ebd00c",
+    "id": "g30-1",
+    "rank": 16,
+    "groupId": "group-30",
+    "dates": [
+      "2026-12-12"
+    ],
+    "calendarAvailable": false,
+    "eventTitle": "T.U.R.D. Mini Fest",
+    "artists": [
+      {
+        "name": "Tantichrist",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "trackUrl": "https://open.spotify.com/track/2IaFGbHDh9IjJXAYFSHyOc",
+        "trackName": "Fuck or Fight"
+      },
+      {
+        "name": "The Owen Guns",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "trackUrl": "https://open.spotify.com/track/0ddLjRrVNU9MIPGKdxxHAJ",
+        "trackName": "Had Enough"
+      },
+      {
+        "name": "The Strike Outs",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "trackUrl": "https://open.spotify.com/track/7uglm0BZ50ItwCRjSou0kp",
+        "trackName": "Watching The Clock"
+      },
+      {
+        "name": "So I Says To Mabel",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "trackUrl": "https://open.spotify.com/track/3yvQMkGAgfH9iHXxGRcGBn",
+        "trackName": "Make Punk Great Again"
+      },
+      {
+        "name": "The Limited",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "trackUrl": "https://open.spotify.com/track/2wSWek8ex5RHUvEsHjBkiP",
+        "trackName": "All I Gotta Say"
+      },
+      {
+        "name": "Back By Unpopular Demand",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "trackUrl": "https://open.spotify.com/track/2KpGzHnmoORpRWI6nmP1pN",
+        "trackName": "Chip The Bud"
+      }
+    ]
+  },
+  {
+    "lineup": [
       "Revora",
       "Flannel Flower",
       "Bunny Bear"
@@ -720,7 +786,7 @@ window.GIGS = [
     "fit": "A low-cost Newtown pub bill on the melodic side of alternative rock.",
     "source": "Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/587815e3-3a48-4580-a86e-e226330d9256",
     "id": "g16-1",
-    "rank": 16,
+    "rank": 17,
     "groupId": "group-16",
     "dates": [
       "2026-12-12"
@@ -765,7 +831,7 @@ window.GIGS = [
     "fit": "Strong newer Australian heavy/alternative four-act bill; no available seller allocation confirmed.",
     "source": "Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/last-words-2nd-birthday-xmas-party-w-rinrin-st-sinner-live-like-animals-51/201495",
     "id": "g17-1",
-    "rank": 17,
+    "rank": 18,
     "groupId": "group-17",
     "dates": [
       "2026-12-12"
@@ -820,7 +886,7 @@ window.GIGS = [
     "fit": "Fast, direct Missouri hardcore; two supports on the official Sydney bill.",
     "source": "Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/locked-shut-usa-with-special-guests/199916 https://goodthingsfestival.com.au/sideshows/locked-shut",
     "id": "g18-1",
-    "rank": 18,
+    "rank": 19,
     "groupId": "group-18",
     "dates": [
       "2026-12-08"
@@ -865,7 +931,7 @@ window.GIGS = [
     "fit": "A farewell show for a defining industrial-metal band.",
     "source": "Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/ministry-farewell-australia/199909?skin=libertyhall",
     "id": "g19-1",
-    "rank": 19,
+    "rank": 20,
     "groupId": "group-19",
     "dates": [
       "2026-12-08"
@@ -896,7 +962,7 @@ window.GIGS = [
     "fit": "A free warehouse-style pop-up with direct Sydney punk energy.",
     "source": "Venue, promoter, artist or seller evidence: https://www.bandsintown.com/e/109209192-mac-the-knife-at-deus-ex-machina-camperdown https://gigtea.com.au/e/06a7f322-7402-443d-a066-6ac720ef2dbf https://www.deuscafe.com.au/contact",
     "id": "g20-1",
-    "rank": 20,
+    "rank": 21,
     "groupId": "group-20",
     "dates": [
       "2026-12-12"
@@ -930,7 +996,7 @@ window.GIGS = [
     "fit": "A DIY comedy-metal bill with three local supports and an early doors time.",
     "source": "Venue, promoter, artist or seller evidence: https://www.deadsetdarlo.com.au/whats-on/boner-contention.html",
     "id": "g21-1",
-    "rank": 21,
+    "rank": 22,
     "groupId": "group-21",
     "dates": [
       "2026-12-12"
@@ -982,7 +1048,7 @@ window.GIGS = [
     "fit": "A mixed live bill with Astrodeath’s heavier end; not a single-genre show.",
     "source": "Venue, promoter, artist or seller evidence: https://www.deadsetdarlo.com.au/whats-on/freakys-funhouse.html",
     "id": "g22-1",
-    "rank": 22,
+    "rank": 23,
     "groupId": "group-22",
     "dates": [
       "2026-12-11"
@@ -1027,7 +1093,7 @@ window.GIGS = [
     "fit": "A more melodic big-room alternative bill with Sydney’s EGOISM.",
     "source": "Venue, promoter, artist or seller evidence: https://www.metrotheatre.com.au/event/culture-wars/ https://premier.ticketek.com.au/shows/show.aspx?sh=CULWAR26",
     "id": "g23-1",
-    "rank": 23,
+    "rank": 24,
     "groupId": "group-23",
     "dates": [
       "2026-12-12"
@@ -1067,7 +1133,7 @@ window.GIGS = [
     "fit": "A lighter Monday guitar bill; venue confirms the two named supports.",
     "source": "Venue, promoter, artist or seller evidence: https://premier.ticketek.com.au/Shows/Show.aspx?sh=WHATEVA26 https://www.enmoretheatre.com.au/event/spacey-jane/",
     "id": "g24-1",
-    "rank": 24,
+    "rank": 25,
     "groupId": "group-24",
     "dates": [
       "2026-12-07"
@@ -1109,7 +1175,7 @@ window.GIGS = [
     "fit": "A smaller Australian alternative-rock show for Friday.",
     "source": "Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/db0539d6-3a62-4a87-9056-637358b2f662",
     "id": "g25-1",
-    "rank": 25,
+    "rank": 26,
     "groupId": "group-25",
     "dates": [
       "2026-12-11"
@@ -1143,7 +1209,7 @@ window.GIGS = [
     "fit": "Four local live acts on the Saturday pub bill.",
     "source": "Venue, promoter, artist or seller evidence: https://www.oddculture.group/event/duke-gig-guide https://sydneymusic.net/gig-guide/venues/the-duke-of-enmore",
     "id": "g26-1",
-    "rank": 26,
+    "rank": 27,
     "groupId": "group-26",
     "dates": [
       "2026-12-12"
@@ -1186,7 +1252,7 @@ window.GIGS = [
     "fit": "An affordable mixed arts night with four announced music acts.",
     "source": "Venue, promoter, artist or seller evidence: https://events.humanitix.com/outsider-arts-carnival",
     "id": "g27-1",
-    "rank": 27,
+    "rank": 28,
     "groupId": "group-27",
     "dates": [
       "2026-12-12"
@@ -1238,7 +1304,7 @@ window.GIGS = [
     "fit": "Original Sydney date. Same art-rock and alternate-metal bill as Thursday, with comedy guest Dave Hill.",
     "source": "Venue, promoter, artist or seller evidence: https://premier.ticketek.com.au/shows/show.aspx?sh=EATTELPS26 https://www.livenation.com.au/a-perfect-circle-tickets-adp42726",
     "id": "g28-1",
-    "rank": 28,
+    "rank": 29,
     "groupId": "group-28",
     "dates": [
       "2026-12-11"
@@ -1281,7 +1347,7 @@ window.GIGS = [
     "fit": "The lighter end of this week’s pub options.",
     "source": "Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/08ffe0a7-e23e-4b17-92ac-55f5a19b1fe4",
     "id": "g29-1",
-    "rank": 29,
+    "rank": 30,
     "groupId": "group-29",
     "dates": [
       "2026-12-11"
