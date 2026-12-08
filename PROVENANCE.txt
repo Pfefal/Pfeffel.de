@@ -1,7 +1,7 @@
 SYDNEY GIGS — SOURCES AND ATTRIBUTION
-Week: 7–13 December 2026. Official-source review: 8 December 2026, Sydney time.
+Week: 7–13 December 2026. Official-source review: 9 December 2026, Sydney time.
 
-30 source-backed research listings; this edition features the first 15. Listed prices are Australian dollars. Selectors are not proof of checkout availability, and doors, listed starts and set times are distinguished. Weekend and Today use Australia/Sydney.
+32 source-backed research listings; this edition features the first 15. Listed prices are Australian dollars. Selectors are not proof of checkout availability, and doors, listed starts and set times are distinguished. Weekend and Today use Australia/Sydney.
 
 01. vianova | 2026-12-08 | Burdekin Hotel, Darlinghurst
    Bill: vianova / Future Static / Elision.
@@ -30,7 +30,7 @@ Week: 7–13 December 2026. Official-source review: 8 December 2026, Sydney time
 
 06. A Perfect Circle | 2026-12-10 | Carriageworks, Eveleigh
    Bill: A Perfect Circle / Puscifer / Dave Hill.
-   Time not confirmed by venue or promoter. A$139.90 + A$5/order. 18+. Extra Sydney show; checkout stock unverified.
+   Doors 18:00; Dave Hill 19:00, Puscifer 19:35, A Perfect Circle 20:50, per venue. A$139.90 + A$5/order. 18+. Extra Sydney show; checkout stock unverified.
    Venue, promoter, artist or seller evidence: https://carriageworks.com.au/events/a-perfect-circle/ https://www.livenation.com.au/a-perfect-circle-tickets-adp42726
 
 07. Beherit | 2026-12-12 | Manning Bar, Camperdown
@@ -154,6 +154,16 @@ Week: 7–13 December 2026. Official-source review: 8 December 2026, Sydney time
    Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/08ffe0a7-e23e-4b17-92ac-55f5a19b1fe4
 
 Official/artist-linked source only for booking and program facts, with evidence gaps explicitly labelled. For Jimmy Eat World, use the earlier advertised doors time for planning until the seller and venue agree. For A Perfect Circle, do not assume the sold-out Friday ticket status applies to the extra Thursday show. Locked Shut and Last Words seller allocations are exhausted, not labelled as available. No purchases, reservations, waitlists, subscriptions or messages were made.
+
+31. Superblock | 2026-12-12 | Stucco Housing Co-operative, Newtown
+   Bill: Superblock / Witch Doctor / Less Unless.
+   19:00 doors. A$11.53 GA including fee. GA displayed; checkout stock unverified.
+   Venue, promoter, artist or seller evidence: https://events.humanitix.com/superblock-single-launch https://events.humanitix.com/superblock-single-launch/tickets https://www.abc.net.au/triplejunearthed/artist/superblock https://www.abc.net.au/triplejunearthed/artist/less-unless
+
+32. Coral Theory | 2026-12-12 | Goodspace Gallery at The Lord Gladstone, Chippendale
+   Bill: Coral Theory / Sadie / Model Farms.
+   18:30 listed. A$16.75 GA including fee. Early bird sold out; GA displayed. Checkout stock unverified.
+   Venue, promoter, artist or seller evidence: https://events.humanitix.com/coral-theory-debut-single-launch https://events.humanitix.com/coral-theory/tickets https://www.abc.net.au/triplejunearthed/artist/coraltheory https://sadietheband.bandcamp.com/track/late https://www.fbi.radio/programs/the-bridge-with-amelia-sparke/episodes/the-bridge-with-amelia-sparke-23rd-november-2026
 
 Spotify is the same existing public playlist, with exact representative recordings, not promised setlists; artists named in the bill remain visible even if no exact track was verified. Repeated artists or recordings are not duplicated. No playlist identity, title or cover change; no playback started.
 No calendar service or file changed. Existing design, map assets, local cover and unrelated paths are unchanged.

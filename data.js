@@ -1,4 +1,4 @@
-/* Official-source Sydney snapshot: 7–13 December 2026. Reviewed 8 December 2026; no checkout tested. */
+/* Official-source Sydney snapshot: 7–13 December 2026. Reviewed 9 December 2026; no checkout tested. */
 window.GIGS = [
   {
     "lineup": [
@@ -257,7 +257,7 @@ window.GIGS = [
     "date": "2026-12-10",
     "venue": "Carriageworks",
     "suburb": "Eveleigh",
-    "time": "Time not confirmed by venue or promoter",
+    "time": "18:00 doors · 19:00 Dave Hill · 19:35 Puscifer · 20:50 A Perfect Circle",
     "style": "Alternative metal / art rock",
     "url": "https://carriageworks.com.au/events/a-perfect-circle/",
     "price": "A$139.90 + A$5/order",
@@ -1361,6 +1361,94 @@ window.GIGS = [
       {
         "name": "Tea Towel",
         "status": "No exact playable recording verified; namesakes excluded."
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "Superblock",
+      "Witch Doctor",
+      "Less Unless"
+    ],
+    "date": "2026-12-12",
+    "venue": "Stucco Housing Co-operative",
+    "suburb": "Newtown",
+    "time": "19:00 doors",
+    "style": "Dream rock / alt-rock / shoegaze",
+    "url": "https://events.humanitix.com/superblock-single-launch",
+    "price": "A$11.53 GA including fee",
+    "availability": "GA displayed; checkout stock unverified.",
+    "fit": "Fuzzy, layered Sydney guitars and a shoegaze-grunge support; a mellower alternative bill.",
+    "source": "Venue, promoter, artist or seller evidence: https://events.humanitix.com/superblock-single-launch https://events.humanitix.com/superblock-single-launch/tickets https://www.abc.net.au/triplejunearthed/artist/superblock https://www.abc.net.au/triplejunearthed/artist/less-unless",
+    "id": "g31-1",
+    "rank": 31,
+    "groupId": "group-31",
+    "dates": [
+      "2026-12-12"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Superblock",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/30wtgbY29PgemWSVuoyNl5",
+        "trackUrl": "https://open.spotify.com/track/19y6Ud6jq59K10hEfVCTO1?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=5f83ccb5-ef38-4633-9a82-a344b9b27921",
+        "trackName": "Afterimages"
+      },
+      {
+        "name": "Witch Doctor",
+        "status": "No exact playable recording verified; namesakes excluded."
+      },
+      {
+        "name": "Less Unless",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/1VKpS5UX0nm1qxMMCWEr0o",
+        "trackUrl": "https://open.spotify.com/track/2Yat3V9mMGBuzSo4njGdgE?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=372e3f82-c56e-4c60-ad93-a6e5f2b61da0",
+        "trackName": "Flight Risk"
+      }
+    ]
+  },
+  {
+    "lineup": [
+      "Coral Theory",
+      "Sadie",
+      "Model Farms"
+    ],
+    "date": "2026-12-12",
+    "venue": "Goodspace Gallery at The Lord Gladstone",
+    "suburb": "Chippendale",
+    "time": "18:30 listed",
+    "style": "Dream rock / alt-rock / garage rock",
+    "url": "https://events.humanitix.com/coral-theory-debut-single-launch",
+    "price": "A$16.75 GA including fee",
+    "availability": "Early bird sold out; GA displayed. Checkout stock unverified.",
+    "fit": "A local dream-rock live debut, with dream-punk and jangly garage-rock supports.",
+    "source": "Venue, promoter, artist or seller evidence: https://events.humanitix.com/coral-theory-debut-single-launch https://events.humanitix.com/coral-theory/tickets https://www.abc.net.au/triplejunearthed/artist/coraltheory https://sadietheband.bandcamp.com/track/late https://www.fbi.radio/programs/the-bridge-with-amelia-sparke/episodes/the-bridge-with-amelia-sparke-23rd-november-2026",
+    "id": "g32-1",
+    "rank": 32,
+    "groupId": "group-32",
+    "dates": [
+      "2026-12-12"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Coral Theory",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/4ndt5QPWuIQuyb4WxTcanz",
+        "trackUrl": "https://open.spotify.com/track/0iguIQqPCf16mqrJPdLcTa?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=bba46b4f-a0ad-4cb8-a632-86020bfb1dec",
+        "trackName": "Too Young To Know"
+      },
+      {
+        "name": "Sadie",
+        "status": "No exact playable recording verified; namesakes excluded."
+      },
+      {
+        "name": "Model Farms",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/0kGxy6ieyANMKTGolNPpZX",
+        "trackUrl": "https://open.spotify.com/track/0noaLpgveavVVnjPUMmgg9?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=7b66da6a-5469-4d8a-9b14-71621f9be084",
+        "trackName": "Watch Them As I Go"
       }
     ]
   }
