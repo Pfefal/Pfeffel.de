@@ -1,4 +1,4 @@
-/* Official-source Sydney snapshot: 7–13 December 2026. Reviewed 9 December 2026; no checkout tested. */
+/* Official-source Sydney snapshot: 7–13 December 2026. Reviewed 10 December 2026; no checkout tested. */
 window.GIGS = [
   {
     "lineup": [
@@ -423,11 +423,11 @@ window.GIGS = [
     "date": "2026-12-10",
     "venue": "Hordern Pavilion",
     "suburb": "Moore Park",
-    "time": "AXS: doors 18:00 / show 19:00; venue: 19:00 / 20:00",
+    "time": "19:00 doors · 19:35 A. Swayze & The Ghosts · 20:20 Ruby Fields · 21:30 Jimmy Eat World",
     "style": "Emo / alternative rock / post-punk",
     "url": "https://www.axs.com/au/events/1542677/jimmy-eat-world-tickets",
     "price": "A$152.85 GA advertised",
-    "availability": "Licensed all ages. Published times conflict; check before setting out. Checkout stock unverified.",
+    "availability": "Licensed all ages. Venue has published set times; checkout stock unverified.",
     "fit": "A Bleed American anniversary set with two guitar-driven Australian supports.",
     "source": "Venue, promoter, artist or seller evidence: https://www.axs.com/au/events/1542677/jimmy-eat-world-tickets https://thehordern.com.au/event/jimmy-eat-world/",
     "id": "g10-1",
