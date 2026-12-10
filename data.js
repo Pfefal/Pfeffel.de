@@ -1,4 +1,4 @@
-/* Official-source Sydney snapshot: 7–13 December 2026. Reviewed 10 December 2026; no checkout tested. */
+/* Official-source Sydney snapshot: 7–13 December 2026. Reviewed 11 December 2026; no checkout tested. */
 window.GIGS = [
   {
     "lineup": [
@@ -704,6 +704,86 @@ window.GIGS = [
     ]
   },
   {
+    "title": "Volcom Unfiltered 5.0",
+    "lineup": [
+      "DOWNGIRL",
+      "Sweetie",
+      "Itchy and the Nits",
+      "Father's Favourite",
+      "Jade Yee-Smith",
+      "Selene and the Strange",
+      "Sienna Smith"
+    ],
+    "date": "2026-12-12",
+    "venue": "7th Day Brewery",
+    "suburb": "Brookvale",
+    "time": "16:00 event listed",
+    "style": "Femme punk / garage punk / alternative rock",
+    "url": "https://www.7thdaybrewery.com.au/gigs",
+    "price": "Free",
+    "availability": "Free entry advertised; capacity and individual set times unverified.",
+    "fit": "Femme punk and garage punk lead a free brewery bill with indie and folk supports.",
+    "source": "Venue, promoter, artist or seller evidence: https://www.7thdaybrewery.com.au/gigs https://gigtea.com.au/e/8813e838-8898-495f-b143-15c5a25b5308",
+    "id": "g33-1",
+    "rank": 16,
+    "groupId": "group-33",
+    "dates": [
+      "2026-12-12"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "DOWNGIRL",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/563lsnZRiyq4dM080vUakx",
+        "trackUrl": "https://open.spotify.com/track/0hksxkDgdS1dZ5hGSDz7mk",
+        "trackName": "CPR"
+      },
+      {
+        "name": "Sweetie",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/2oE9iKDAQnylK5wWR5Ldcs",
+        "trackUrl": "https://open.spotify.com/track/16FtGOyBxXdM16zvjbmlDM",
+        "trackName": "Punch The Shark"
+      },
+      {
+        "name": "Itchy and the Nits",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/2HaxruhERCGJpz57qqjk8h",
+        "trackUrl": "https://open.spotify.com/track/05BKtyssJq3uGoUDVyAxfg",
+        "trackName": "Goner"
+      },
+      {
+        "name": "Father's Favourite",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/4wZs7k9IMAo6n6sXLTmG6X",
+        "trackUrl": "https://open.spotify.com/track/6qIMDSbAuLkROc3175FpGI",
+        "trackName": "Witch"
+      },
+      {
+        "name": "Jade Yee-Smith",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/2JffhI0mbTb7flHpwPgq3a",
+        "trackUrl": "https://open.spotify.com/track/2rlzp4LgFSePAHPYhSLQqR",
+        "trackName": "Itsy Bitsy"
+      },
+      {
+        "name": "Selene and the Strange",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/3Z6jyw9C9m1M13rAF1tGd8",
+        "trackUrl": "https://open.spotify.com/track/3xxAKYTsqQx9jflwagsPqB",
+        "trackName": "Junkyard"
+      },
+      {
+        "name": "Sienna Smith",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/6t9Iwg1Tx4B5m5ZPMD1zay",
+        "trackUrl": "https://open.spotify.com/track/6P4EaCQ2q7WbFAFHd39Pdw",
+        "trackName": "Say It How You Please"
+      }
+    ]
+  },
+  {
     "lineup": [
       "Tantichrist",
       "The Owen Guns",
@@ -723,7 +803,7 @@ window.GIGS = [
     "fit": "Six local acts, from surf-punk hooks to hardcore and skate punk.",
     "source": "Venue programme and artist-linked lineup: https://chucktrailers.com/live-music-events-whats-on/ https://gigtea.com.au/e/6bc60e1f-3769-4884-a1c4-989386ebd00c",
     "id": "g30-1",
-    "rank": 16,
+    "rank": 17,
     "groupId": "group-30",
     "dates": [
       "2026-12-12"
@@ -786,7 +866,7 @@ window.GIGS = [
     "fit": "A low-cost Newtown pub bill on the melodic side of alternative rock.",
     "source": "Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/587815e3-3a48-4580-a86e-e226330d9256",
     "id": "g16-1",
-    "rank": 17,
+    "rank": 18,
     "groupId": "group-16",
     "dates": [
       "2026-12-12"
@@ -831,7 +911,7 @@ window.GIGS = [
     "fit": "Strong newer Australian heavy/alternative four-act bill; no available seller allocation confirmed.",
     "source": "Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/last-words-2nd-birthday-xmas-party-w-rinrin-st-sinner-live-like-animals-51/201495",
     "id": "g17-1",
-    "rank": 18,
+    "rank": 19,
     "groupId": "group-17",
     "dates": [
       "2026-12-12"
@@ -886,7 +966,7 @@ window.GIGS = [
     "fit": "Fast, direct Missouri hardcore; two supports on the official Sydney bill.",
     "source": "Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/locked-shut-usa-with-special-guests/199916 https://goodthingsfestival.com.au/sideshows/locked-shut",
     "id": "g18-1",
-    "rank": 19,
+    "rank": 20,
     "groupId": "group-18",
     "dates": [
       "2026-12-08"
@@ -931,7 +1011,7 @@ window.GIGS = [
     "fit": "A farewell show for a defining industrial-metal band.",
     "source": "Venue, promoter, artist or seller evidence: https://moshtix.com.au/v2/event/ministry-farewell-australia/199909?skin=libertyhall",
     "id": "g19-1",
-    "rank": 20,
+    "rank": 21,
     "groupId": "group-19",
     "dates": [
       "2026-12-08"
@@ -962,7 +1042,7 @@ window.GIGS = [
     "fit": "A free warehouse-style pop-up with direct Sydney punk energy.",
     "source": "Venue, promoter, artist or seller evidence: https://www.bandsintown.com/e/109209192-mac-the-knife-at-deus-ex-machina-camperdown https://gigtea.com.au/e/06a7f322-7402-443d-a066-6ac720ef2dbf https://www.deuscafe.com.au/contact",
     "id": "g20-1",
-    "rank": 21,
+    "rank": 22,
     "groupId": "group-20",
     "dates": [
       "2026-12-12"
@@ -996,7 +1076,7 @@ window.GIGS = [
     "fit": "A DIY comedy-metal bill with three local supports and an early doors time.",
     "source": "Venue, promoter, artist or seller evidence: https://www.deadsetdarlo.com.au/whats-on/boner-contention.html",
     "id": "g21-1",
-    "rank": 22,
+    "rank": 23,
     "groupId": "group-21",
     "dates": [
       "2026-12-12"
@@ -1048,7 +1128,7 @@ window.GIGS = [
     "fit": "A mixed live bill with Astrodeath’s heavier end; not a single-genre show.",
     "source": "Venue, promoter, artist or seller evidence: https://www.deadsetdarlo.com.au/whats-on/freakys-funhouse.html",
     "id": "g22-1",
-    "rank": 23,
+    "rank": 24,
     "groupId": "group-22",
     "dates": [
       "2026-12-11"
@@ -1093,7 +1173,7 @@ window.GIGS = [
     "fit": "A more melodic big-room alternative bill with Sydney’s EGOISM.",
     "source": "Venue, promoter, artist or seller evidence: https://www.metrotheatre.com.au/event/culture-wars/ https://premier.ticketek.com.au/shows/show.aspx?sh=CULWAR26",
     "id": "g23-1",
-    "rank": 24,
+    "rank": 25,
     "groupId": "group-23",
     "dates": [
       "2026-12-12"
@@ -1133,7 +1213,7 @@ window.GIGS = [
     "fit": "A lighter Monday guitar bill; venue confirms the two named supports.",
     "source": "Venue, promoter, artist or seller evidence: https://premier.ticketek.com.au/Shows/Show.aspx?sh=WHATEVA26 https://www.enmoretheatre.com.au/event/spacey-jane/",
     "id": "g24-1",
-    "rank": 25,
+    "rank": 26,
     "groupId": "group-24",
     "dates": [
       "2026-12-07"
@@ -1175,7 +1255,7 @@ window.GIGS = [
     "fit": "A smaller Australian alternative-rock show for Friday.",
     "source": "Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/db0539d6-3a62-4a87-9056-637358b2f662",
     "id": "g25-1",
-    "rank": 26,
+    "rank": 27,
     "groupId": "group-25",
     "dates": [
       "2026-12-11"
@@ -1209,7 +1289,7 @@ window.GIGS = [
     "fit": "Four local live acts on the Saturday pub bill.",
     "source": "Venue, promoter, artist or seller evidence: https://www.oddculture.group/event/duke-gig-guide https://sydneymusic.net/gig-guide/venues/the-duke-of-enmore",
     "id": "g26-1",
-    "rank": 27,
+    "rank": 28,
     "groupId": "group-26",
     "dates": [
       "2026-12-12"
@@ -1252,7 +1332,7 @@ window.GIGS = [
     "fit": "An affordable mixed arts night with four announced music acts.",
     "source": "Venue, promoter, artist or seller evidence: https://events.humanitix.com/outsider-arts-carnival",
     "id": "g27-1",
-    "rank": 28,
+    "rank": 29,
     "groupId": "group-27",
     "dates": [
       "2026-12-12"
@@ -1304,7 +1384,7 @@ window.GIGS = [
     "fit": "Original Sydney date. Same art-rock and alternate-metal bill as Thursday, with comedy guest Dave Hill.",
     "source": "Venue, promoter, artist or seller evidence: https://premier.ticketek.com.au/shows/show.aspx?sh=EATTELPS26 https://www.livenation.com.au/a-perfect-circle-tickets-adp42726",
     "id": "g28-1",
-    "rank": 29,
+    "rank": 30,
     "groupId": "group-28",
     "dates": [
       "2026-12-11"
@@ -1347,7 +1427,7 @@ window.GIGS = [
     "fit": "The lighter end of this week’s pub options.",
     "source": "Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/08ffe0a7-e23e-4b17-92ac-55f5a19b1fe4",
     "id": "g29-1",
-    "rank": 30,
+    "rank": 31,
     "groupId": "group-29",
     "dates": [
       "2026-12-11"
@@ -1381,7 +1461,7 @@ window.GIGS = [
     "fit": "Fuzzy, layered Sydney guitars and a shoegaze-grunge support; a mellower alternative bill.",
     "source": "Venue, promoter, artist or seller evidence: https://events.humanitix.com/superblock-single-launch https://events.humanitix.com/superblock-single-launch/tickets https://www.abc.net.au/triplejunearthed/artist/superblock https://www.abc.net.au/triplejunearthed/artist/less-unless",
     "id": "g31-1",
-    "rank": 31,
+    "rank": 32,
     "groupId": "group-31",
     "dates": [
       "2026-12-12"
@@ -1425,7 +1505,7 @@ window.GIGS = [
     "fit": "A local dream-rock live debut, with dream-punk and jangly garage-rock supports.",
     "source": "Venue, promoter, artist or seller evidence: https://events.humanitix.com/coral-theory-debut-single-launch https://events.humanitix.com/coral-theory/tickets https://www.abc.net.au/triplejunearthed/artist/coraltheory https://sadietheband.bandcamp.com/track/late https://www.fbi.radio/programs/the-bridge-with-amelia-sparke/episodes/the-bridge-with-amelia-sparke-23rd-november-2026",
     "id": "g32-1",
-    "rank": 32,
+    "rank": 33,
     "groupId": "group-32",
     "dates": [
       "2026-12-12"
@@ -1449,6 +1529,56 @@ window.GIGS = [
         "url": "https://open.spotify.com/artist/0kGxy6ieyANMKTGolNPpZX",
         "trackUrl": "https://open.spotify.com/track/0noaLpgveavVVnjPUMmgg9?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=7b66da6a-5469-4d8a-9b14-71621f9be084",
         "trackName": "Watch Them As I Go"
+      }
+    ]
+  },
+  {
+    "title": "Edgecliff",
+    "lineup": [
+      "Edgecliff",
+      "The Sweet Heaps",
+      "Ventura",
+      "Kavika"
+    ],
+    "date": "2026-12-11",
+    "venue": "7th Day Brewery",
+    "suburb": "Brookvale",
+    "time": "18:00 promoter listing; confirm start",
+    "style": "Guitar rock / indie surf rock",
+    "url": "https://www.7thdaybrewery.com.au/gigs",
+    "price": "Free",
+    "availability": "Free entry advertised; capacity and exact start unverified.",
+    "fit": "Classic-rock guitar riffs and surf-leaning indie on a free local brewery bill.",
+    "source": "Venue, promoter, artist or seller evidence: https://www.7thdaybrewery.com.au/gigs https://www.7thdaybrewery.com.au/whatson https://gigtea.com.au/e/d5f044d7-69f2-470e-beeb-657d53dbb6ef",
+    "id": "g34-1",
+    "rank": 34,
+    "groupId": "group-34",
+    "dates": [
+      "2026-12-11"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Edgecliff",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/1r3dVVFMJlfoZZB5pD2meq",
+        "trackUrl": "https://open.spotify.com/track/4koBkVYedutnBaxfTCbIWl",
+        "trackName": "Calling for More"
+      },
+      {
+        "name": "The Sweet Heaps",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/1fh49FPpA9OLPDrFM9RZvO",
+        "trackUrl": "https://open.spotify.com/track/6mz69OoRhRY54flhvlpVdK",
+        "trackName": "mhmm"
+      },
+      {
+        "name": "Ventura",
+        "status": "No exact playable recording verified; namesakes excluded."
+      },
+      {
+        "name": "Kavika",
+        "status": "No exact playable recording verified; namesakes excluded."
       }
     ]
   }
