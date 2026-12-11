@@ -278,6 +278,12 @@ window.GIG_GEO = {
       "lon": 151.2006539,
       "source": "https://www.openstreetmap.org/way/487371417",
       "accuracy": "Approximate OSM theatre building point; not an entrance"
+    },
+    "Iron Bark Studios": {
+      "lat": -34.0516031,
+      "lon": 150.82611842,
+      "source": "https://www.property.com.au/nsw/leumeah-2560/hollylea-rd/11-5-pid-2369277/",
+      "accuracy": "Approximate unit-address point from listing map; not an entrance"
     }
   }
 };

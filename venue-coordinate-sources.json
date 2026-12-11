@@ -540,5 +540,16 @@
     "matchedName": "TikTok Entertainment Centre, Zollner Circuit, Sydney, NSW 2000, Australia",
     "query": "OSM way 487371417, exact venue; cross-checked against https://tiktokentcent.com/visit/getting-here/",
     "licence": "OpenStreetMap contributors, ODbL 1.0"
+  },
+  "Iron Bark Studios": {
+    "point": {
+      "lat": -34.0516031,
+      "lon": 150.82611842,
+      "source": "https://www.property.com.au/nsw/leumeah-2560/hollylea-rd/11-5-pid-2369277/",
+      "accuracy": "Approximate unit-address point from listing map; not an entrance"
+    },
+    "matchedName": "Iron Bark Studios, Unit 11, 5 Hollylea Road, Leumeah NSW 2560",
+    "query": "Organizer flyer https://www.instagram.com/p/Dfx6ZRKnxWO/ confirms exact unit. Exact-unit property listing's linked map point: https://www.google.com/maps/place/-34.05160311000001,150.82611842",
+    "coordinateBasis": "Public exact-unit address point; no map imagery or tiles used"
   }
 }
