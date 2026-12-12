@@ -284,6 +284,18 @@ window.GIG_GEO = {
       "lon": 150.82611842,
       "source": "https://www.property.com.au/nsw/leumeah-2560/hollylea-rd/11-5-pid-2369277/",
       "accuracy": "Approximate unit-address point from listing map; not an entrance"
+    },
+    "Afterpay Arena": {
+      "lat": -33.844389,
+      "lon": 151.061889,
+      "source": "https://www.wikidata.org/wiki/Q1851216",
+      "accuracy": "Approximate arena point; not an entrance or navigation survey"
+    },
+    "ENGIE Stadium": {
+      "lat": -33.843111,
+      "lon": 151.067806,
+      "source": "https://www.wikidata.org/wiki/Q5359559",
+      "accuracy": "Approximate arena point; not an entrance or navigation survey"
     }
   }
 };

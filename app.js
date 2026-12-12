@@ -88,11 +88,11 @@ function applyQuickFilter(kind){
  const range=quickFilter?quickDateRange(quickFilter):null;
  gigs=allGigs.filter(g=>!range||(g.date>=range[0]&&g.date<=range[1]));openId=null;selectedId=gigs[0]?.id;$('.explorer').hidden=gigs.length===0;
  document.querySelectorAll('[data-quick-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.quickFilter===(quickFilter||'week'))));
- const label=range?`${dateLabel(range[0])}${range[1]!==range[0]?' – '+dateLabel(range[1]):''}`:'7 – 13 Dec';
+ const label=range?`${dateLabel(range[0])}${range[1]!==range[0]?' – '+dateLabel(range[1]):''}`:'14 – 20 Dec';
  $('#quick-range').textContent=label+' · Sydney time';
  renderList();renderGenres();renderLegend();renderMap();if(selectedId)selectGig(selectedId);
  $('#quick-empty').hidden=gigs.length!==0;
- $('#quick-empty').textContent=gigs.length?'':`No featured gigs ${quickFilter==='today'?'today':'this weekend'} (${label}). This selection covers 7 – 13 Dec. Choose Featured week to see the line-up.`;
+ $('#quick-empty').textContent=gigs.length?'':`No featured gigs ${quickFilter==='today'?'today':'this weekend'} (${label}). This selection covers 14 – 20 Dec. Choose Featured week to see the line-up.`;
  $('.explorer').hidden=gigs.length===0;
 }
 document.querySelectorAll('[data-quick-filter]').forEach(b=>b.onclick=()=>applyQuickFilter(b.dataset.quickFilter));

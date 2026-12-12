@@ -551,5 +551,29 @@
     "matchedName": "Iron Bark Studios, Unit 11, 5 Hollylea Road, Leumeah NSW 2560",
     "query": "Organizer flyer https://www.instagram.com/p/Dfx6ZRKnxWO/ confirms exact unit. Exact-unit property listing's linked map point: https://www.google.com/maps/place/-34.05160311000001,150.82611842",
     "coordinateBasis": "Public exact-unit address point; no map imagery or tiles used"
+  },
+  "Afterpay Arena": {
+    "point": {
+      "lat": -33.844389,
+      "lon": 151.061889,
+      "source": "https://www.wikidata.org/wiki/Q1851216",
+      "accuracy": "Approximate arena point; not an entrance or navigation survey"
+    },
+    "matchedName": "Afterpay Arena, Sydney Olympic Park NSW",
+    "officialVenueSource": "https://afterpayarena.com.au/venue-information/venue-map",
+    "license": "CC0 1.0 for Wikidata structured venue coordinates",
+    "attribution": "Wikidata contributors"
+  },
+  "ENGIE Stadium": {
+    "point": {
+      "lat": -33.843111,
+      "lon": 151.067806,
+      "source": "https://www.wikidata.org/wiki/Q5359559",
+      "accuracy": "Approximate arena point; not an entrance or navigation survey"
+    },
+    "matchedName": "ENGIE Stadium, Sydney Olympic Park NSW",
+    "officialVenueSource": "https://www.sydneyshowground.com.au/venues/engie-stadium",
+    "license": "CC0 1.0 for Wikidata structured venue coordinates",
+    "attribution": "Wikidata contributors"
   }
 }
