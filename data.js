@@ -1,4 +1,4 @@
-/* Official-source Sydney snapshot: 14–20 December 2026. Reviewed 13 December 2026; no checkout tested. */
+/* Official-source Sydney snapshot: 14–20 December 2026. Reviewed 14 December 2026; no checkout tested. */
 window.GIGS = [
   {
     "lineup": [
@@ -96,6 +96,38 @@ window.GIGS = [
   },
   {
     "lineup": [
+      "Reliqa"
+    ],
+    "date": "2026-12-19",
+    "venue": "Burdekin Hotel",
+    "suburb": "Darlinghurst",
+    "time": "20:00 event start; band time TBA",
+    "style": "Progressive metalcore",
+    "url": "https://tickets.oztix.com.au/outlet/event/d1db2761-0b3c-4a18-8e09-f3a186d65ad2",
+    "price": "A$29.10 final release",
+    "availability": "18+. First and second releases exhausted; final tier displayed, checkout stock unverified. Live supports not named.",
+    "fit": "Sydney progressive metalcore live on the ground floor, inside an emo club night with DJs later.",
+    "source": "Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/d1db2761-0b3c-4a18-8e09-f3a186d65ad2 https://www.ampmemonight.com/events",
+    "id": "g20-1",
+    "rank": 3,
+    "groupId": "group-20",
+    "dates": [
+      "2026-12-19"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Reliqa",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/1R9eQdiIWCTdMAeIMA3oLK",
+        "trackUrl": "https://open.spotify.com/track/70sk82ZNyjpgGU43bLJqT0",
+        "trackName": "Serum"
+      }
+    ],
+    "eventTitle": "AM//PM: A Very Emo Christmas"
+  },
+  {
+    "lineup": [
       "STOCKADE",
       "Jinjo",
       "Face The Martyr",
@@ -112,7 +144,7 @@ window.GIGS = [
     "fit": "DIY Western Sydney heaviness on a four-act Sunday afternoon bill.",
     "source": "Venue, promoter, artist or seller evidence: https://www.moshtix.com.au/v2/event/chongmas-stockade-jinjo-face-the-martyr-morris/203455 https://www.abc.net.au/triplejunearthed/artist/stockade https://www.abc.net.au/triplejunearthed/artist/jinjo",
     "id": "g03-1",
-    "rank": 3,
+    "rank": 4,
     "groupId": "group-03",
     "dates": [
       "2026-12-20"
@@ -162,7 +194,7 @@ window.GIGS = [
     "fit": "Hardcore via noise, bass and electric banjo; the supports push it in three different directions.",
     "source": "Venue, promoter, artist or seller evidence: https://www.moshtix.com.au/v2/event/show-me-the-body/200881 https://www.newworldartists.net/events/13251/xiao-xiao-liberty-hall-tue-15-dec-2026/ https://evanoraunlimited.substack.com/p/australia-new-zealand-tour-december https://musicfeeds.com.au/news/show-me-the-body-announce-2026-australian-tour/ https://steroidband.bandcamp.com/track/warzone-in-the-city",
     "id": "g04-1",
-    "rank": 4,
+    "rank": 5,
     "groupId": "group-04",
     "dates": [
       "2026-12-15"
@@ -201,6 +233,37 @@ window.GIGS = [
   },
   {
     "lineup": [
+      "Cryptic Shift"
+    ],
+    "date": "2026-12-19",
+    "venue": "Metro Social",
+    "suburb": "Sydney CBD",
+    "time": "19:30 listed · main act 22:00",
+    "style": "Technical death metal / thrash",
+    "url": "https://www.moshtix.com.au/v2/event/cryptic-shift/201693",
+    "price": "A$57.50 GA",
+    "availability": "18+. GA displayed; checkout stock and supports unverified.",
+    "fit": "Twisting technical death and thrash from Leeds; Saturday’s more intricate heavy pick.",
+    "source": "Venue, promoter, artist or seller evidence: https://www.moshtix.com.au/v2/event/cryptic-shift/201693 https://www.metrotheatre.com.au/event/cryptic-shift-uk/",
+    "id": "g21-1",
+    "rank": 6,
+    "groupId": "group-21",
+    "dates": [
+      "2026-12-19"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "Cryptic Shift",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/49Q7rQ1e651IkT2AHKYgnx",
+        "trackUrl": "https://open.spotify.com/track/3uk9pRS9zg0JMDEEmLzzI1",
+        "trackName": "Cryogenically Frozen"
+      }
+    ]
+  },
+  {
+    "lineup": [
       "King Machete",
       "The Tinnies",
       "Antipope"
@@ -216,7 +279,7 @@ window.GIGS = [
     "fit": "A free pub bill that runs from death ’n’ roll to a local stoner-punk album launch.",
     "source": "Venue, promoter, artist or seller evidence: https://www.oddculture.group/event/duke-gig-guide https://www.bandsintown.com/e/109254662-king-machete-at-the-duke-of-enmore",
     "id": "g05-1",
-    "rank": 5,
+    "rank": 7,
     "groupId": "group-05",
     "dates": [
       "2026-12-19"
@@ -245,6 +308,45 @@ window.GIGS = [
   },
   {
     "lineup": [
+      "WoodHill",
+      "The Good Kids"
+    ],
+    "date": "2026-12-19",
+    "venue": "Vic on the Park",
+    "suburb": "Marrickville",
+    "time": "21:00 listed",
+    "style": "Alternative rock / grunge",
+    "url": "https://tickets.oztix.com.au/outlet/event/3fbd8b5c-d119-46d4-a0e3-0c2e589776ae",
+    "price": "Free RSVP",
+    "availability": "18+. Free RSVP displayed; checkout stock unverified.",
+    "fit": "Riff-driven modern grunge from Cronulla, with a local opening band in a pub room.",
+    "source": "Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/3fbd8b5c-d119-46d4-a0e3-0c2e589776ae",
+    "id": "g22-1",
+    "rank": 8,
+    "groupId": "group-22",
+    "dates": [
+      "2026-12-19"
+    ],
+    "calendarAvailable": false,
+    "artists": [
+      {
+        "name": "WoodHill",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/2zPSBAzG6MSh3gGaTkUoGy",
+        "trackUrl": "https://open.spotify.com/track/6L3QijaLzVfVKLfeRdko9h",
+        "trackName": "Comin' Over"
+      },
+      {
+        "name": "The Good Kids",
+        "status": "Exact playable representative recording; not a setlist guarantee.",
+        "url": "https://open.spotify.com/artist/3f6jdkYDK91W89EdGFwQzy",
+        "trackUrl": "https://open.spotify.com/track/4MXVlQR2r7STG1Y6xhliMf",
+        "trackName": "Sunday Shoes"
+      }
+    ]
+  },
+  {
+    "lineup": [
       "Queens of the Stone Age",
       "Primus",
       "Tropical Fuck Storm"
@@ -260,7 +362,7 @@ window.GIGS = [
     "fit": "QOTSA’s desert-rock riffs with Primus’ odd meters and Tropical Fuck Storm’s noisy guitars.",
     "source": "Venue, promoter, artist or seller evidence: https://www.livenation.com.au/event/queens-of-the-stone-age-sydney-tickets-edp1686826 https://afterpayarena.com.au/event/queens-of-the-stone-age https://transportnsw.info/events/2026 https://premier.ticketek.com.au/shows/show.aspx?sh=WPSITNS26",
     "id": "g06-1",
-    "rank": 6,
+    "rank": 9,
     "groupId": "group-06",
     "dates": [
       "2026-12-15"
@@ -308,7 +410,7 @@ window.GIGS = [
     "fit": "An indie-punk record launch, with rough-edged guitar bands instead of arena production.",
     "source": "Venue, promoter, artist or seller evidence: https://www.moshtix.com.au/v2/event/raised-as-wolves/202006 https://amendsmusic.com.au/shows https://linktr.ee/raisedaswolvesband https://heavymag.com.au/premiere-raised-as-wolves-awake-swimming/",
     "id": "g07-1",
-    "rank": 7,
+    "rank": 10,
     "groupId": "group-07",
     "dates": [
       "2026-12-18"
@@ -360,7 +462,7 @@ window.GIGS = [
     "fit": "The fast, melodic side of Australian punk, in the early three-piece format.",
     "source": "Venue, promoter, artist or seller evidence: https://www.moshtix.com.au/v2/event/hard-ons-xmas-shows-3-piece/201997",
     "id": "g08-1",
-    "rank": 8,
+    "rank": 11,
     "groupId": "group-08",
     "dates": [
       "2026-12-18"
@@ -392,7 +494,7 @@ window.GIGS = [
     "fit": "Danceable guitars and a local support, with no ticket spend at the Vic.",
     "source": "Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/ba46d37e-32a7-432a-9c56-1120653751a3 https://linktr.ee/ditzydogband",
     "id": "g09-1",
-    "rank": 9,
+    "rank": 12,
     "groupId": "group-09",
     "dates": [
       "2026-12-18"
@@ -429,7 +531,7 @@ window.GIGS = [
     "fit": "Loose, wiry New Orleans rock with two Sydney garage-punk acts.",
     "source": "Venue, promoter, artist or seller evidence: https://www.moshtix.com.au/v2/event/twisted-teens-usa/199315?skin=OAF https://www.lovepolice.com.au/tours2026/twistedteens",
     "id": "g10-1",
-    "rank": 10,
+    "rank": 13,
     "groupId": "group-10",
     "dates": [
       "2026-12-16"
@@ -476,7 +578,7 @@ window.GIGS = [
     "fit": "A first headline for an Inner West guitar band, with two other local acts.",
     "source": "Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/c2cb4f44-995d-4564-a827-fe5804620ecd",
     "id": "g11-1",
-    "rank": 11,
+    "rank": 14,
     "groupId": "group-11",
     "dates": [
       "2026-12-19"
@@ -520,7 +622,7 @@ window.GIGS = [
     "fit": "An early, free, live 2000s emo and pop-punk bill.",
     "source": "Venue, promoter, artist or seller evidence: https://crowbarsyd.oztix.com.au/outlet/event/16c80358-547a-4857-aeb0-9645bfc7abd8?Event=252391",
     "id": "g12-1",
-    "rank": 12,
+    "rank": 15,
     "groupId": "group-12",
     "dates": [
       "2026-12-20"
@@ -562,7 +664,7 @@ window.GIGS = [
     "fit": "Three local guitar acts from the Duke’s Friday live series.",
     "source": "Venue, promoter, artist or seller evidence: https://www.oddculture.group/event/duke-gig-guide",
     "id": "g13-1",
-    "rank": 13,
+    "rank": 16,
     "groupId": "group-13",
     "dates": [
       "2026-12-18"
@@ -602,7 +704,7 @@ window.GIGS = [
     "fit": "Sixties garage hooks played with a punk edge.",
     "source": "Venue, promoter, artist or seller evidence: https://www.moshtix.com.au/v2/event/the-gnomes/201093",
     "id": "g14-1",
-    "rank": 14,
+    "rank": 17,
     "groupId": "group-14",
     "dates": [
       "2026-12-17"
@@ -634,7 +736,7 @@ window.GIGS = [
     "fit": "Big classic hard rock; Airbourne bring the faster Australian pub-rock edge.",
     "source": "Venue, promoter, artist or seller evidence: https://www.livenation.com.au/event/guns-n-roses-world-tour-2026-sydney-tickets-edp1657731 https://transportnsw.info/events/2026 https://www.ticketmaster.com.au/guns-n-roses-tickets/artist/735218",
     "id": "g15-1",
-    "rank": 15,
+    "rank": 18,
     "groupId": "group-15",
     "dates": [
       "2026-12-14"
@@ -674,7 +776,7 @@ window.GIGS = [
     "fit": "A free three-act alternative to the paid punk show at the same venue.",
     "source": "Venue, promoter, artist or seller evidence: https://www.moshtix.com.au/v2/event/after-dark-w-samuel-thomas-the-steel-city-slack-punks-mockers-and-hypocrit/202868",
     "id": "g16-1",
-    "rank": 16,
+    "rank": 19,
     "groupId": "group-16",
     "dates": [
       "2026-12-18"
@@ -714,7 +816,7 @@ window.GIGS = [
     "fit": "A low-cost pub-rock option in Newtown.",
     "source": "Venue, promoter, artist or seller evidence: https://botanyviewhotel.oztix.com.au/Default.aspx?Event=250691",
     "id": "g17-1",
-    "rank": 17,
+    "rank": 20,
     "groupId": "group-17",
     "dates": [
       "2026-12-18"
@@ -745,7 +847,7 @@ window.GIGS = [
     "fit": "A four-act local pub bill, with a covers act among the supports.",
     "source": "Venue, promoter, artist or seller evidence: https://botanyviewhotel.oztix.com.au/Default.aspx?Event=254815",
     "id": "g18-1",
-    "rank": 18,
+    "rank": 21,
     "groupId": "group-18",
     "dates": [
       "2026-12-19"
@@ -791,7 +893,7 @@ window.GIGS = [
     "fit": "The lighter birthday-week option, with sharp indie guitars and two local supports.",
     "source": "Venue, promoter, artist or seller evidence: https://tickets.oztix.com.au/outlet/event/4ec88a92-f111-4034-871c-900038cdb336",
     "id": "g19-1",
-    "rank": 19,
+    "rank": 22,
     "groupId": "group-19",
     "dates": [
       "2026-12-19"
