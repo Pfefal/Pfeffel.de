@@ -124,7 +124,7 @@ window.GIGS = [
         "trackName": "Serum"
       }
     ],
-    "eventTitle": "AM//PM: A Very Emo Christmas"
+    "eventTitle": "Reliqa live · A Very Emo Christmas"
   },
   {
     "lineup": [
