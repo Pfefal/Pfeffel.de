@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src blob:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'">
+<title>Ein Brief für dich</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<main>
+<section id="gate" aria-labelledby="gate-title">
+  <div class="mini-envelope" aria-hidden="true"><span></span><i></i></div>
+  <div class="eyebrow">Ein Brief für dich</div>
+  <h1 id="gate-title">Post ist da.</h1>
+  <p>Dieser Brief ist verschlossen. Gib deinen Schlüssel ein, um ihn zu öffnen.</p>
+  <form id="unlock" autocomplete="off">
+    <label for="key">Dein Schlüssel</label>
+    <div class="key-wrap"><input id="key" type="password" name="key" required autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Schlüssel einfügen" maxlength="90"><button type="button" id="toggle" aria-label="Schlüssel anzeigen">Anzeigen</button></div>
+    <button id="open" class="primary" type="submit">Brief öffnen <span aria-hidden="true">↗</span></button>
+    <p id="status" role="status" aria-live="polite"></p>
+  </form>
+  <div class="privacy"><span aria-hidden="true">●</span> Privat · lokal entschlüsselt</div>
+</section>
+<section id="experience" hidden aria-label="Brief">
+  <div id="stage">
+    <div class="ambient"></div>
+    <div id="scene">
+      <div id="cast-shadow" class="cast-shadow"></div>
+      <div id="envelope-back" class="envelope envelope-back"><div class="liner"></div></div>
+      <div id="card" class="card3d" aria-hidden="true">
+        <div class="face photo-face">
+          <div class="photo-mat"><div class="photo-crop"><img id="photo" alt=""></div></div>
+        </div>
+        <div class="face voucher-face">
+          <div class="paper-border"></div>
+          <div class="ornament" aria-hidden="true"><span></span>✦<span></span></div>
+          <h1 id="headline"></h1>
+          <p id="intro"></p>
+          <p id="gift"></p>
+          <div class="amount-block"><span id="budget-label"></span><strong id="amount"></strong></div>
+          <p id="closing"></p>
+          <div id="signature"></div>
+        </div>
+      </div>
+      <div id="envelope-front" class="envelope envelope-front">
+        <div class="pocket-left"></div><div class="pocket-right"></div><div class="pocket-bottom"></div>
+      </div>
+      <div id="envelope-flap" class="flap">
+        <div class="flap-paper"></div><div class="seal"><span>✦</span></div>
+      </div>
+      <div id="particles" aria-hidden="true"></div>
+    </div>
+    <div id="actions" hidden>
+      <button id="download" class="primary download" type="button"><span id="download-label"></span><span aria-hidden="true">↓</span></button>
+      <button id="replay" class="secondary" type="button" aria-label="Animation erneut ansehen">↻</button>
+    </div>
+  </div>
+</section>
+</main>
+</body>
+</html>
