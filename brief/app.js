@@ -4,7 +4,9 @@
   const keyInput=$('key'),status=$('status'),open=$('open'),gate=$('gate'),experience=$('experience');
   const scene=$('scene'),back=$('envelope-back'),front=$('envelope-front'),flap=$('envelope-flap'),card=$('card'),shadow=$('cast-shadow'),actions=$('actions'),particleHost=$('particles');
   const fields=['headline','intro','gift','budget-label','amount','closing','signature','download-label'];
-  let packet=null,photoURL=null,data=null,animId=0,particles=[],running=false;
+  let packet=null,motionPacket=null,photoURL=null,data=null,animId=0,particles=[],running=false;
+  let sprites=[],spriteURLs=[];
+  const motionCanvas=$('motion'),motionCtx=motionCanvas.getContext('2d');
   const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
   function resize(){document.documentElement.style.setProperty('--k',Math.min(1.12,(innerWidth-14)/720,(innerHeight-12)/900));}
   addEventListener('resize',resize);resize();
@@ -21,6 +23,32 @@
     const bytes=new Uint8Array(await response.arrayBuffer());
     if(bytes.length<40||String.fromCharCode(...bytes.subarray(0,4))!=='BRF1')throw new Error('network');
     packet=bytes;return packet;
+  }
+  async function getMotion(){
+    if(motionPacket)return motionPacket;
+    const response=await fetch('./motion.bin',{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});
+    if(!response.ok)throw new Error('network');
+    const bytes=new Uint8Array(await response.arrayBuffer());
+    if(bytes.length<40||String.fromCharCode(...bytes.subarray(0,4))!=='MOT1')throw new Error('network');
+    motionPacket=bytes;return motionPacket;
+  }
+  async function loadMotion(key){
+    const bytes=await getMotion();
+    const plaintext=new Uint8Array(await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.subarray(4,16),additionalData:bytes.subarray(0,4),tagLength:128},key,bytes.subarray(16)));
+    try{
+      const n=new DataView(plaintext.buffer).getUint32(0,false);
+      if(n<1||n>=plaintext.length-4)throw new Error('payload');
+      const parts=[plaintext.subarray(4,4+n),plaintext.subarray(4+n)];
+      sprites=await Promise.all(parts.map(async part=>{
+        const img=new Image(),url=URL.createObjectURL(new Blob([part],{type:'image/webp'}));
+        spriteURLs.push(url);img.src=url;await img.decode();return img;
+      }));
+      if(sprites[0].naturalWidth!==960||sprites[0].naturalHeight!==960||sprites[1].naturalWidth!==960||sprites[1].naturalHeight!==720)throw new Error('payload');
+    }finally{plaintext.fill(0);}
+  }
+  function releaseMotion(){
+    for(const url of spriteURLs)URL.revokeObjectURL(url);
+    spriteURLs=[];sprites=[];motionCanvas.hidden=true;
   }
   async function unlock(value){
     if(!window.isSecureContext||!crypto.subtle)throw new Error('https');
@@ -39,6 +67,7 @@
       for(const field of fields)$(field).textContent=decoded[field];
       photoURL=URL.createObjectURL(image);$('photo').src=photoURL;
       await $('photo').decode();
+      await loadMotion(key);
     }finally{plaintext.fill(0);}
   }
   $('unlock').addEventListener('submit',async e=>{
@@ -48,7 +77,7 @@
       keyInput.value='';keyInput.type='password';status.textContent='';
       gate.hidden=true;experience.hidden=false;play();
     }catch(err){
-      data=null;if(photoURL){URL.revokeObjectURL(photoURL);photoURL=null;}
+      data=null;releaseMotion();if(photoURL){URL.revokeObjectURL(photoURL);photoURL=null;}
       $('photo').removeAttribute('src');
       for(const field of fields)$(field).textContent='';
       status.textContent=err.message==='https'?'Bitte öffne den Brief über HTTPS.':err.message==='network'?'Der Brief konnte nicht geladen werden. Bitte erneut versuchen.':'Dieser Schlüssel passt leider nicht.';
@@ -73,6 +102,56 @@
       return {el,delay,x:360+(rnd()-.5)*350,y:310+rnd()*80,vx:(rnd()-.5)*520,vy:-150-rnd()*220,rot:rnd()*360,spin:(rnd()-.5)*680};
     });
   }
+  // The two authenticated sprite atlases are never requested as plaintext.
+  function drawSprite(img,frame,x,y,size){
+    const cell=240,col=frame%4,row=Math.floor(frame/4);
+    motionCtx.drawImage(img,col*cell,row*cell,cell,cell,x,y,size,size);
+  }
+  function hopProgress(v){
+    v=clamp(v);
+    if(v<.23)return .045*smooth(v/.23);
+    if(v<.77)return .045+.895*((v-.23)/.54);
+    return .94+.06*smooth((v-.77)/.23);
+  }
+  function drawMotion(t){
+    if(t<0||sprites.length!==2){motionCanvas.hidden=true;return;}
+    motionCanvas.hidden=false;
+    const W=720,H=900,ratio=Math.min(2,devicePixelRatio||1);
+    const pw=Math.round(W*ratio),ph=Math.round(H*ratio);
+    if(motionCanvas.width!==pw||motionCanvas.height!==ph){motionCanvas.width=pw;motionCanvas.height=ph;}
+    motionCtx.setTransform(pw/W,0,0,ph/H,0,0);motionCtx.clearRect(0,0,W,H);
+    // Align against the actual transformed card, not guessed screen coordinates.
+    const cr=card.getBoundingClientRect(),cv=motionCanvas.getBoundingClientRect();
+    if(!cv.width||!cv.height)return;
+    const left=(cr.left-cv.left)*W/cv.width,top=(cr.top-cv.top)*H/cv.height;
+    const width=cr.width*W/cv.width,height=cr.height*H/cv.height,right=left+width;
+    const firstSize=Math.min(150,width*.267,Math.max(90,(top-5)/.83));
+    const begin=left,finish=right-firstSize*.96,middle=(begin+finish)/2;
+    const cycle=1.38,first=.25,second=first+cycle+.12;
+    let frame=0,x=begin;
+    if(t>=first&&t<first+cycle){
+      const v=(t-first)/cycle;frame=Math.min(15,Math.floor(v*16));x=mix(begin,middle,hopProgress(v));
+    }else if(t>=first+cycle&&t<second){frame=15;x=middle;}
+    else if(t>=second&&t<second+cycle){
+      const v=(t-second)/cycle;frame=Math.min(15,Math.floor(v*16));x=mix(middle,finish,hopProgress(v));
+    }else if(t>=second+cycle){frame=15;x=finish;}
+    const boundaries=[280,282,285,286,295,294,283,234,215,230,255,282,282,282,281,282];
+    const flight=frame>=7&&frame<=10,foot=flight?282:boundaries[frame],y=top-foot*firstSize/312+1;
+    motionCtx.save();motionCtx.globalAlpha=flight?.045:.13;motionCtx.fillStyle='#514438';motionCtx.beginPath();
+    motionCtx.ellipse(x+firstSize*.74,top+2,flight?16:27,2.2,0,0,Math.PI*2);motionCtx.fill();motionCtx.restore();
+    drawSprite(sprites[0],frame,x,y,firstSize);
+    const peek=smooth((t-1.72)/1.25);
+    if(peek>0){
+      const size=Math.min(122,width*.23),f=Math.min(11,Math.max(0,Math.floor((t-1.72)/.185)));
+      // Move the held figure farther onto the card: claws overlap the edge,
+      // but the body remains outside the text area.
+      const target=Math.min(right-size*.32,W-size*.92),sx=mix(W+size*.25,target,peek);
+      const sy=top+height*.39+mix(-21,0,peek)+Math.sin(peek*Math.PI)*5;
+      motionCtx.save();motionCtx.globalAlpha=Math.min(1,peek*2.5);motionCtx.fillStyle='rgba(47,38,32,.10)';
+      motionCtx.beginPath();motionCtx.ellipse(right,sy+size*.55,7,32,-.05,0,Math.PI*2);motionCtx.fill();
+      drawSprite(sprites[1],f,sx,sy,size);motionCtx.restore();
+    }
+  }
   function showFrame(t){
     const opening=advance(t,.5,1.75),lift=advance(t,1.28,3.65),fall=advance(t,2,4.5),settle=advance(t,3.2,4.5),flip=advance(t,6.65,8.45);
     const envY=150+fall*545,envScale=mix(1,.83,fall),envTilt=mix(-4,-10,fall);
@@ -83,8 +162,8 @@
     flap.style.transform=envTransform+' rotateX('+(-174*opening)+'deg)';
     flap.style.opacity=1-fall;flap.style.zIndex=opening>.48?1:4;
     flap.querySelector('.seal').style.opacity=1-advance(t,.5,1.12);
-    let cardY=mix(159,70,lift)-35*Math.sin(lift*Math.PI);
-    let cardScale=mix(.97,1.015,settle);
+    let cardY=mix(159,70,lift)-35*Math.sin(lift*Math.PI)+40*flip;
+    let cardScale=mix(.97,1.015,settle)-.075*flip;
     let tilt=mix(-4,0,settle)+3*Math.sin(lift*Math.PI);
     let yaw=mix(0,180,flip), pitch=-8*Math.sin(lift*Math.PI)+3*Math.sin(flip*Math.PI);
     card.style.top='0px';
@@ -103,12 +182,13 @@
     }
     const revealed=t>=8.45;
     actions.hidden=!revealed;card.setAttribute('aria-hidden',String(!revealed));
+    drawMotion(t-8.55);
   }
   function play(){
     cancelAnimationFrame(animId);makeParticles();actions.hidden=true;
-    if(reducedMotion.matches){showFrame(9);return;}
+    if(reducedMotion.matches){showFrame(13.15);return;}
     const start=performance.now();showFrame(0);
-    const frame=now=>{const t=(now-start)/1000;showFrame(Math.min(t,9));if(t<9)animId=requestAnimationFrame(frame);};
+    const frame=now=>{const t=(now-start)/1000;showFrame(Math.min(t,13.15));if(t<13.15)animId=requestAnimationFrame(frame);};
     animId=requestAnimationFrame(frame);
   }
   $('replay').addEventListener('click',play);
@@ -139,5 +219,5 @@
       const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Gutschein.png';a.rel='noopener';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),15000);
     }finally{button.disabled=false;}
   });
-  addEventListener('pagehide',e=>{if(e.persisted){location.reload();return;}if(photoURL)URL.revokeObjectURL(photoURL);});
+  addEventListener('pagehide',e=>{if(e.persisted){location.reload();return;}if(photoURL)URL.revokeObjectURL(photoURL);releaseMotion();});
 })();
