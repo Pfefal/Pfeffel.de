@@ -7,23 +7,22 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src blob:; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'">
 <title>Ein Brief für dich</title>
-<link rel="stylesheet" href="./style.css">
-<script src="./app.js" defer></script>
+<link rel="stylesheet" href="./style.css?v=2">
+<script src="./app.js?v=2" defer></script>
 </head>
 <body>
 <main>
 <section id="gate" aria-labelledby="gate-title">
   <div class="mini-envelope" aria-hidden="true"><span></span><i></i></div>
-  <div class="eyebrow">Ein Brief für dich</div>
-  <h1 id="gate-title">Post ist da.</h1>
-  <p>Dieser Brief ist verschlossen. Gib deinen Schlüssel ein, um ihn zu öffnen.</p>
+  <h1 id="gate-title">Ein Brief für dich.</h1>
+  <p>Gib den Schlüssel ein, um den Brief zu öffnen.</p>
   <form id="unlock" autocomplete="off">
     <label for="key">Dein Schlüssel</label>
     <div class="key-wrap"><input id="key" type="password" name="key" required autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Schlüssel einfügen" maxlength="90"><button type="button" id="toggle" aria-label="Schlüssel anzeigen">Anzeigen</button></div>
-    <button id="open" class="primary" type="submit">Brief öffnen <span aria-hidden="true">↗</span></button>
+    <button id="open" class="primary" type="submit">Brief öffnen <span aria-hidden="true">→</span></button>
     <p id="status" role="status" aria-live="polite"></p>
   </form>
-  <div class="privacy"><span aria-hidden="true">●</span> Privat · lokal entschlüsselt</div>
+  <div class="privacy">Entschlüsselung auf deinem Gerät.</div>
 </section>
 <section id="experience" hidden aria-label="Brief">
   <div id="stage">
@@ -36,8 +35,6 @@
           <div class="photo-mat"><div class="photo-crop"><img id="photo" alt=""></div></div>
         </div>
         <div class="face voucher-face">
-          <div class="paper-border"></div>
-          <div class="ornament" aria-hidden="true"><span></span>✦<span></span></div>
           <h1 id="headline"></h1>
           <p id="intro"></p>
           <p id="gift"></p>
@@ -50,7 +47,7 @@
         <div class="pocket-left"></div><div class="pocket-right"></div><div class="pocket-bottom"></div>
       </div>
       <div id="envelope-flap" class="flap">
-        <div class="flap-paper"></div><div class="seal"><span>✦</span></div>
+        <div class="flap-paper"></div><div class="seal"></div>
       </div>
       <div id="particles" aria-hidden="true"></div>
     </div>
