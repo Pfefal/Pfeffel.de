@@ -34,7 +34,7 @@ form{text-align:left}label{font-size:13px;font-weight:700;display:block;margin:0
 .flap{position:absolute;width:658px;height:352px;left:31px;top:142px;z-index:4;transform-origin:50% 0;will-change:transform,opacity;pointer-events:none}
 .flap-paper{position:absolute;inset:0;background:linear-gradient(145deg,#f8efe0 2%,#e0cfb6 86%);border-top:1px solid #fcf3e5;clip-path:polygon(0 0,100% 0,50% 100%);filter:drop-shadow(0 3px 3px #887761)}
 .seal{position:absolute;left:50%;bottom:-22px;transform:translateX(-50%) rotate(-8deg);width:76px;height:73px;border-radius:48% 52% 45% 55% / 54% 44% 56% 46%;background:radial-gradient(circle at 35% 23%,#af675b 0,#975044 35%,#843c37 72%,#63342c 100%);box-shadow:0 5px 10px #583a2f50,inset 0 0 0 5px #733b34,inset 0 0 0 7px #bf8a7c66}
-.card3d{position:absolute;width:610px;height:690px;left:55px;top:142px;z-index:2;transform-origin:center;transform-style:preserve-3d;will-change:transform,opacity}
+.card3d{position:absolute;width:610px;height:690px;left:55px;top:142px;z-index:2;transform-origin:center;transform-style:preserve-3d;will-change:transform}
 .face{position:absolute;inset:0;border-radius:1px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 14px 30px #2924192c,0 2px 4px #2924191d;background:var(--paper);border:1px solid #d7d0c4;overflow:hidden}
 .photo-face{display:grid;place-items:center;transform:translateZ(1.5px);background:#f9f7f0}
 .photo-mat{width:556px;padding:0;background:#f9f7f0;box-shadow:0 1px 4px #332a2232,0 0 0 1px #d2c7b4}

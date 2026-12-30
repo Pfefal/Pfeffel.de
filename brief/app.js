@@ -89,7 +89,7 @@
     let yaw=mix(0,180,flip), pitch=-8*Math.sin(lift*Math.PI)+3*Math.sin(flip*Math.PI);
     card.style.top='0px';
     card.style.zIndex=t<2.53?2:5;
-    card.style.opacity=String(advance(t,.48,1.04));
+    card.style.visibility=t<.48?'hidden':'visible';
     card.style.transform='translateY('+cardY+'px) translateZ('+mix(0,24,settle)+'px) rotateZ('+tilt+'deg) rotateX('+pitch+'deg) rotateY('+yaw+'deg) scale('+cardScale+')';
     shadow.style.opacity=String(.22-.09*fall);
     shadow.style.transform='translateY('+fall*14+'px) scale('+mix(1,.9,fall)+',.5)';
